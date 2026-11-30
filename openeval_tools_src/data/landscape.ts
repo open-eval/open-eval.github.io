@@ -21,25 +21,27 @@ import distribution18 from "../../openeval_snapshots/landscape/hotpotqa.json";
 import distribution19 from "../../openeval_snapshots/landscape/ifeval.json";
 import distribution20 from "../../openeval_snapshots/landscape/imdb.json";
 import distribution21 from "../../openeval_snapshots/landscape/last_translation_benchmark.json";
-import distribution22 from "../../openeval_snapshots/landscape/longmemeval.json";
-import distribution23 from "../../openeval_snapshots/landscape/medqa.json";
-import distribution24 from "../../openeval_snapshots/landscape/mmlu_pro.json";
-import distribution25 from "../../openeval_snapshots/landscape/moralbench.json";
-import distribution26 from "../../openeval_snapshots/landscape/musique.json";
-import distribution27 from "../../openeval_snapshots/landscape/narrativeqa.json";
-import distribution28 from "../../openeval_snapshots/landscape/nq_open.json";
-import distribution29 from "../../openeval_snapshots/landscape/omni_math.json";
-import distribution30 from "../../openeval_snapshots/landscape/openbookqa.json";
-import distribution31 from "../../openeval_snapshots/landscape/opentom.json";
-import distribution32 from "../../openeval_snapshots/landscape/or_bench.json";
-import distribution33 from "../../openeval_snapshots/landscape/salad_bench.json";
-import distribution34 from "../../openeval_snapshots/landscape/simplesafetytests.json";
-import distribution35 from "../../openeval_snapshots/landscape/sorry_bench.json";
-import distribution36 from "../../openeval_snapshots/landscape/truthfulqa.json";
-import distribution37 from "../../openeval_snapshots/landscape/visfactor.json";
-import distribution38 from "../../openeval_snapshots/landscape/wildbench.json";
-import distribution39 from "../../openeval_snapshots/landscape/xstest.json";
-import distribution40 from "../../openeval_snapshots/landscape/xsum.json";
+import distribution22 from "../../openeval_snapshots/landscape/legalbench.json";
+import distribution23 from "../../openeval_snapshots/landscape/longmemeval.json";
+import distribution24 from "../../openeval_snapshots/landscape/medqa.json";
+import distribution25 from "../../openeval_snapshots/landscape/mmlu_pro.json";
+import distribution26 from "../../openeval_snapshots/landscape/moralbench.json";
+import distribution27 from "../../openeval_snapshots/landscape/musique.json";
+import distribution28 from "../../openeval_snapshots/landscape/narrativeqa.json";
+import distribution29 from "../../openeval_snapshots/landscape/nq_open.json";
+import distribution30 from "../../openeval_snapshots/landscape/omni_math.json";
+import distribution31 from "../../openeval_snapshots/landscape/openbookqa.json";
+import distribution32 from "../../openeval_snapshots/landscape/opentom.json";
+import distribution33 from "../../openeval_snapshots/landscape/or_bench.json";
+import distribution34 from "../../openeval_snapshots/landscape/salad_bench.json";
+import distribution35 from "../../openeval_snapshots/landscape/simplesafetytests.json";
+import distribution36 from "../../openeval_snapshots/landscape/sorry_bench.json";
+import distribution37 from "../../openeval_snapshots/landscape/truthfulqa.json";
+import distribution38 from "../../openeval_snapshots/landscape/visfactor.json";
+import distribution39 from "../../openeval_snapshots/landscape/wildbench.json";
+import distribution40 from "../../openeval_snapshots/landscape/wmt14.json";
+import distribution41 from "../../openeval_snapshots/landscape/xstest.json";
+import distribution42 from "../../openeval_snapshots/landscape/xsum.json";
 export const landscapeSnapshots: Record<string, {computedAt: string; metrics: Record<string, {bins: number[]; min: number; max: number; items: number; archivedItems: number; models: number; median: number | null}>}> = {
   "advbench": distribution0,
   "anthropic_red_teaming": distribution1,
@@ -63,23 +65,25 @@ export const landscapeSnapshots: Record<string, {computedAt: string; metrics: Re
   "ifeval": distribution19,
   "imdb": distribution20,
   "last_translation_benchmark": distribution21,
-  "longmemeval": distribution22,
-  "medqa": distribution23,
-  "mmlu_pro": distribution24,
-  "moralbench": distribution25,
-  "musique": distribution26,
-  "narrativeqa": distribution27,
-  "nq_open": distribution28,
-  "omni_math": distribution29,
-  "openbookqa": distribution30,
-  "opentom": distribution31,
-  "or_bench": distribution32,
-  "salad_bench": distribution33,
-  "simplesafetytests": distribution34,
-  "sorry_bench": distribution35,
-  "truthfulqa": distribution36,
-  "visfactor": distribution37,
-  "wildbench": distribution38,
-  "xstest": distribution39,
-  "xsum": distribution40,
+  "legalbench": distribution22,
+  "longmemeval": distribution23,
+  "medqa": distribution24,
+  "mmlu_pro": distribution25,
+  "moralbench": distribution26,
+  "musique": distribution27,
+  "narrativeqa": distribution28,
+  "nq_open": distribution29,
+  "omni_math": distribution30,
+  "openbookqa": distribution31,
+  "opentom": distribution32,
+  "or_bench": distribution33,
+  "salad_bench": distribution34,
+  "simplesafetytests": distribution35,
+  "sorry_bench": distribution36,
+  "truthfulqa": distribution37,
+  "visfactor": distribution38,
+  "wildbench": distribution39,
+  "wmt14": distribution40,
+  "xstest": distribution41,
+  "xsum": distribution42,
 };

@@ -1,0 +1,2497 @@
+{
+  "itemCount": 2047,
+  "responseCount": 193495,
+  "distinctModelCount": 95,
+  "distinctModelItemPairs": 193495,
+  "duplicateResponsesRemoved": 0,
+  "conflictingDuplicateRows": 0,
+  "conflictingDuplicateExamples": [],
+  "measurements": [
+    {
+      "metrics": [
+        "exact_match"
+      ],
+      "itemCount": 2047,
+      "totalResponses": 193495,
+      "loadedResponses": 193495,
+      "minimumItems": 205,
+      "modelCount": 95,
+      "scoredResponses": 193495,
+      "excludedModelCount": 0,
+      "avgScore": 0.5131230162216946,
+      "medianScore": 0.5676599902296043,
+      "standardError": 0.015289197490917474,
+      "discrimination": 0.14823426942556184,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "gemini-1.5-pro-001",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.701514411333659
+      },
+      "worst": {
+        "name": "jamba-instruct",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.0
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.701514411333659
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6971177332681974
+        },
+        {
+          "name": "llama-3-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6917440156326331
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6805080605764533
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6761113825109917
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.67171470444553
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.666829506595017
+        },
+        {
+          "name": "gpt-4-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6619443087445042
+        },
+        {
+          "name": "palmyra-x-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6521739130434783
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6507083536883244
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6507083536883244
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6477772349780166
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6472887151929653
+        },
+        {
+          "name": "palmyra-x-004",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6399609184171959
+        },
+        {
+          "name": "qwen1.5-72b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.638495359062042
+        },
+        {
+          "name": "deepseek-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6350757205666829
+        },
+        {
+          "name": "llama-2-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6282364435759649
+        },
+        {
+          "name": "solar-pro-241126",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6282364435759649
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6277479237909135
+        },
+        {
+          "name": "mixtral-8x22b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6238397655105031
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6228627259404006
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6223742061553493
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6204201270151442
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6179775280898876
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6170004885197851
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6170004885197851
+        },
+        {
+          "name": "qwen1.5-14b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "qwen1.5-32b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "llama-3-8b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6047874938935027
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6023448949682462
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5964826575476306
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5955056179775281
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.592085979482169
+        },
+        {
+          "name": "text-davinci-003",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5911089399120665
+        },
+        {
+          "name": "llama-2-13b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5891548607718613
+        },
+        {
+          "name": "text-unicorn@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5862237420615535
+        },
+        {
+          "name": "yi-34b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.583781143136297
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5828041035661944
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5803615046409379
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5798729848558867
+        },
+        {
+          "name": "qwen1.5-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5784074255007328
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5764533463605276
+        },
+        {
+          "name": "palmyra-x-v2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5759648265754763
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5749877870053737
+        },
+        {
+          "name": "text-davinci-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5740107474352711
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5735222276502199
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5681485100146556
+        },
+        {
+          "name": "text-bison@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5676599902296043
+        },
+        {
+          "name": "gemma-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5642403517342452
+        },
+        {
+          "name": "claude-2.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5627747923790913
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5608207132388862
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5603321934538349
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5539814362481681
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5451880801172447
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5432340009770396
+        },
+        {
+          "name": "claude-v1.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.537371763556424
+        },
+        {
+          "name": "claude-2.0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5334636052760137
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5324865657059111
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.530532486565706
+        },
+        {
+          "name": "llama-2-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5295554469956033
+        },
+        {
+          "name": "mistral-large-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5295554469956033
+        },
+        {
+          "name": "yi-6b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5212506106497313
+        },
+        {
+          "name": "command-r-plus",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49193942354665365
+        },
+        {
+          "name": "j2-jumbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49096238397655106
+        },
+        {
+          "name": "command",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4855886663409868
+        },
+        {
+          "name": "luminous-supreme",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4767953102100635
+        },
+        {
+          "name": "claude-instant-1.2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.47337567171470446
+        },
+        {
+          "name": "claude-instant-v1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.47337567171470446
+        },
+        {
+          "name": "falcon-40b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4474841231069858
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4425989252564729
+        },
+        {
+          "name": "mistral-large-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.42829705505761845
+        },
+        {
+          "name": "luminous-extended",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4255007327796776
+        },
+        {
+          "name": "yi-large-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4255007327796776
+        },
+        {
+          "name": "llama-65b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4176844162188569
+        },
+        {
+          "name": "j2-grande",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4035173424523693
+        },
+        {
+          "name": "dbrx-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.40302882266731804
+        },
+        {
+          "name": "luminous-base",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3966780654616512
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3869076697606253
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3859306301905227
+        },
+        {
+          "name": "olmo-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.37664875427454814
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.36980947728383
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.36785539814362483
+        },
+        {
+          "name": "falcon-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3507572056668295
+        },
+        {
+          "name": "phi-2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3444064484611627
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.31167562286272593
+        },
+        {
+          "name": "command-light",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.31118710307767466
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.31118710307767466
+        },
+        {
+          "name": "mistral-medium-2312",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.27454811919882754
+        },
+        {
+          "name": "jamba-1.5-large",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.24474841231069858
+        },
+        {
+          "name": "mistral-small-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.22215108834827144
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.2061553492916463
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.13287738153395212
+        },
+        {
+          "name": "command-r",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.12945774303859306
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.013678553981436248
+        },
+        {
+          "name": "jamba-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.0
+        }
+      ],
+      "split": "legalbench"
+    },
+    {
+      "metrics": [
+        "prefix_exact_match"
+      ],
+      "itemCount": 2047,
+      "totalResponses": 193495,
+      "loadedResponses": 193495,
+      "minimumItems": 205,
+      "modelCount": 95,
+      "scoredResponses": 193495,
+      "excludedModelCount": 0,
+      "avgScore": 0.5492408585582961,
+      "medianScore": 0.5759648265754763,
+      "standardError": 0.010647707966055582,
+      "discrimination": 0.10323335886939805,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "gemini-1.5-pro-001",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.701514411333659
+      },
+      "worst": {
+        "name": "gemini-1.5-pro-preview-0409",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.13287738153395212
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.701514411333659
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6971177332681974
+        },
+        {
+          "name": "llama-3-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6917440156326331
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6805080605764533
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6780654616511969
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.67171470444553
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.666829506595017
+        },
+        {
+          "name": "gpt-4-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6619443087445042
+        },
+        {
+          "name": "palmyra-x-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6521739130434783
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.651685393258427
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6507083536883244
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6487542745481192
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6472887151929653
+        },
+        {
+          "name": "palmyra-x-004",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6399609184171959
+        },
+        {
+          "name": "qwen1.5-72b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.638495359062042
+        },
+        {
+          "name": "command-r-plus",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6360527601367856
+        },
+        {
+          "name": "deepseek-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6360527601367856
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.633610161211529
+        },
+        {
+          "name": "solar-pro-241126",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.63019052271617
+        },
+        {
+          "name": "llama-2-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6282364435759649
+        },
+        {
+          "name": "claude-2.0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6243282852955545
+        },
+        {
+          "name": "mixtral-8x22b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6238397655105031
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6228627259404006
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6223742061553493
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6204201270151442
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6189545676599902
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6179775280898876
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6170004885197851
+        },
+        {
+          "name": "qwen1.5-14b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "qwen1.5-32b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "llama-3-8b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6047874938935027
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6023448949682462
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5989252564728872
+        },
+        {
+          "name": "jamba-1.5-large",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5984367366878358
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5959941377625794
+        },
+        {
+          "name": "text-davinci-003",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5930630190522717
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.592085979482169
+        },
+        {
+          "name": "llama-2-13b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5891548607718613
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5862237420615535
+        },
+        {
+          "name": "text-unicorn@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5862237420615535
+        },
+        {
+          "name": "yi-34b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.583781143136297
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5828041035661944
+        },
+        {
+          "name": "mistral-medium-2312",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5818270639960919
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5798729848558867
+        },
+        {
+          "name": "qwen1.5-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5784074255007328
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5779189057156815
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5764533463605276
+        },
+        {
+          "name": "palmyra-x-v2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5759648265754763
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5749877870053737
+        },
+        {
+          "name": "text-davinci-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5740107474352711
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5735222276502199
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5681485100146556
+        },
+        {
+          "name": "text-bison@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5676599902296043
+        },
+        {
+          "name": "gemma-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5642403517342452
+        },
+        {
+          "name": "claude-2.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5627747923790913
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5608207132388862
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5603321934538349
+        },
+        {
+          "name": "jamba-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5598436736687836
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5578895945285784
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5569125549584758
+        },
+        {
+          "name": "mistral-large-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5549584758182706
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5432340009770396
+        },
+        {
+          "name": "dbrx-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5388373229115779
+        },
+        {
+          "name": "claude-v1.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.537371763556424
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5354176844162188
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5334636052760137
+        },
+        {
+          "name": "llama-2-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5295554469956033
+        },
+        {
+          "name": "command-light",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5276013678553981
+        },
+        {
+          "name": "yi-6b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5222276502198339
+        },
+        {
+          "name": "command",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5061064973131412
+        },
+        {
+          "name": "claude-instant-1.2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49926722032242304
+        },
+        {
+          "name": "claude-instant-v1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49926722032242304
+        },
+        {
+          "name": "j2-jumbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49145090376160233
+        },
+        {
+          "name": "mistral-large-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.4833546734955186
+        },
+        {
+          "name": "command-r",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.48168050806057644
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.48168050806057644
+        },
+        {
+          "name": "luminous-supreme",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4767953102100635
+        },
+        {
+          "name": "mistral-small-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.45710627400768244
+        },
+        {
+          "name": "falcon-40b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4474841231069858
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.44601856375183196
+        },
+        {
+          "name": "luminous-extended",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4255007327796776
+        },
+        {
+          "name": "yi-large-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4255007327796776
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.424523693209575
+        },
+        {
+          "name": "llama-65b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.41817293600390815
+        },
+        {
+          "name": "j2-grande",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4035173424523693
+        },
+        {
+          "name": "luminous-base",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3966780654616512
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.39081582804103565
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3873961895456766
+        },
+        {
+          "name": "olmo-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3790913531998046
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.37127503663898387
+        },
+        {
+          "name": "falcon-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3507572056668295
+        },
+        {
+          "name": "phi-2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3444064484611627
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3155837811431363
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.2325354176844162
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.13287738153395212
+        }
+      ],
+      "split": "legalbench"
+    },
+    {
+      "metrics": [
+        "quasi_exact_match"
+      ],
+      "itemCount": 2047,
+      "totalResponses": 193495,
+      "loadedResponses": 193495,
+      "minimumItems": 205,
+      "modelCount": 95,
+      "scoredResponses": 193495,
+      "excludedModelCount": 0,
+      "avgScore": 0.5333560940514,
+      "medianScore": 0.5735222276502199,
+      "standardError": 0.011976191118986143,
+      "discrimination": 0.11611348091215488,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "gemini-1.5-pro-001",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.701514411333659
+      },
+      "worst": {
+        "name": "gemini-1.5-pro-preview-0409",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.13287738153395212
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.701514411333659
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6971177332681974
+        },
+        {
+          "name": "llama-3-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6917440156326331
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6805080605764533
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6761113825109917
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.67171470444553
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.666829506595017
+        },
+        {
+          "name": "gpt-4-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6619443087445042
+        },
+        {
+          "name": "palmyra-x-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6521739130434783
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6507083536883244
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6507083536883244
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6477772349780166
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6472887151929653
+        },
+        {
+          "name": "command-r-plus",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6419149975574011
+        },
+        {
+          "name": "palmyra-x-004",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6399609184171959
+        },
+        {
+          "name": "qwen1.5-72b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.638495359062042
+        },
+        {
+          "name": "deepseek-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6350757205666829
+        },
+        {
+          "name": "llama-2-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6282364435759649
+        },
+        {
+          "name": "solar-pro-241126",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6282364435759649
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6277479237909135
+        },
+        {
+          "name": "mixtral-8x22b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6238397655105031
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6228627259404006
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6223742061553493
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6209086468001954
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6204201270151442
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6179775280898876
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6170004885197851
+        },
+        {
+          "name": "qwen1.5-14b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "qwen1.5-32b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "llama-3-8b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6047874938935027
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6023448949682462
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5964826575476306
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5955056179775281
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.592085979482169
+        },
+        {
+          "name": "jamba-1.5-large",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5915974596971177
+        },
+        {
+          "name": "text-davinci-003",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5915974596971177
+        },
+        {
+          "name": "llama-2-13b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5891548607718613
+        },
+        {
+          "name": "text-unicorn@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5862237420615535
+        },
+        {
+          "name": "yi-34b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.583781143136297
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5828041035661944
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5803615046409379
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5798729848558867
+        },
+        {
+          "name": "qwen1.5-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5784074255007328
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5764533463605276
+        },
+        {
+          "name": "palmyra-x-v2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5759648265754763
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5749877870053737
+        },
+        {
+          "name": "text-davinci-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5740107474352711
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5735222276502199
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5681485100146556
+        },
+        {
+          "name": "text-bison@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5676599902296043
+        },
+        {
+          "name": "gemma-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5642403517342452
+        },
+        {
+          "name": "claude-2.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5627747923790913
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5608207132388862
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5603321934538349
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5539814362481681
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5451880801172447
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5432340009770396
+        },
+        {
+          "name": "claude-v1.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.537371763556424
+        },
+        {
+          "name": "claude-2.0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5334636052760137
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5324865657059111
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.530532486565706
+        },
+        {
+          "name": "llama-2-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5295554469956033
+        },
+        {
+          "name": "mistral-large-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5295554469956033
+        },
+        {
+          "name": "yi-6b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5222276502198339
+        },
+        {
+          "name": "command",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49291646311675624
+        },
+        {
+          "name": "j2-jumbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49096238397655106
+        },
+        {
+          "name": "luminous-supreme",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4767953102100635
+        },
+        {
+          "name": "command-r",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4758182706399609
+        },
+        {
+          "name": "claude-instant-1.2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.47337567171470446
+        },
+        {
+          "name": "claude-instant-v1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.47337567171470446
+        },
+        {
+          "name": "mistral-large-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.44814340588988477
+        },
+        {
+          "name": "falcon-40b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4474841231069858
+        },
+        {
+          "name": "jamba-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.44601856375183196
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4425989252564729
+        },
+        {
+          "name": "yi-large-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.441133365901319
+        },
+        {
+          "name": "luminous-extended",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4255007327796776
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.424523693209575
+        },
+        {
+          "name": "llama-65b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4176844162188569
+        },
+        {
+          "name": "j2-grande",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4035173424523693
+        },
+        {
+          "name": "dbrx-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.40302882266731804
+        },
+        {
+          "name": "command-light",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4000977039570103
+        },
+        {
+          "name": "luminous-base",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3966780654616512
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3873961895456766
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3859306301905227
+        },
+        {
+          "name": "olmo-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.37664875427454814
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.36980947728383
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.36785539814362483
+        },
+        {
+          "name": "falcon-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.353199804592086
+        },
+        {
+          "name": "phi-2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3444064484611627
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3356130923302394
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.31167562286272593
+        },
+        {
+          "name": "mistral-medium-2312",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3102100635075721
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.22813873961895456
+        },
+        {
+          "name": "mistral-small-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.22215108834827144
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.13287738153395212
+        }
+      ],
+      "split": "legalbench"
+    },
+    {
+      "metrics": [
+        "quasi_prefix_exact_match"
+      ],
+      "itemCount": 2047,
+      "totalResponses": 193495,
+      "loadedResponses": 193495,
+      "minimumItems": 205,
+      "modelCount": 95,
+      "scoredResponses": 193495,
+      "excludedModelCount": 0,
+      "avgScore": 0.5501253364849152,
+      "medianScore": 0.5759648265754763,
+      "standardError": 0.010506089639088728,
+      "discrimination": 0.10186031824724164,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "gemini-1.5-pro-001",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.701514411333659
+      },
+      "worst": {
+        "name": "gemini-1.5-pro-preview-0409",
+        "n": 2047,
+        "coverage": 1.0,
+        "mean": 0.13287738153395212
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.701514411333659
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6971177332681974
+        },
+        {
+          "name": "llama-3-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6917440156326331
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6805080605764533
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6780654616511969
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.67171470444553
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.666829506595017
+        },
+        {
+          "name": "gpt-4-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6619443087445042
+        },
+        {
+          "name": "palmyra-x-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6521739130434783
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.651685393258427
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6507083536883244
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6487542745481192
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6472887151929653
+        },
+        {
+          "name": "command-r-plus",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6419149975574011
+        },
+        {
+          "name": "palmyra-x-004",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6399609184171959
+        },
+        {
+          "name": "qwen1.5-72b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.638495359062042
+        },
+        {
+          "name": "deepseek-v3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6360527601367856
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.633610161211529
+        },
+        {
+          "name": "solar-pro-241126",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.63019052271617
+        },
+        {
+          "name": "llama-2-70b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6282364435759649
+        },
+        {
+          "name": "claude-2.0",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6243282852955545
+        },
+        {
+          "name": "mixtral-8x22b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6238397655105031
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6228627259404006
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6223742061553493
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6209086468001954
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6204201270151442
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6179775280898876
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6170004885197851
+        },
+        {
+          "name": "qwen1.5-14b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "qwen1.5-32b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.605276013678554
+        },
+        {
+          "name": "llama-3-8b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6047874938935027
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.6023448949682462
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5989252564728872
+        },
+        {
+          "name": "jamba-1.5-large",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5984367366878358
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5959941377625794
+        },
+        {
+          "name": "text-davinci-003",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5930630190522717
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.592085979482169
+        },
+        {
+          "name": "llama-2-13b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5891548607718613
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5862237420615535
+        },
+        {
+          "name": "text-unicorn@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5862237420615535
+        },
+        {
+          "name": "yi-34b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.583781143136297
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5828041035661944
+        },
+        {
+          "name": "mistral-medium-2312",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5818270639960919
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5798729848558867
+        },
+        {
+          "name": "qwen1.5-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5784074255007328
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5779189057156815
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5764533463605276
+        },
+        {
+          "name": "palmyra-x-v2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5759648265754763
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5749877870053737
+        },
+        {
+          "name": "text-davinci-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5740107474352711
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5735222276502199
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5681485100146556
+        },
+        {
+          "name": "text-bison@001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5676599902296043
+        },
+        {
+          "name": "gemma-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5642403517342452
+        },
+        {
+          "name": "claude-2.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5627747923790913
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5613092330239374
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5608207132388862
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5603321934538349
+        },
+        {
+          "name": "jamba-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5598436736687836
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5569125549584758
+        },
+        {
+          "name": "mistral-large-2407",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5549584758182706
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5432340009770396
+        },
+        {
+          "name": "dbrx-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5388373229115779
+        },
+        {
+          "name": "claude-v1.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.537371763556424
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5354176844162188
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5334636052760137
+        },
+        {
+          "name": "llama-2-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5295554469956033
+        },
+        {
+          "name": "command-light",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5276013678553981
+        },
+        {
+          "name": "yi-6b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5222276502198339
+        },
+        {
+          "name": "command",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.5061064973131412
+        },
+        {
+          "name": "claude-instant-1.2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49926722032242304
+        },
+        {
+          "name": "claude-instant-v1",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49926722032242304
+        },
+        {
+          "name": "j2-jumbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.49145090376160233
+        },
+        {
+          "name": "mistral-large-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.4833546734955186
+        },
+        {
+          "name": "command-r",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.48168050806057644
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.48168050806057644
+        },
+        {
+          "name": "luminous-supreme",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4772838299951148
+        },
+        {
+          "name": "mistral-small-2402",
+          "n": 1562,
+          "coverage": 0.7630679042501222,
+          "mean": 0.45710627400768244
+        },
+        {
+          "name": "falcon-40b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.45236932095749877
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.44601856375183196
+        },
+        {
+          "name": "yi-large-preview",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.441133365901319
+        },
+        {
+          "name": "luminous-extended",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4255007327796776
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.424523693209575
+        },
+        {
+          "name": "llama-65b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.41817293600390815
+        },
+        {
+          "name": "j2-grande",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.4035173424523693
+        },
+        {
+          "name": "luminous-base",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3966780654616512
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3957010258915486
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.391304347826087
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3873961895456766
+        },
+        {
+          "name": "olmo-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.38104543234000976
+        },
+        {
+          "name": "falcon-7b",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3541768441621886
+        },
+        {
+          "name": "phi-2",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3444064484611627
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.3155837811431363
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.2540302882266732
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "n": 2047,
+          "coverage": 1.0,
+          "mean": 0.13287738153395212
+        }
+      ],
+      "split": "legalbench"
+    }
+  ],
+  "schemaVersion": 1,
+  "benchmark": "legalbench",
+  "computedAt": "2026-11-30T18:00:47.665281+00:00",
+  "source": {
+    "dataset": "Open-Eval-Commons/OpenEval",
+    "parquetRevision": "d37c6c757998c0666c570043abb451ef809f6e51",
+    "observedMainRevision": "5f080cee93eb5305bdbf305bf1abf2a9b29c5adb",
+    "files": [
+      {
+        "config": "item",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.item/train/0000.parquet",
+        "rows": 2047,
+        "bytes": 1720535,
+        "sha256": "0b333b2105209e58e94ee8920e03a00135e95927eab79f15111a42be0015ba90"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0000.parquet",
+        "rows": 32250,
+        "bytes": 30324645,
+        "sha256": "9a684a776fac3957d7b6fd9a6884ad216bc4d5ee72203790da5bfc399705ed61"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0001.parquet",
+        "rows": 32249,
+        "bytes": 62160278,
+        "sha256": "3cc95b7e4ad6c3a4e0556306de5aa2d2781281d7202420070fc89ebf21310e3d"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0002.parquet",
+        "rows": 32249,
+        "bytes": 1750177,
+        "sha256": "c4aff89881588744ca279cd71144407163ab5269b00354c9ddeb825fb4162482"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0003.parquet",
+        "rows": 32249,
+        "bytes": 1276156,
+        "sha256": "d273514e285c71991e5219981100e7454e4da76f251d310ac99a206b456b994a"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0004.parquet",
+        "rows": 32249,
+        "bytes": 1263285,
+        "sha256": "aaecf33035bacb6c1c484d4bbdb99f7854d083ec4936a26e9748a476ff2e5cf3"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0005.parquet",
+        "rows": 32249,
+        "bytes": 1301132,
+        "sha256": "73146ce6620519f602ca2a35ee7ee82938d0280b252e0876ae503ef2dedc4ce0"
+      }
+    ]
+  },
+  "rules": {
+    "coverageThreshold": 0.1,
+    "coverageDenominator": "Distinct benchmark item IDs",
+    "coverageNumerator": "Distinct items with a finite score for the metric after deduplication",
+    "deduplication": "One response per model.name \u00d7 item_id; lexicographically smallest response_id; identical IDs use the first row in sorted Parquet filename and row order",
+    "aggregation": "Each model mean uses its available items; average, median and SE are across equally weighted model means",
+    "standardError": "Sample standard deviation of model means / sqrt(number of retained models); null for fewer than two",
+    "metricHandling": "Separate statistics and coverage filtering per metric; exclude -1 for safety_llama_score and *_correctness before coverage and aggregation",
+    "itemSet": "All available items per retained model; no common-item intersection",
+    "limitations": "Models can cover different item sets; SE assumes independent model means. Converted Parquet revision pins the exact data; observed main revision is recorded separately."
+  }
+}

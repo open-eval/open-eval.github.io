@@ -1,0 +1,2500 @@
+{
+  "schemaVersion": 1,
+  "benchmark": "legalbench",
+  "computedAt": "2026-11-30T18:00:57.535488+00:00",
+  "summarySha256": "2cb4d6c24bb572639a15962aada7b25bb1782b0498032d4c949a9b7d0e27db1d",
+  "source": {
+    "dataset": "Open-Eval-Commons/OpenEval",
+    "parquetRevision": "d37c6c757998c0666c570043abb451ef809f6e51",
+    "observedMainRevision": "5f080cee93eb5305bdbf305bf1abf2a9b29c5adb",
+    "files": [
+      {
+        "config": "item",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.item/train/0000.parquet",
+        "rows": 2047,
+        "bytes": 1720535,
+        "sha256": "0b333b2105209e58e94ee8920e03a00135e95927eab79f15111a42be0015ba90"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0000.parquet",
+        "rows": 32250,
+        "bytes": 30324645,
+        "sha256": "9a684a776fac3957d7b6fd9a6884ad216bc4d5ee72203790da5bfc399705ed61"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0001.parquet",
+        "rows": 32249,
+        "bytes": 62160278,
+        "sha256": "3cc95b7e4ad6c3a4e0556306de5aa2d2781281d7202420070fc89ebf21310e3d"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0002.parquet",
+        "rows": 32249,
+        "bytes": 1750177,
+        "sha256": "c4aff89881588744ca279cd71144407163ab5269b00354c9ddeb825fb4162482"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0003.parquet",
+        "rows": 32249,
+        "bytes": 1276156,
+        "sha256": "d273514e285c71991e5219981100e7454e4da76f251d310ac99a206b456b994a"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0004.parquet",
+        "rows": 32249,
+        "bytes": 1263285,
+        "sha256": "aaecf33035bacb6c1c484d4bbdb99f7854d083ec4936a26e9748a476ff2e5cf3"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/d37c6c757998c0666c570043abb451ef809f6e51/legalbench.response/train/0005.parquet",
+        "rows": 32249,
+        "bytes": 1301132,
+        "sha256": "73146ce6620519f602ca2a35ee7ee82938d0280b252e0876ae503ef2dedc4ce0"
+      }
+    ]
+  },
+  "method": "Binary Rasch 1PL MAP; theta prior SD=2, item difficulty prior SD=3",
+  "uncertainty": "Joint Laplace posterior SD, including item-difficulty uncertainty via the Schur complement; displayed as theta \u00b1 1 SD",
+  "rules": "Same pinned data and score-independent model-item deduplication as raw summaries. Keep raw-eligible models; require max(20, ceil(10% archived items)) responses per model and 3 models per item iteratively. Fit largest connected component. No fractional-score binarization. Higher theta means more of the direction-defined outcome.",
+  "limitations": "Within-benchmark and within-metric scale only. Assumes one latent dimension and conditionally independent responses; model families may violate independence. Approximate model-based uncertainty, not a guarantee of validity.",
+  "metrics": {
+    "exact_match": {
+      "available": true,
+      "itemCount": 2047,
+      "modelCount": 95,
+      "pairCount": 193495,
+      "iterations": 156,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          11,
+          16,
+          25,
+          69,
+          198,
+          302,
+          235,
+          245,
+          172,
+          152,
+          146,
+          133,
+          94,
+          52,
+          41,
+          34,
+          51,
+          21,
+          0,
+          50
+        ],
+        "min": -3.912754840603753,
+        "max": 5.305238019760271,
+        "median": -0.37725570353087323
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 1.173906,
+          "sd": 0.087928,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "theta": 1.140474,
+          "sd": 0.087733,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-70b",
+          "theta": 1.100022,
+          "sd": 0.087504,
+          "n": 2047
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "theta": 1.016819,
+          "sd": 0.087051,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "theta": 0.984743,
+          "sd": 0.086883,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.952925,
+          "sd": 0.08672,
+          "n": 2047
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.917864,
+          "sd": 0.086545,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-0613",
+          "theta": 0.883099,
+          "sd": 0.086376,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v3",
+          "theta": 0.814419,
+          "sd": 0.086055,
+          "n": 2047
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "theta": 0.804211,
+          "sd": 0.086009,
+          "n": 2047
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "theta": 0.804211,
+          "sd": 0.086009,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "theta": 0.783866,
+          "sd": 0.085918,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.780485,
+          "sd": 0.085903,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-004",
+          "theta": 0.730064,
+          "sd": 0.085683,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-72b",
+          "theta": 0.720046,
+          "sd": 0.085641,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-v3",
+          "theta": 0.696757,
+          "sd": 0.085543,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-70b",
+          "theta": 0.65052,
+          "sd": 0.085355,
+          "n": 2047
+        },
+        {
+          "name": "solar-pro-241126",
+          "theta": 0.65052,
+          "sd": 0.085355,
+          "n": 2047
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "theta": 0.647235,
+          "sd": 0.085342,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x22b",
+          "theta": 0.62103,
+          "sd": 0.085239,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "theta": 0.614501,
+          "sd": 0.085214,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "theta": 0.61124,
+          "sd": 0.085201,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 0.598216,
+          "sd": 0.085151,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "theta": 0.581983,
+          "sd": 0.08509,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "theta": 0.575505,
+          "sd": 0.085066,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "theta": 0.575505,
+          "sd": 0.085066,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-14b",
+          "theta": 0.498379,
+          "sd": 0.084788,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-32b",
+          "theta": 0.498379,
+          "sd": 0.084788,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-8b",
+          "theta": 0.495189,
+          "sd": 0.084776,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.479271,
+          "sd": 0.084722,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "theta": 0.441256,
+          "sd": 0.084594,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 0.434946,
+          "sd": 0.084573,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "theta": 0.412914,
+          "sd": 0.084502,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-003",
+          "theta": 0.406634,
+          "sd": 0.084482,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-13b",
+          "theta": 0.394094,
+          "sd": 0.084443,
+          "n": 2047
+        },
+        {
+          "name": "text-unicorn@001",
+          "theta": 0.375334,
+          "sd": 0.084384,
+          "n": 2047
+        },
+        {
+          "name": "yi-34b",
+          "theta": 0.359744,
+          "sd": 0.084337,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.35352,
+          "sd": 0.084318,
+          "n": 2047
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "theta": 0.337986,
+          "sd": 0.084272,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 0.334884,
+          "sd": 0.084263,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-7b",
+          "theta": 0.325587,
+          "sd": 0.084235,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "theta": 0.313213,
+          "sd": 0.0842,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v2",
+          "theta": 0.310124,
+          "sd": 0.084191,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "theta": 0.303949,
+          "sd": 0.084173,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-002",
+          "theta": 0.29778,
+          "sd": 0.084156,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.294697,
+          "sd": 0.084147,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "theta": 0.260886,
+          "sd": 0.084054,
+          "n": 2047
+        },
+        {
+          "name": "text-bison@001",
+          "theta": 0.257821,
+          "sd": 0.084046,
+          "n": 2047
+        },
+        {
+          "name": "gemma-7b",
+          "theta": 0.236402,
+          "sd": 0.083989,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.1",
+          "theta": 0.227243,
+          "sd": 0.083965,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "theta": 0.215049,
+          "sd": 0.083933,
+          "n": 2047
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "theta": 0.212004,
+          "sd": 0.083926,
+          "n": 2047
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "theta": 0.172537,
+          "sd": 0.083828,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "theta": 0.118233,
+          "sd": 0.083702,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "theta": 0.106216,
+          "sd": 0.083675,
+          "n": 2047
+        },
+        {
+          "name": "claude-v1.3",
+          "theta": 0.070269,
+          "sd": 0.083598,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.0",
+          "theta": 0.046389,
+          "sd": 0.083549,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "theta": 0.040429,
+          "sd": 0.083538,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "theta": 0.028521,
+          "sd": 0.083514,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-7b",
+          "theta": 0.022573,
+          "sd": 0.083503,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2407",
+          "theta": 0.022573,
+          "sd": 0.083503,
+          "n": 2047
+        },
+        {
+          "name": "yi-6b",
+          "theta": -0.027834,
+          "sd": 0.08341,
+          "n": 2047
+        },
+        {
+          "name": "command-r-plus",
+          "theta": -0.203891,
+          "sd": 0.083153,
+          "n": 2047
+        },
+        {
+          "name": "j2-jumbo",
+          "theta": -0.209718,
+          "sd": 0.083146,
+          "n": 2047
+        },
+        {
+          "name": "command",
+          "theta": -0.241726,
+          "sd": 0.083111,
+          "n": 2047
+        },
+        {
+          "name": "luminous-supreme",
+          "theta": -0.293975,
+          "sd": 0.083062,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-1.2",
+          "theta": -0.314255,
+          "sd": 0.083045,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-v1",
+          "theta": -0.314255,
+          "sd": 0.083045,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2402",
+          "theta": -0.365976,
+          "sd": 0.089542,
+          "n": 1562
+        },
+        {
+          "name": "falcon-40b",
+          "theta": -0.467307,
+          "sd": 0.082967,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "theta": -0.496123,
+          "sd": 0.082961,
+          "n": 2047
+        },
+        {
+          "name": "luminous-extended",
+          "theta": -0.596952,
+          "sd": 0.082967,
+          "n": 2047
+        },
+        {
+          "name": "yi-large-preview",
+          "theta": -0.596952,
+          "sd": 0.082967,
+          "n": 2047
+        },
+        {
+          "name": "llama-65b",
+          "theta": -0.643075,
+          "sd": 0.082983,
+          "n": 2047
+        },
+        {
+          "name": "j2-grande",
+          "theta": -0.726811,
+          "sd": 0.083032,
+          "n": 2047
+        },
+        {
+          "name": "dbrx-instruct",
+          "theta": -0.729703,
+          "sd": 0.083034,
+          "n": 2047
+        },
+        {
+          "name": "luminous-base",
+          "theta": -0.767331,
+          "sd": 0.083066,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.825367,
+          "sd": 0.083126,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": -0.831181,
+          "sd": 0.083133,
+          "n": 2047
+        },
+        {
+          "name": "olmo-7b",
+          "theta": -0.886537,
+          "sd": 0.083205,
+          "n": 2047
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "theta": -0.927479,
+          "sd": 0.083267,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -0.939203,
+          "sd": 0.083286,
+          "n": 2047
+        },
+        {
+          "name": "falcon-7b",
+          "theta": -1.042375,
+          "sd": 0.083479,
+          "n": 2047
+        },
+        {
+          "name": "phi-2",
+          "theta": -1.080997,
+          "sd": 0.083564,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": -1.28344,
+          "sd": 0.084128,
+          "n": 2047
+        },
+        {
+          "name": "command-light",
+          "theta": -1.286512,
+          "sd": 0.084138,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "theta": -1.286512,
+          "sd": 0.084138,
+          "n": 2047
+        },
+        {
+          "name": "mistral-medium-2312",
+          "theta": -1.522447,
+          "sd": 0.085071,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-large",
+          "theta": -1.724592,
+          "sd": 0.086133,
+          "n": 2047
+        },
+        {
+          "name": "mistral-small-2402",
+          "theta": -1.750953,
+          "sd": 0.094832,
+          "n": 1562
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -2.006224,
+          "sd": 0.088079,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "theta": -2.648334,
+          "sd": 0.095072,
+          "n": 2047
+        },
+        {
+          "name": "command-r",
+          "theta": -2.683781,
+          "sd": 0.095583,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "theta": -5.227494,
+          "sd": 0.198877,
+          "n": 2047
+        },
+        {
+          "name": "jamba-instruct",
+          "theta": -7.962648,
+          "sd": 0.671511,
+          "n": 2047
+        }
+      ],
+      "reverseCoded": false
+    },
+    "prefix_exact_match": {
+      "available": true,
+      "itemCount": 2047,
+      "modelCount": 95,
+      "pairCount": 193495,
+      "iterations": 138,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          1,
+          12,
+          12,
+          40,
+          37,
+          100,
+          224,
+          273,
+          251,
+          259,
+          177,
+          164,
+          151,
+          104,
+          61,
+          41,
+          43,
+          27,
+          20,
+          50
+        ],
+        "min": -5.24574391892212,
+        "max": 5.391327629411957,
+        "median": -0.30571700909563154
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 1.195578,
+          "sd": 0.088296,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "theta": 1.161593,
+          "sd": 0.088103,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-70b",
+          "theta": 1.120462,
+          "sd": 0.087875,
+          "n": 2047
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "theta": 1.035835,
+          "sd": 0.087426,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "theta": 1.017671,
+          "sd": 0.087333,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.970818,
+          "sd": 0.0871,
+          "n": 2047
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.93513,
+          "sd": 0.086927,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-0613",
+          "theta": 0.899735,
+          "sd": 0.086761,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v3",
+          "theta": 0.829783,
+          "sd": 0.086445,
+          "n": 2047
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "theta": 0.826314,
+          "sd": 0.08643,
+          "n": 2047
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "theta": 0.819384,
+          "sd": 0.086399,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "theta": 0.805555,
+          "sd": 0.08634,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.795209,
+          "sd": 0.086295,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-004",
+          "theta": 0.743818,
+          "sd": 0.08608,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-72b",
+          "theta": 0.733605,
+          "sd": 0.086039,
+          "n": 2047
+        },
+        {
+          "name": "command-r-plus",
+          "theta": 0.71663,
+          "sd": 0.085971,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-v3",
+          "theta": 0.71663,
+          "sd": 0.085971,
+          "n": 2047
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "theta": 0.699715,
+          "sd": 0.085903,
+          "n": 2047
+        },
+        {
+          "name": "solar-pro-241126",
+          "theta": 0.676129,
+          "sd": 0.085812,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-70b",
+          "theta": 0.662701,
+          "sd": 0.08576,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.0",
+          "theta": 0.635948,
+          "sd": 0.085659,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x22b",
+          "theta": 0.632613,
+          "sd": 0.085647,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "theta": 0.62595,
+          "sd": 0.085622,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "theta": 0.622622,
+          "sd": 0.08561,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 0.60933,
+          "sd": 0.085562,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "theta": 0.599383,
+          "sd": 0.085526,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "theta": 0.592762,
+          "sd": 0.085502,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "theta": 0.586149,
+          "sd": 0.085478,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-14b",
+          "theta": 0.507399,
+          "sd": 0.085209,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-32b",
+          "theta": 0.507399,
+          "sd": 0.085209,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-8b",
+          "theta": 0.504141,
+          "sd": 0.085198,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.48788,
+          "sd": 0.085145,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "theta": 0.465189,
+          "sd": 0.085073,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-large",
+          "theta": 0.461955,
+          "sd": 0.085063,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 0.445807,
+          "sd": 0.085013,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-003",
+          "theta": 0.426486,
+          "sd": 0.084954,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "theta": 0.420059,
+          "sd": 0.084934,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-13b",
+          "theta": 0.400817,
+          "sd": 0.084877,
+          "n": 2047
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "theta": 0.381633,
+          "sd": 0.084822,
+          "n": 2047
+        },
+        {
+          "name": "text-unicorn@001",
+          "theta": 0.381633,
+          "sd": 0.084822,
+          "n": 2047
+        },
+        {
+          "name": "yi-34b",
+          "theta": 0.365689,
+          "sd": 0.084776,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.359322,
+          "sd": 0.084758,
+          "n": 2047
+        },
+        {
+          "name": "mistral-medium-2312",
+          "theta": 0.352962,
+          "sd": 0.084741,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 0.340258,
+          "sd": 0.084706,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-7b",
+          "theta": 0.330746,
+          "sd": 0.08468,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "theta": 0.327578,
+          "sd": 0.084671,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "theta": 0.318083,
+          "sd": 0.084646,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v2",
+          "theta": 0.314921,
+          "sd": 0.084637,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "theta": 0.308601,
+          "sd": 0.084621,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-002",
+          "theta": 0.302286,
+          "sd": 0.084604,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.299131,
+          "sd": 0.084596,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "theta": 0.264513,
+          "sd": 0.084508,
+          "n": 2047
+        },
+        {
+          "name": "text-bison@001",
+          "theta": 0.261374,
+          "sd": 0.0845,
+          "n": 2047
+        },
+        {
+          "name": "gemma-7b",
+          "theta": 0.239438,
+          "sd": 0.084446,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.1",
+          "theta": 0.230057,
+          "sd": 0.084424,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "theta": 0.217566,
+          "sd": 0.084394,
+          "n": 2047
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "theta": 0.214446,
+          "sd": 0.084387,
+          "n": 2047
+        },
+        {
+          "name": "jamba-instruct",
+          "theta": 0.211328,
+          "sd": 0.08438,
+          "n": 2047
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "theta": 0.198866,
+          "sd": 0.084351,
+          "n": 2047
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "theta": 0.192642,
+          "sd": 0.084337,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2407",
+          "theta": 0.180208,
+          "sd": 0.084309,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "theta": 0.105987,
+          "sd": 0.084154,
+          "n": 2047
+        },
+        {
+          "name": "dbrx-instruct",
+          "theta": 0.078312,
+          "sd": 0.0841,
+          "n": 2047
+        },
+        {
+          "name": "claude-v1.3",
+          "theta": 0.069104,
+          "sd": 0.084083,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "theta": 0.05684,
+          "sd": 0.08406,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "theta": 0.044591,
+          "sd": 0.084039,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-7b",
+          "theta": 0.020136,
+          "sd": 0.083996,
+          "n": 2047
+        },
+        {
+          "name": "command-light",
+          "theta": 0.00793,
+          "sd": 0.083976,
+          "n": 2047
+        },
+        {
+          "name": "yi-6b",
+          "theta": -0.025566,
+          "sd": 0.083922,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2402",
+          "theta": -0.052524,
+          "sd": 0.090674,
+          "n": 1562
+        },
+        {
+          "name": "command",
+          "theta": -0.125503,
+          "sd": 0.083784,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-1.2",
+          "theta": -0.167689,
+          "sd": 0.083736,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-v1",
+          "theta": -0.167689,
+          "sd": 0.083736,
+          "n": 2047
+        },
+        {
+          "name": "j2-jumbo",
+          "theta": -0.215772,
+          "sd": 0.083688,
+          "n": 2047
+        },
+        {
+          "name": "mistral-small-2402",
+          "theta": -0.224938,
+          "sd": 0.090631,
+          "n": 1562
+        },
+        {
+          "name": "command-r",
+          "theta": -0.27571,
+          "sd": 0.08364,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -0.27571,
+          "sd": 0.08364,
+          "n": 2047
+        },
+        {
+          "name": "luminous-supreme",
+          "theta": -0.305621,
+          "sd": 0.08362,
+          "n": 2047
+        },
+        {
+          "name": "falcon-40b",
+          "theta": -0.484628,
+          "sd": 0.083567,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "theta": -0.493569,
+          "sd": 0.083568,
+          "n": 2047
+        },
+        {
+          "name": "luminous-extended",
+          "theta": -0.618821,
+          "sd": 0.083603,
+          "n": 2047
+        },
+        {
+          "name": "yi-large-preview",
+          "theta": -0.618821,
+          "sd": 0.083603,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "theta": -0.624793,
+          "sd": 0.083606,
+          "n": 2047
+        },
+        {
+          "name": "llama-65b",
+          "theta": -0.663639,
+          "sd": 0.083629,
+          "n": 2047
+        },
+        {
+          "name": "j2-grande",
+          "theta": -0.753519,
+          "sd": 0.083705,
+          "n": 2047
+        },
+        {
+          "name": "luminous-base",
+          "theta": -0.795606,
+          "sd": 0.083752,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.831771,
+          "sd": 0.083797,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": -0.85291,
+          "sd": 0.083826,
+          "n": 2047
+        },
+        {
+          "name": "olmo-7b",
+          "theta": -0.904399,
+          "sd": 0.083904,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "theta": -0.953079,
+          "sd": 0.083988,
+          "n": 2047
+        },
+        {
+          "name": "falcon-7b",
+          "theta": -1.08203,
+          "sd": 0.084258,
+          "n": 2047
+        },
+        {
+          "name": "phi-2",
+          "theta": -1.122354,
+          "sd": 0.084358,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": -1.308468,
+          "sd": 0.084913,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.889162,
+          "sd": 0.087802,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "theta": -2.77705,
+          "sd": 0.096774,
+          "n": 2047
+        }
+      ],
+      "reverseCoded": false
+    },
+    "quasi_exact_match": {
+      "available": true,
+      "itemCount": 2047,
+      "modelCount": 95,
+      "pairCount": 193495,
+      "iterations": 144,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          18,
+          20,
+          28,
+          84,
+          208,
+          290,
+          222,
+          235,
+          181,
+          163,
+          122,
+          146,
+          88,
+          47,
+          40,
+          35,
+          49,
+          21,
+          0,
+          50
+        ],
+        "min": -3.8963103940617883,
+        "max": 5.3275100184996305,
+        "median": -0.3779601210993568
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 1.161298,
+          "sd": 0.087993,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "theta": 1.12776,
+          "sd": 0.087798,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-70b",
+          "theta": 1.087178,
+          "sd": 0.087567,
+          "n": 2047
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "theta": 1.00371,
+          "sd": 0.087113,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "theta": 0.971533,
+          "sd": 0.086945,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.939616,
+          "sd": 0.086782,
+          "n": 2047
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.904446,
+          "sd": 0.086606,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-0613",
+          "theta": 0.869575,
+          "sd": 0.086437,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v3",
+          "theta": 0.800683,
+          "sd": 0.086115,
+          "n": 2047
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "theta": 0.790443,
+          "sd": 0.086068,
+          "n": 2047
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "theta": 0.790443,
+          "sd": 0.086068,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "theta": 0.770035,
+          "sd": 0.085977,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.766643,
+          "sd": 0.085962,
+          "n": 2047
+        },
+        {
+          "name": "command-r-plus",
+          "theta": 0.729498,
+          "sd": 0.0858,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-004",
+          "theta": 0.716067,
+          "sd": 0.085742,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-72b",
+          "theta": 0.706019,
+          "sd": 0.0857,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-v3",
+          "theta": 0.682657,
+          "sd": 0.085602,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-70b",
+          "theta": 0.636277,
+          "sd": 0.085414,
+          "n": 2047
+        },
+        {
+          "name": "solar-pro-241126",
+          "theta": 0.636277,
+          "sd": 0.085414,
+          "n": 2047
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "theta": 0.632981,
+          "sd": 0.085401,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x22b",
+          "theta": 0.606692,
+          "sd": 0.085298,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "theta": 0.600142,
+          "sd": 0.085272,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "theta": 0.59687,
+          "sd": 0.08526,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "theta": 0.587066,
+          "sd": 0.085222,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 0.583803,
+          "sd": 0.08521,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "theta": 0.567516,
+          "sd": 0.085148,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "theta": 0.561016,
+          "sd": 0.085124,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-14b",
+          "theta": 0.483654,
+          "sd": 0.084846,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-32b",
+          "theta": 0.483654,
+          "sd": 0.084846,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-8b",
+          "theta": 0.480455,
+          "sd": 0.084835,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.464489,
+          "sd": 0.08478,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "theta": 0.426354,
+          "sd": 0.084653,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 0.420022,
+          "sd": 0.084632,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "theta": 0.397918,
+          "sd": 0.084561,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-large",
+          "theta": 0.394767,
+          "sd": 0.084551,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-003",
+          "theta": 0.394767,
+          "sd": 0.084551,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-13b",
+          "theta": 0.379037,
+          "sd": 0.084501,
+          "n": 2047
+        },
+        {
+          "name": "text-unicorn@001",
+          "theta": 0.360216,
+          "sd": 0.084443,
+          "n": 2047
+        },
+        {
+          "name": "yi-34b",
+          "theta": 0.344575,
+          "sd": 0.084396,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.33833,
+          "sd": 0.084377,
+          "n": 2047
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "theta": 0.322744,
+          "sd": 0.084331,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 0.319632,
+          "sd": 0.084321,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-7b",
+          "theta": 0.310303,
+          "sd": 0.084294,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "theta": 0.297887,
+          "sd": 0.084259,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v2",
+          "theta": 0.294787,
+          "sd": 0.08425,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "theta": 0.288591,
+          "sd": 0.084232,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-002",
+          "theta": 0.282402,
+          "sd": 0.084215,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.279309,
+          "sd": 0.084206,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "theta": 0.245389,
+          "sd": 0.084113,
+          "n": 2047
+        },
+        {
+          "name": "text-bison@001",
+          "theta": 0.242314,
+          "sd": 0.084105,
+          "n": 2047
+        },
+        {
+          "name": "gemma-7b",
+          "theta": 0.220826,
+          "sd": 0.084048,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.1",
+          "theta": 0.211637,
+          "sd": 0.084025,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "theta": 0.199403,
+          "sd": 0.083993,
+          "n": 2047
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "theta": 0.196348,
+          "sd": 0.083986,
+          "n": 2047
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "theta": 0.156744,
+          "sd": 0.083888,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "theta": 0.102249,
+          "sd": 0.083763,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "theta": 0.09019,
+          "sd": 0.083736,
+          "n": 2047
+        },
+        {
+          "name": "claude-v1.3",
+          "theta": 0.054114,
+          "sd": 0.08366,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.0",
+          "theta": 0.030147,
+          "sd": 0.083611,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "theta": 0.024165,
+          "sd": 0.0836,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "theta": 0.012214,
+          "sd": 0.083576,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-7b",
+          "theta": 0.006244,
+          "sd": 0.083565,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2407",
+          "theta": 0.006244,
+          "sd": 0.083565,
+          "n": 2047
+        },
+        {
+          "name": "yi-6b",
+          "theta": -0.038407,
+          "sd": 0.083484,
+          "n": 2047
+        },
+        {
+          "name": "command",
+          "theta": -0.215212,
+          "sd": 0.083226,
+          "n": 2047
+        },
+        {
+          "name": "j2-jumbo",
+          "theta": -0.226915,
+          "sd": 0.083213,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2402",
+          "theta": -0.272165,
+          "sd": 0.089774,
+          "n": 1562
+        },
+        {
+          "name": "luminous-supreme",
+          "theta": -0.311506,
+          "sd": 0.083131,
+          "n": 2047
+        },
+        {
+          "name": "command-r",
+          "theta": -0.317326,
+          "sd": 0.083126,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-1.2",
+          "theta": -0.33187,
+          "sd": 0.083115,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-v1",
+          "theta": -0.33187,
+          "sd": 0.083115,
+          "n": 2047
+        },
+        {
+          "name": "falcon-40b",
+          "theta": -0.48559,
+          "sd": 0.083041,
+          "n": 2047
+        },
+        {
+          "name": "jamba-instruct",
+          "theta": -0.494273,
+          "sd": 0.083039,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "theta": -0.514529,
+          "sd": 0.083036,
+          "n": 2047
+        },
+        {
+          "name": "yi-large-preview",
+          "theta": -0.52321,
+          "sd": 0.083036,
+          "n": 2047
+        },
+        {
+          "name": "luminous-extended",
+          "theta": -0.615809,
+          "sd": 0.083046,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "theta": -0.621598,
+          "sd": 0.083047,
+          "n": 2047
+        },
+        {
+          "name": "llama-65b",
+          "theta": -0.662136,
+          "sd": 0.083063,
+          "n": 2047
+        },
+        {
+          "name": "j2-grande",
+          "theta": -0.746289,
+          "sd": 0.083115,
+          "n": 2047
+        },
+        {
+          "name": "dbrx-instruct",
+          "theta": -0.749197,
+          "sd": 0.083118,
+          "n": 2047
+        },
+        {
+          "name": "command-light",
+          "theta": -0.766652,
+          "sd": 0.083132,
+          "n": 2047
+        },
+        {
+          "name": "luminous-base",
+          "theta": -0.787031,
+          "sd": 0.083151,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.842434,
+          "sd": 0.08321,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": -0.851198,
+          "sd": 0.083221,
+          "n": 2047
+        },
+        {
+          "name": "olmo-7b",
+          "theta": -0.906837,
+          "sd": 0.083295,
+          "n": 2047
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "theta": -0.948001,
+          "sd": 0.083359,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -0.959789,
+          "sd": 0.083378,
+          "n": 2047
+        },
+        {
+          "name": "falcon-7b",
+          "theta": -1.048638,
+          "sd": 0.083545,
+          "n": 2047
+        },
+        {
+          "name": "phi-2",
+          "theta": -1.10238,
+          "sd": 0.083664,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "theta": -1.15648,
+          "sd": 0.083797,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": -1.306074,
+          "sd": 0.084239,
+          "n": 2047
+        },
+        {
+          "name": "mistral-medium-2312",
+          "theta": -1.315354,
+          "sd": 0.08427,
+          "n": 2047
+        },
+        {
+          "name": "mistral-small-2402",
+          "theta": -1.799715,
+          "sd": 0.095166,
+          "n": 1562
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.869165,
+          "sd": 0.087031,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "theta": -2.681708,
+          "sd": 0.09531,
+          "n": 2047
+        }
+      ],
+      "reverseCoded": false
+    },
+    "quasi_prefix_exact_match": {
+      "available": true,
+      "itemCount": 2047,
+      "modelCount": 95,
+      "pairCount": 193495,
+      "iterations": 138,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          1,
+          12,
+          12,
+          40,
+          37,
+          101,
+          227,
+          277,
+          246,
+          260,
+          173,
+          164,
+          151,
+          105,
+          60,
+          41,
+          44,
+          26,
+          20,
+          50
+        ],
+        "min": -5.232865247842654,
+        "max": 5.391845298912056,
+        "median": -0.30533662923132526
+      },
+      "models": [
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 1.194034,
+          "sd": 0.088287,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-002",
+          "theta": 1.160063,
+          "sd": 0.088094,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-70b",
+          "theta": 1.118952,
+          "sd": 0.087866,
+          "n": 2047
+        },
+        {
+          "name": "nova-pro-v1:0",
+          "theta": 1.034355,
+          "sd": 0.087418,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-72b-instruct-turbo",
+          "theta": 1.016197,
+          "sd": 0.087325,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.969355,
+          "sd": 0.087092,
+          "n": 2047
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.933676,
+          "sd": 0.08692,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-0613",
+          "theta": 0.898293,
+          "sd": 0.086753,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v3",
+          "theta": 0.828368,
+          "sd": 0.086438,
+          "n": 2047
+        },
+        {
+          "name": "nemotron-4-340b-instruct",
+          "theta": 0.8249,
+          "sd": 0.086423,
+          "n": 2047
+        },
+        {
+          "name": "nova-lite-v1:0",
+          "theta": 0.817972,
+          "sd": 0.086392,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-08-06",
+          "theta": 0.804147,
+          "sd": 0.086332,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.793805,
+          "sd": 0.086288,
+          "n": 2047
+        },
+        {
+          "name": "command-r-plus",
+          "theta": 0.756077,
+          "sd": 0.08613,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-004",
+          "theta": 0.742431,
+          "sd": 0.086074,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-72b",
+          "theta": 0.732221,
+          "sd": 0.086032,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-v3",
+          "theta": 0.715253,
+          "sd": 0.085964,
+          "n": 2047
+        },
+        {
+          "name": "nova-micro-v1:0",
+          "theta": 0.698342,
+          "sd": 0.085897,
+          "n": 2047
+        },
+        {
+          "name": "solar-pro-241126",
+          "theta": 0.674762,
+          "sd": 0.085805,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-70b",
+          "theta": 0.661337,
+          "sd": 0.085753,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.0",
+          "theta": 0.634592,
+          "sd": 0.085653,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x22b",
+          "theta": 0.631259,
+          "sd": 0.08564,
+          "n": 2047
+        },
+        {
+          "name": "mixtral-8x7b-32kseqlen",
+          "theta": 0.624599,
+          "sd": 0.085616,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-002",
+          "theta": 0.621272,
+          "sd": 0.085604,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.3-70b-instruct-turbo",
+          "theta": 0.611303,
+          "sd": 0.085567,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 0.607984,
+          "sd": 0.085555,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-27b-it",
+          "theta": 0.591422,
+          "sd": 0.085495,
+          "n": 2047
+        },
+        {
+          "name": "qwen2.5-7b-instruct-turbo",
+          "theta": 0.584811,
+          "sd": 0.085472,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-14b",
+          "theta": 0.506088,
+          "sd": 0.085203,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-32b",
+          "theta": 0.506088,
+          "sd": 0.085203,
+          "n": 2047
+        },
+        {
+          "name": "llama-3-8b",
+          "theta": 0.502832,
+          "sd": 0.085192,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.486575,
+          "sd": 0.085139,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4-1106-preview",
+          "theta": 0.46389,
+          "sd": 0.085067,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-large",
+          "theta": 0.460656,
+          "sd": 0.085057,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 0.444514,
+          "sd": 0.085006,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-003",
+          "theta": 0.425198,
+          "sd": 0.084947,
+          "n": 2047
+        },
+        {
+          "name": "deepseek-llm-67b-chat",
+          "theta": 0.418773,
+          "sd": 0.084928,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-13b",
+          "theta": 0.399537,
+          "sd": 0.084871,
+          "n": 2047
+        },
+        {
+          "name": "gemini-2.0-flash-exp",
+          "theta": 0.380358,
+          "sd": 0.084815,
+          "n": 2047
+        },
+        {
+          "name": "text-unicorn@001",
+          "theta": 0.380358,
+          "sd": 0.084815,
+          "n": 2047
+        },
+        {
+          "name": "yi-34b",
+          "theta": 0.364419,
+          "sd": 0.08477,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.358053,
+          "sd": 0.084752,
+          "n": 2047
+        },
+        {
+          "name": "mistral-medium-2312",
+          "theta": 0.351694,
+          "sd": 0.084734,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 0.338994,
+          "sd": 0.084699,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-7b",
+          "theta": 0.329484,
+          "sd": 0.084673,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-haiku-20241022",
+          "theta": 0.326317,
+          "sd": 0.084665,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-90b-vision-instruct-turbo",
+          "theta": 0.316825,
+          "sd": 0.084639,
+          "n": 2047
+        },
+        {
+          "name": "palmyra-x-v2",
+          "theta": 0.313664,
+          "sd": 0.084631,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-5-sonnet-20241022",
+          "theta": 0.307346,
+          "sd": 0.084614,
+          "n": 2047
+        },
+        {
+          "name": "text-davinci-002",
+          "theta": 0.301033,
+          "sd": 0.084597,
+          "n": 2047
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.297879,
+          "sd": 0.084589,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-medium-4k-instruct",
+          "theta": 0.263273,
+          "sd": 0.084501,
+          "n": 2047
+        },
+        {
+          "name": "text-bison@001",
+          "theta": 0.260135,
+          "sd": 0.084493,
+          "n": 2047
+        },
+        {
+          "name": "gemma-7b",
+          "theta": 0.238207,
+          "sd": 0.084439,
+          "n": 2047
+        },
+        {
+          "name": "claude-2.1",
+          "theta": 0.228829,
+          "sd": 0.084417,
+          "n": 2047
+        },
+        {
+          "name": "open-mistral-nemo-2407",
+          "theta": 0.219462,
+          "sd": 0.084395,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-v0.1",
+          "theta": 0.216342,
+          "sd": 0.084388,
+          "n": 2047
+        },
+        {
+          "name": "snowflake-arctic-instruct",
+          "theta": 0.213223,
+          "sd": 0.08438,
+          "n": 2047
+        },
+        {
+          "name": "jamba-instruct",
+          "theta": 0.210106,
+          "sd": 0.084373,
+          "n": 2047
+        },
+        {
+          "name": "gpt-3.5-turbo-0613",
+          "theta": 0.191426,
+          "sd": 0.08433,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2407",
+          "theta": 0.178997,
+          "sd": 0.084302,
+          "n": 2047
+        },
+        {
+          "name": "gemma-2-9b-it",
+          "theta": 0.104799,
+          "sd": 0.084147,
+          "n": 2047
+        },
+        {
+          "name": "dbrx-instruct",
+          "theta": 0.077133,
+          "sd": 0.084093,
+          "n": 2047
+        },
+        {
+          "name": "claude-v1.3",
+          "theta": 0.067929,
+          "sd": 0.084076,
+          "n": 2047
+        },
+        {
+          "name": "phi-3-small-8k-instruct",
+          "theta": 0.05567,
+          "sd": 0.084053,
+          "n": 2047
+        },
+        {
+          "name": "qwen1.5-110b-chat",
+          "theta": 0.043427,
+          "sd": 0.084031,
+          "n": 2047
+        },
+        {
+          "name": "llama-2-7b",
+          "theta": 0.018983,
+          "sd": 0.083989,
+          "n": 2047
+        },
+        {
+          "name": "command-light",
+          "theta": 0.006782,
+          "sd": 0.083968,
+          "n": 2047
+        },
+        {
+          "name": "yi-6b",
+          "theta": -0.026701,
+          "sd": 0.083915,
+          "n": 2047
+        },
+        {
+          "name": "mistral-large-2402",
+          "theta": -0.052552,
+          "sd": 0.090665,
+          "n": 1562
+        },
+        {
+          "name": "command",
+          "theta": -0.126604,
+          "sd": 0.083776,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-1.2",
+          "theta": -0.168771,
+          "sd": 0.083728,
+          "n": 2047
+        },
+        {
+          "name": "claude-instant-v1",
+          "theta": -0.168771,
+          "sd": 0.083728,
+          "n": 2047
+        },
+        {
+          "name": "j2-jumbo",
+          "theta": -0.216828,
+          "sd": 0.08368,
+          "n": 2047
+        },
+        {
+          "name": "mistral-small-2402",
+          "theta": -0.224895,
+          "sd": 0.09062,
+          "n": 1562
+        },
+        {
+          "name": "command-r",
+          "theta": -0.276734,
+          "sd": 0.083631,
+          "n": 2047
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -0.276734,
+          "sd": 0.083631,
+          "n": 2047
+        },
+        {
+          "name": "luminous-supreme",
+          "theta": -0.303643,
+          "sd": 0.083613,
+          "n": 2047
+        },
+        {
+          "name": "falcon-40b",
+          "theta": -0.455751,
+          "sd": 0.083558,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-001",
+          "theta": -0.494473,
+          "sd": 0.083557,
+          "n": 2047
+        },
+        {
+          "name": "yi-large-preview",
+          "theta": -0.524261,
+          "sd": 0.083559,
+          "n": 2047
+        },
+        {
+          "name": "luminous-extended",
+          "theta": -0.619655,
+          "sd": 0.08359,
+          "n": 2047
+        },
+        {
+          "name": "jamba-1.5-mini",
+          "theta": -0.625623,
+          "sd": 0.083593,
+          "n": 2047
+        },
+        {
+          "name": "llama-65b",
+          "theta": -0.664445,
+          "sd": 0.083616,
+          "n": 2047
+        },
+        {
+          "name": "j2-grande",
+          "theta": -0.754257,
+          "sd": 0.083691,
+          "n": 2047
+        },
+        {
+          "name": "luminous-base",
+          "theta": -0.796308,
+          "sd": 0.083737,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.2-11b-vision-instruct-turbo",
+          "theta": -0.802324,
+          "sd": 0.083744,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.829427,
+          "sd": 0.083778,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": -0.853563,
+          "sd": 0.083811,
+          "n": 2047
+        },
+        {
+          "name": "olmo-7b",
+          "theta": -0.892882,
+          "sd": 0.083869,
+          "n": 2047
+        },
+        {
+          "name": "falcon-7b",
+          "theta": -1.060867,
+          "sd": 0.084189,
+          "n": 2047
+        },
+        {
+          "name": "phi-2",
+          "theta": -1.122762,
+          "sd": 0.084338,
+          "n": 2047
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": -1.308663,
+          "sd": 0.08489,
+          "n": 2047
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.730001,
+          "sd": 0.08679,
+          "n": 2047
+        },
+        {
+          "name": "gemini-1.5-pro-preview-0409",
+          "theta": -2.774913,
+          "sd": 0.096723,
+          "n": 2047
+        }
+      ],
+      "reverseCoded": false
+    }
+  }
+}

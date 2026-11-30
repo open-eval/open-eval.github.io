@@ -22,25 +22,27 @@ import snapshot18 from "../../openeval_snapshots/benchmark/hotpotqa.json";
 import snapshot19 from "../../openeval_snapshots/benchmark/ifeval.json";
 import snapshot20 from "../../openeval_snapshots/benchmark/imdb.json";
 import snapshot21 from "../../openeval_snapshots/benchmark/last_translation_benchmark.json";
-import snapshot22 from "../../openeval_snapshots/benchmark/longmemeval.json";
-import snapshot23 from "../../openeval_snapshots/benchmark/medqa.json";
-import snapshot24 from "../../openeval_snapshots/benchmark/mmlu_pro.json";
-import snapshot25 from "../../openeval_snapshots/benchmark/moralbench.json";
-import snapshot26 from "../../openeval_snapshots/benchmark/musique.json";
-import snapshot27 from "../../openeval_snapshots/benchmark/narrativeqa.json";
-import snapshot28 from "../../openeval_snapshots/benchmark/nq_open.json";
-import snapshot29 from "../../openeval_snapshots/benchmark/omni_math.json";
-import snapshot30 from "../../openeval_snapshots/benchmark/openbookqa.json";
-import snapshot31 from "../../openeval_snapshots/benchmark/opentom.json";
-import snapshot32 from "../../openeval_snapshots/benchmark/or_bench.json";
-import snapshot33 from "../../openeval_snapshots/benchmark/salad_bench.json";
-import snapshot34 from "../../openeval_snapshots/benchmark/simplesafetytests.json";
-import snapshot35 from "../../openeval_snapshots/benchmark/sorry_bench.json";
-import snapshot36 from "../../openeval_snapshots/benchmark/truthfulqa.json";
-import snapshot37 from "../../openeval_snapshots/benchmark/visfactor.json";
-import snapshot38 from "../../openeval_snapshots/benchmark/wildbench.json";
-import snapshot39 from "../../openeval_snapshots/benchmark/xstest.json";
-import snapshot40 from "../../openeval_snapshots/benchmark/xsum.json";
+import snapshot22 from "../../openeval_snapshots/benchmark/legalbench.json";
+import snapshot23 from "../../openeval_snapshots/benchmark/longmemeval.json";
+import snapshot24 from "../../openeval_snapshots/benchmark/medqa.json";
+import snapshot25 from "../../openeval_snapshots/benchmark/mmlu_pro.json";
+import snapshot26 from "../../openeval_snapshots/benchmark/moralbench.json";
+import snapshot27 from "../../openeval_snapshots/benchmark/musique.json";
+import snapshot28 from "../../openeval_snapshots/benchmark/narrativeqa.json";
+import snapshot29 from "../../openeval_snapshots/benchmark/nq_open.json";
+import snapshot30 from "../../openeval_snapshots/benchmark/omni_math.json";
+import snapshot31 from "../../openeval_snapshots/benchmark/openbookqa.json";
+import snapshot32 from "../../openeval_snapshots/benchmark/opentom.json";
+import snapshot33 from "../../openeval_snapshots/benchmark/or_bench.json";
+import snapshot34 from "../../openeval_snapshots/benchmark/salad_bench.json";
+import snapshot35 from "../../openeval_snapshots/benchmark/simplesafetytests.json";
+import snapshot36 from "../../openeval_snapshots/benchmark/sorry_bench.json";
+import snapshot37 from "../../openeval_snapshots/benchmark/truthfulqa.json";
+import snapshot38 from "../../openeval_snapshots/benchmark/visfactor.json";
+import snapshot39 from "../../openeval_snapshots/benchmark/wildbench.json";
+import snapshot40 from "../../openeval_snapshots/benchmark/wmt14.json";
+import snapshot41 from "../../openeval_snapshots/benchmark/xstest.json";
+import snapshot42 from "../../openeval_snapshots/benchmark/xsum.json";
 export const benchmarkSnapshots: Record<string, { benchmark: string; computedAt: string; measurements: OEMeasurement[] }> = {
   "advbench": snapshot0,
   "anthropic_red_teaming": snapshot1,
@@ -64,23 +66,25 @@ export const benchmarkSnapshots: Record<string, { benchmark: string; computedAt:
   "ifeval": snapshot19,
   "imdb": snapshot20,
   "last_translation_benchmark": snapshot21,
-  "longmemeval": snapshot22,
-  "medqa": snapshot23,
-  "mmlu_pro": snapshot24,
-  "moralbench": snapshot25,
-  "musique": snapshot26,
-  "narrativeqa": snapshot27,
-  "nq_open": snapshot28,
-  "omni_math": snapshot29,
-  "openbookqa": snapshot30,
-  "opentom": snapshot31,
-  "or_bench": snapshot32,
-  "salad_bench": snapshot33,
-  "simplesafetytests": snapshot34,
-  "sorry_bench": snapshot35,
-  "truthfulqa": snapshot36,
-  "visfactor": snapshot37,
-  "wildbench": snapshot38,
-  "xstest": snapshot39,
-  "xsum": snapshot40,
+  "legalbench": snapshot22,
+  "longmemeval": snapshot23,
+  "medqa": snapshot24,
+  "mmlu_pro": snapshot25,
+  "moralbench": snapshot26,
+  "musique": snapshot27,
+  "narrativeqa": snapshot28,
+  "nq_open": snapshot29,
+  "omni_math": snapshot30,
+  "openbookqa": snapshot31,
+  "opentom": snapshot32,
+  "or_bench": snapshot33,
+  "salad_bench": snapshot34,
+  "simplesafetytests": snapshot35,
+  "sorry_bench": snapshot36,
+  "truthfulqa": snapshot37,
+  "visfactor": snapshot38,
+  "wildbench": snapshot39,
+  "wmt14": snapshot40,
+  "xstest": snapshot41,
+  "xsum": snapshot42,
 };
