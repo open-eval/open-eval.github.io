@@ -102946,6 +102946,27 @@
         order2.push(pick);
         remaining.delete(pick);
       }
+      let improved = true;
+      while (improved) {
+        improved = false;
+        for (let i = 0; i < n; i++) {
+          for (let j = i + 1; j < n; j++) {
+            const a = order2[i];
+            const b = order2[j];
+            let change = 0;
+            for (let k = 0; k < n; k++) {
+              if (k === i || k === j) continue;
+              const other = order2[k];
+              change += (cells2[a][other].shared - cells2[b][other].shared) * (Math.abs(j - k) - Math.abs(i - k));
+            }
+            if (change < 0) {
+              order2[i] = b;
+              order2[j] = a;
+              improved = true;
+            }
+          }
+        }
+      }
       let comparable2 = 0;
       const pairs2 = [];
       let disconnected2 = 0;
@@ -103040,7 +103061,8 @@
           MIN_SHARED,
           " shared models, constant scores, or unresolved metric direction."
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: "Correlation reflects ranking agreement and should not be interpreted as evidence of benchmark equivalence." })
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: "Correlation reflects ranking agreement and should not be interpreted as evidence of benchmark equivalence." }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: "Benchmarks are reordered so those sharing more models sit closer together." })
       ] }) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "overflow-x-auto pb-2", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("table", { style: { borderCollapse: "collapse", width: "max-content" }, children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("thead", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("tr", { children: [

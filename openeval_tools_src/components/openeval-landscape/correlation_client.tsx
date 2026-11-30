@@ -172,6 +172,31 @@ export function RedundancyView() {
       remaining.delete(pick);
     }
 
+    // Refine the chain by minimizing axis distance weighted by shared-model count.
+    // Each accepted swap strictly reduces the total, so tied rosters stay stable.
+    let improved = true;
+    while (improved) {
+      improved = false;
+      for (let i = 0; i < n; i++) {
+        for (let j = i + 1; j < n; j++) {
+          const a = order[i];
+          const b = order[j];
+          let change = 0;
+          for (let k = 0; k < n; k++) {
+            if (k === i || k === j) continue;
+            const other = order[k];
+            change += (cells[a][other].shared - cells[b][other].shared)
+              * (Math.abs(j - k) - Math.abs(i - k));
+          }
+          if (change < 0) {
+            order[i] = b;
+            order[j] = a;
+            improved = true;
+          }
+        }
+      }
+    }
+
     // pair stats
     let comparable = 0;
     const pairs: { a: string; b: string; rho: number; shared: number }[] = [];
@@ -282,6 +307,7 @@ export function RedundancyView() {
             <li>Spearman rank correlations are computed over shared models. Lower-is-better metrics are reverse-coded.</li>
             <li>Only measurable correlations are shown. Blank cells indicate &lt;{MIN_SHARED} shared models, constant scores, or unresolved metric direction.</li>
             <li>Correlation reflects ranking agreement and should not be interpreted as evidence of benchmark equivalence.</li>
+            <li>Benchmarks are reordered so those sharing more models sit closer together.</li>
           </ul>
         )}
       </div>
