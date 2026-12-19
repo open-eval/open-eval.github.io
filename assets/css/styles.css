@@ -66,6 +66,12 @@ nav {
   color: var(--ink);
   letter-spacing: 0;
 }
+.nav-logo-icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex: none;
+  border-radius: 50%;
+}
 
 .nav-logo-mark {
   width: 24px;
@@ -925,6 +931,8 @@ nav { position: sticky; }
 .nav-inner { height: auto; min-height: 64px; gap: 1rem; flex-wrap: wrap; padding: 0.5rem 4%; }
 .nav-links { position: static; transform: none; gap: 0.5rem 1.75rem; flex-wrap: wrap; display: flex; }
 .nav-links a { font-size: 0.7rem; white-space: nowrap; display: block; padding: 0.35rem 0; }
+.nav-links a.nav-external-link { display: inline-flex; align-items: center; gap: 0.3rem; }
+.nav-external-icon { width: 0.65rem; height: 0.65rem; flex: none; }
 .nav-links a[aria-current="page"] { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .site-section { scroll-margin-top: var(--nav-height, 8rem); }
 .site-section { background: var(--bg); color: var(--ink); }
