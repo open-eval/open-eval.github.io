@@ -1,5 +1,35 @@
 [
     {
+        "section": "data",
+        "name": "Zekun Li",
+        "date": "Dec 2026",
+        "affiliation": "Google DeepMind",
+        "description": "Thanks to Zekun for sharing SOPBench and its associated agent evaluation data!",
+        "paper": "SOPBench: Evaluating Language Agents at Following Standard Operating Procedures and Constraints",
+        "paper_url": "https://aclanthology.org/2026.emnlp-main.936/",
+        "bibtex": "@inproceedings{li2026sopbench,\n\ttitle={SOPBench: Evaluating Language Agents at Following Standard Operating Procedures and Constraints},\n\tauthor={Li, Zekun and Huang, Shinda and Wang, Jiangtian and Zhang, Nathan and Antoniades, Antonis and Hua, Wenyue and Zhu, Kaijie and Zeng, Sirui and Wang, Chi and Wang, William Yang and Yan, Xifeng},\n\tbooktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n\tyear={2026}\n}"
+    },
+    {
+        "section": "data",
+        "name": "Vivek Khandelwal",
+        "date": "Dec 2026",
+        "affiliation": "CogniSwitch",
+        "description": "Thanks to Vivek for contributing and formatting his evaluation results on SOPBench, marking our first release of agent evaluation data with execution trajectories!",
+        "paper": "Grading the Grader: SOPBench",
+        "paper_url": "https://cogniswitch.ai/research/sopbench",
+        "bibtex": "@misc{cogniswitch2026sopbench,\n\tauthor={{CogniSwitch}},\n\ttitle={Grading the Grader: {SOPBench}},\n\tyear={2026},\n\turl={https://cogniswitch.ai/research/sopbench},\n\tnote={Online research report}\n}"
+    },
+    {
+        "section": "data",
+        "name": "Nikhil Sharma",
+        "date": "Nov 2026",
+        "affiliation": "Johns Hopkins University",
+        "description": "Thanks to Nikhil for sharing his benchmark, NarrativeBench, and the formatted evaluation data!",
+        "paper": "The Narrative Gap: Can LLMs help us Navigate Diverse Narratives Across Languages?",
+        "paper_url": "https://neurips.cc/virtual/2026/loc/sydney/poster/139521",
+        "bibtex": "@inproceedings{sharma2026the,\n\ttitle={The Narrative Gap: Can {LLM}s help us Navigate Diverse Narratives Across Languages?},\n\tauthor={Nikhil Sharma and Kelly Marchisio and Kenton Murray and Ziang Xiao},\n\tbooktitle={The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track},\n\tyear={2026},\n\turl={https://openreview.net/forum?id=KdZIwPil3X}\n}"
+    },
+    {
         "section": "ack",
         "name": "Ben Domingue",
         "affiliation": "Stanford University"
@@ -12,7 +42,7 @@
         "description": "Thanks to Sugam for offering to share his evaluation results across four datasets and help us convert them into the OpenEval schema!",
         "paper": "Compression Is Not Evaluation-Neutral: Fixed RAG Compression Can Distort Reader Comparisons",
         "paper_url": "https://arxiv.org/abs/2606.21807",
-        "bibtex": "@misc{panthi2026compression,\n\ttitle={Compression Is Not Evaluation-Neutral: Fixed RAG Compression Can Distort Reader Comparisons}, \n\tauthor={Sugam Panthi and Rabab Abdelfattah},\n\tyear={2026},\n\teprint={2606.21807},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.CL},\n\turl={https://arxiv.org/abs/2606.21807}, \n}"
+        "bibtex": "@misc{panthi2026compression,\n\ttitle={Compression Is Not Evaluation-Neutral: Fixed RAG Compression Can Distort Reader Comparisons}, \n\tauthor={Sugam Panthi and Rabab Abdelfattah},\n\tyear={2026},\n\teprint={2606.21807},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.CL},\n\turl={https://arxiv.org/abs/2606.21807}\n}"
     },
     {
         "section": "data",
@@ -40,7 +70,7 @@
         ],
         "bibtex": [
             "@misc{zouhar2026LTB,\n\ttitle={Last Translation Benchmark},\n\tauthor={Vilém Zouhar and Niyati Bafna and Mukund Choudhary and Maike Züfle and Sara Rajaee and Pinzhen Chen and Jannis Vamvas and Sara Papi and Ona de Gibert and Bhavitvya Malik and others},\n\teprint={2609.04173},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.CL},\n\tyear={2026},\n\turl={https://arxiv.org/abs/2609.04173}\n}",
-            "@misc{chang2026chikhapolargescalemultilingualbenchmark,\n\ttitle={ChiKhaPo: A Large-Scale Multilingual Benchmark for Evaluating Lexical Comprehension and Generation in Large Language Models}, \n\tauthor={Emily Chang and Niyati Bafna},\n\tyear={2026},\n\teprint={2510.16928},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.CL},\n\turl={https://arxiv.org/abs/2510.16928}, \n}"
+            "@misc{chang2026chikhapolargescalemultilingualbenchmark,\n\ttitle={ChiKhaPo: A Large-Scale Multilingual Benchmark for Evaluating Lexical Comprehension and Generation in Large Language Models}, \n\tauthor={Emily Chang and Niyati Bafna},\n\tyear={2026},\n\teprint={2510.16928},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.CL},\n\turl={https://arxiv.org/abs/2510.16928}\n}"
         ]
     },
     {
@@ -61,7 +91,7 @@
         "description": "Thanks to Joshua for contributing 755K+ responses across 170+ models and seven datasets, with excellent work converting them into the OpenEval schema!",
         "paper": "Item Response Theory for AI Safety",
         "paper_url": "https://arxiv.org/abs/2608.05086",
-        "bibtex": "@misc{rivera2026itemresponsetheoryai,\n\ttitle={Item Response Theory for AI Safety},\n\tauthor={Joshua Fonseca Rivera and Neil Shah and David Demitri Africa and Konstantinos Voudouris},\n\tyear={2026},\n\teprint={2608.05086},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.AI},\n\turl={https://arxiv.org/abs/2608.05086},\n}"
+        "bibtex": "@misc{rivera2026itemresponsetheoryai,\n\ttitle={Item Response Theory for AI Safety},\n\tauthor={Joshua Fonseca Rivera and Neil Shah and David Demitri Africa and Konstantinos Voudouris},\n\tyear={2026},\n\teprint={2608.05086},\n\tarchivePrefix={arXiv},\n\tprimaryClass={cs.AI},\n\turl={https://arxiv.org/abs/2608.05086}\n}"
     },
     {
         "section": "ack",
