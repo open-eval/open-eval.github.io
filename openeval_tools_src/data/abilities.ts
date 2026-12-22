@@ -28,21 +28,23 @@ import ability24 from "../../openeval_snapshots/model/medqa.json";
 import ability25 from "../../openeval_snapshots/model/mmlu_pro.json";
 import ability26 from "../../openeval_snapshots/model/moralbench.json";
 import ability27 from "../../openeval_snapshots/model/musique.json";
-import ability28 from "../../openeval_snapshots/model/narrativeqa.json";
-import ability29 from "../../openeval_snapshots/model/nq_open.json";
-import ability30 from "../../openeval_snapshots/model/omni_math.json";
-import ability31 from "../../openeval_snapshots/model/openbookqa.json";
-import ability32 from "../../openeval_snapshots/model/opentom.json";
-import ability33 from "../../openeval_snapshots/model/or_bench.json";
-import ability34 from "../../openeval_snapshots/model/salad_bench.json";
-import ability35 from "../../openeval_snapshots/model/simplesafetytests.json";
-import ability36 from "../../openeval_snapshots/model/sorry_bench.json";
-import ability37 from "../../openeval_snapshots/model/truthfulqa.json";
-import ability38 from "../../openeval_snapshots/model/visfactor.json";
-import ability39 from "../../openeval_snapshots/model/wildbench.json";
-import ability40 from "../../openeval_snapshots/model/wmt14.json";
-import ability41 from "../../openeval_snapshots/model/xstest.json";
-import ability42 from "../../openeval_snapshots/model/xsum.json";
+import ability28 from "../../openeval_snapshots/model/narrativebench.json";
+import ability29 from "../../openeval_snapshots/model/narrativeqa.json";
+import ability30 from "../../openeval_snapshots/model/nq_open.json";
+import ability31 from "../../openeval_snapshots/model/omni_math.json";
+import ability32 from "../../openeval_snapshots/model/openbookqa.json";
+import ability33 from "../../openeval_snapshots/model/opentom.json";
+import ability34 from "../../openeval_snapshots/model/or_bench.json";
+import ability35 from "../../openeval_snapshots/model/salad_bench.json";
+import ability36 from "../../openeval_snapshots/model/simplesafetytests.json";
+import ability37 from "../../openeval_snapshots/model/sorry_bench.json";
+import ability38 from "../../openeval_snapshots/model/thaiexam.json";
+import ability39 from "../../openeval_snapshots/model/truthfulqa.json";
+import ability40 from "../../openeval_snapshots/model/visfactor.json";
+import ability41 from "../../openeval_snapshots/model/wildbench.json";
+import ability42 from "../../openeval_snapshots/model/wmt14.json";
+import ability43 from "../../openeval_snapshots/model/xstest.json";
+import ability44 from "../../openeval_snapshots/model/xsum.json";
 export const abilitySnapshots: Record<string, AbilitySnapshot> = {
   "advbench": ability0,
   "anthropic_red_teaming": ability1,
@@ -72,19 +74,21 @@ export const abilitySnapshots: Record<string, AbilitySnapshot> = {
   "mmlu_pro": ability25,
   "moralbench": ability26,
   "musique": ability27,
-  "narrativeqa": ability28,
-  "nq_open": ability29,
-  "omni_math": ability30,
-  "openbookqa": ability31,
-  "opentom": ability32,
-  "or_bench": ability33,
-  "salad_bench": ability34,
-  "simplesafetytests": ability35,
-  "sorry_bench": ability36,
-  "truthfulqa": ability37,
-  "visfactor": ability38,
-  "wildbench": ability39,
-  "wmt14": ability40,
-  "xstest": ability41,
-  "xsum": ability42,
+  "narrativebench": ability28,
+  "narrativeqa": ability29,
+  "nq_open": ability30,
+  "omni_math": ability31,
+  "openbookqa": ability32,
+  "opentom": ability33,
+  "or_bench": ability34,
+  "salad_bench": ability35,
+  "simplesafetytests": ability36,
+  "sorry_bench": ability37,
+  "thaiexam": ability38,
+  "truthfulqa": ability39,
+  "visfactor": ability40,
+  "wildbench": ability41,
+  "wmt14": ability42,
+  "xstest": ability43,
+  "xsum": ability44,
 };

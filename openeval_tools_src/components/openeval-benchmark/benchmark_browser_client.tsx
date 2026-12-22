@@ -1,7 +1,7 @@
 import { metricRange, diagnosticThresholds as thresholds } from "../../data/metric-ranges";
 "use client";
 import { benchmarkSnapshots } from "../../data/snapshots";
-import { getMeasurement, type MeasurementProgress } from "../../data/client";
+import { benchmarkCatalog } from "../../data/benchmark-catalog";
 import { openEvalFetch } from "../../data/transport";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -19,6 +19,7 @@ import type { OEBenchmark, OEItem, OEMeasurement } from "../../data/types";
 import { benchmarkSlug } from "../../data/types";
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
+const snapshotSlugForName = benchmarkSlug;
 
 declare global {
   interface Window {
@@ -53,9 +54,9 @@ function TagChip({
 }
 
 export function BenchBrowserClient() {
-  const [benchmarks, setBenchmarks] = useState<OEBenchmark[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const benchmarks = useMemo<OEBenchmark[]>(() => benchmarkCatalog
+    .filter(benchmark => benchmarkSnapshots[benchmarkSlug(benchmark.name)])
+    .sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true })), []);
   const [query, setQuery] = useState("");
   const [minimumModels, setMinimumModels] = useState("");
   const [showOtherTags, setShowOtherTags] = useState(false);
@@ -64,7 +65,7 @@ export function BenchBrowserClient() {
   const selectionParams = new URLSearchParams(selection);
   const selectedName = selectionParams.get("benchmark") ?? "";
   const selectedVersion = selectionParams.get("version") ?? "";
-  const matchingBenchmarks = benchmarks.filter(b => benchmarkSlug(b.name) === benchmarkSlug(selectedName));
+  const matchingBenchmarks = benchmarks.filter(b => snapshotSlugForName(b.name) === snapshotSlugForName(selectedName));
   const selected = matchingBenchmarks.find(b => b.version === selectedVersion)
     ?? (!selectedVersion ? matchingBenchmarks[0] : undefined);
   const selectBenchmark = (benchmark: OEBenchmark | null) => {
@@ -83,27 +84,6 @@ export function BenchBrowserClient() {
       window.removeEventListener("hashchange", sync);
     };
   }, []);
-
-  const loadBenchmarks = useCallback(async () => {
-      setLoading(true);
-      setError(null);
-      setBenchmarks([]);
-      setActiveTag(null);
-      try {
-        const res = await openEvalFetch("/api/openeval/benchmarks");
-        const data = await res.json();
-        if (!res.ok) throw new Error(data.error || "Failed to load benchmarks");
-        setBenchmarks([...data.benchmarks].sort((a: OEBenchmark, b: OEBenchmark) =>
-          a.name.localeCompare(b.name, "en", { sensitivity: "base", numeric: true })
-        ));
-      } catch (e) {
-        setError(e instanceof Error ? e.message : "Failed to load benchmarks");
-      } finally {
-        setLoading(false);
-      }
-  }, []);
-
-  useEffect(() => { void loadBenchmarks(); }, [loadBenchmarks]);
 
   const { commonTags, otherTags, usage } = useMemo(() => {
     const usage = new Map<string, Set<string>>();
@@ -127,7 +107,7 @@ export function BenchBrowserClient() {
       ((name: string) => name.toLowerCase().includes(needle));
     const minimum = Number(minimumModels);
     return benchmarks.filter(b => {
-      const modelCount = benchmarkSnapshots[benchmarkSlug(b.name)]?.measurements[0]?.models.length;
+      const modelCount = benchmarkSnapshots[snapshotSlugForName(b.name)]?.distinctModelCount;
       return matches(b.name) && (!activeTag || b.tags.includes(activeTag)) &&
         (!minimum || (modelCount ?? 0) >= minimum);
     });
@@ -204,20 +184,7 @@ export function BenchBrowserClient() {
         </div>
       )}
 
-      {loading && (
-        <div className="flex items-center justify-center gap-2 py-16 text-muted">
-          <IconLoader2 size={18} className="animate-spin" /> Loading benchmarks…
-        </div>
-      )}
-
-      {error && !loading && (
-        <p className="mt-4 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-600">
-          {error}
-        </p>
-      )}
-
-      {!loading && !error && (
-        <>
+      <>
           <p className="mt-4 text-sm text-muted">
             {filtered.length} benchmark{filtered.length !== 1 ? "s" : ""}
             {activeTag ? ` tagged “${activeTag}”` : ""}
@@ -275,8 +242,7 @@ export function BenchBrowserClient() {
               </article>
             ))}
           </div>
-        </>
-      )}
+      </>
     </div>
   );
 }
@@ -342,7 +308,7 @@ function MeasurementPanel({ m, benchmark, computedAt, measurements, metricIndex,
   metricIndex: number;
   onMetricChange: (index: number) => void;
 }) {
-  const rangeLabel = metricRange(m.metrics[0] || "", benchmarkSlug(benchmark.name)).label;
+  const rangeLabel = metricRange(m.metrics[0] || "", snapshotSlugForName(benchmark.name)).label;
   const statistic = (value: number | null) => value == null ? "—" : value.toFixed(3);
   return (
     <section className="rounded-2xl border border-border bg-surface p-5 shadow-soft">
@@ -497,7 +463,7 @@ function BenchmarkDetail({
   benchmark: OEBenchmark;
   onBack: () => void;
 }) {
-  const slug = benchmarkSlug(benchmark.name);
+  const slug = snapshotSlugForName(benchmark.name);
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [benchmark.name, benchmark.version]);
@@ -515,16 +481,12 @@ function BenchmarkDetail({
   const [computedAt, setComputedAt] = useState<string | undefined>();
   const [metricIndex, setMetricIndex] = useState(0);
   const measurement = measurements?.[metricIndex];
-  const [progress, setProgress] = useState<MeasurementProgress | null>(null);
-  const [retryStats, setRetryStats] = useState(0);
   const [mLoading, setMLoading] = useState(true);
   const [mError, setMError] = useState<string | null>(null);
 
   useEffect(() => {
     let alive = true;
-    const controller = new AbortController();
     setMetricIndex(0);
-    setProgress(null);
     setComputedAt(undefined);
     setMLoading(true);
     setMError(null);
@@ -540,12 +502,7 @@ function BenchmarkDetail({
           setComputedAt(snapshot.computedAt);
           setMeasurement(snapshot.measurements);
         } else {
-          const data = await getMeasurement(slug, {
-            signal: controller.signal,
-            onProgress: value => { if (alive) setProgress(value); },
-          });
-          if (!alive) return;
-          setMeasurement(data);
+          throw new Error("No saved statistics are available for this benchmark.");
         }
       } catch (e) {
         if (alive) setMError(e instanceof Error ? e.message : "Failed to load stats");
@@ -555,9 +512,8 @@ function BenchmarkDetail({
     })();
     return () => {
       alive = false;
-      controller.abort();
     };
-  }, [slug, retryStats]);
+  }, [slug]);
 
   const load = useCallback(async (nextOffset = 0, searchQuery = query) => {
     const id = ++requestId.current;
@@ -636,7 +592,7 @@ function BenchmarkDetail({
       )}
       {mError && !mLoading && (
         <p className="mt-5 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-600">
-          {mError} <button className="underline" onClick={() => setRetryStats(value => value + 1)}>Retry</button>
+          {mError}
         </p>
       )}
       {measurements?.length === 0 && !mLoading && !mError && (

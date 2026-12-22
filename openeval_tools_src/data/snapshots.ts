@@ -28,22 +28,24 @@ import snapshot24 from "../../openeval_snapshots/benchmark/medqa.json";
 import snapshot25 from "../../openeval_snapshots/benchmark/mmlu_pro.json";
 import snapshot26 from "../../openeval_snapshots/benchmark/moralbench.json";
 import snapshot27 from "../../openeval_snapshots/benchmark/musique.json";
-import snapshot28 from "../../openeval_snapshots/benchmark/narrativeqa.json";
-import snapshot29 from "../../openeval_snapshots/benchmark/nq_open.json";
-import snapshot30 from "../../openeval_snapshots/benchmark/omni_math.json";
-import snapshot31 from "../../openeval_snapshots/benchmark/openbookqa.json";
-import snapshot32 from "../../openeval_snapshots/benchmark/opentom.json";
-import snapshot33 from "../../openeval_snapshots/benchmark/or_bench.json";
-import snapshot34 from "../../openeval_snapshots/benchmark/salad_bench.json";
-import snapshot35 from "../../openeval_snapshots/benchmark/simplesafetytests.json";
-import snapshot36 from "../../openeval_snapshots/benchmark/sorry_bench.json";
-import snapshot37 from "../../openeval_snapshots/benchmark/truthfulqa.json";
-import snapshot38 from "../../openeval_snapshots/benchmark/visfactor.json";
-import snapshot39 from "../../openeval_snapshots/benchmark/wildbench.json";
-import snapshot40 from "../../openeval_snapshots/benchmark/wmt14.json";
-import snapshot41 from "../../openeval_snapshots/benchmark/xstest.json";
-import snapshot42 from "../../openeval_snapshots/benchmark/xsum.json";
-export const benchmarkSnapshots: Record<string, { benchmark: string; computedAt: string; measurements: OEMeasurement[] }> = {
+import snapshot28 from "../../openeval_snapshots/benchmark/narrativebench.json";
+import snapshot29 from "../../openeval_snapshots/benchmark/narrativeqa.json";
+import snapshot30 from "../../openeval_snapshots/benchmark/nq_open.json";
+import snapshot31 from "../../openeval_snapshots/benchmark/omni_math.json";
+import snapshot32 from "../../openeval_snapshots/benchmark/openbookqa.json";
+import snapshot33 from "../../openeval_snapshots/benchmark/opentom.json";
+import snapshot34 from "../../openeval_snapshots/benchmark/or_bench.json";
+import snapshot35 from "../../openeval_snapshots/benchmark/salad_bench.json";
+import snapshot36 from "../../openeval_snapshots/benchmark/simplesafetytests.json";
+import snapshot37 from "../../openeval_snapshots/benchmark/sorry_bench.json";
+import snapshot38 from "../../openeval_snapshots/benchmark/thaiexam.json";
+import snapshot39 from "../../openeval_snapshots/benchmark/truthfulqa.json";
+import snapshot40 from "../../openeval_snapshots/benchmark/visfactor.json";
+import snapshot41 from "../../openeval_snapshots/benchmark/wildbench.json";
+import snapshot42 from "../../openeval_snapshots/benchmark/wmt14.json";
+import snapshot43 from "../../openeval_snapshots/benchmark/xstest.json";
+import snapshot44 from "../../openeval_snapshots/benchmark/xsum.json";
+export const benchmarkSnapshots: Record<string, { benchmark: string; computedAt: string; itemCount: number; responseCount: number; distinctModelCount: number; measurements: OEMeasurement[] }> = {
   "advbench": snapshot0,
   "anthropic_red_teaming": snapshot1,
   "bbq": snapshot2,
@@ -72,19 +74,21 @@ export const benchmarkSnapshots: Record<string, { benchmark: string; computedAt:
   "mmlu_pro": snapshot25,
   "moralbench": snapshot26,
   "musique": snapshot27,
-  "narrativeqa": snapshot28,
-  "nq_open": snapshot29,
-  "omni_math": snapshot30,
-  "openbookqa": snapshot31,
-  "opentom": snapshot32,
-  "or_bench": snapshot33,
-  "salad_bench": snapshot34,
-  "simplesafetytests": snapshot35,
-  "sorry_bench": snapshot36,
-  "truthfulqa": snapshot37,
-  "visfactor": snapshot38,
-  "wildbench": snapshot39,
-  "wmt14": snapshot40,
-  "xstest": snapshot41,
-  "xsum": snapshot42,
+  "narrativebench": snapshot28,
+  "narrativeqa": snapshot29,
+  "nq_open": snapshot30,
+  "omni_math": snapshot31,
+  "openbookqa": snapshot32,
+  "opentom": snapshot33,
+  "or_bench": snapshot34,
+  "salad_bench": snapshot35,
+  "simplesafetytests": snapshot36,
+  "sorry_bench": snapshot37,
+  "thaiexam": snapshot38,
+  "truthfulqa": snapshot39,
+  "visfactor": snapshot40,
+  "wildbench": snapshot41,
+  "wmt14": snapshot42,
+  "xstest": snapshot43,
+  "xsum": snapshot44,
 };

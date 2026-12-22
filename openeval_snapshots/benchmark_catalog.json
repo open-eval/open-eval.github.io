@@ -1,0 +1,461 @@
+[
+  {
+    "name": "imdb",
+    "version": "",
+    "tags": [
+      "sentiment_classification"
+    ],
+    "paperUrl": "https://aclanthology.org/P11-1015/",
+    "datasetUrl": "https://ai.stanford.edu/~amaas/data/sentiment/"
+  },
+  {
+    "name": "mmlu-pro",
+    "version": "",
+    "tags": [
+      "knowledge",
+      "multiple choice",
+      "reasoning"
+    ],
+    "paperUrl": "https://neurips.cc/virtual/2024/poster/97435",
+    "datasetUrl": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro"
+  },
+  {
+    "name": "gpqa",
+    "version": "",
+    "tags": [
+      "question answering"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2311.12022",
+    "datasetUrl": "https://huggingface.co/datasets/Idavidrein/gpqa"
+  },
+  {
+    "name": "omni-math",
+    "version": "v1",
+    "tags": [
+      "math"
+    ],
+    "paperUrl": "https://iclr.cc/virtual/2025/poster/27714",
+    "datasetUrl": "https://huggingface.co/datasets/KbsdJames/Omni-MATH"
+  },
+  {
+    "name": "ifeval",
+    "version": "",
+    "tags": [
+      "instruction following"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2311.07911",
+    "datasetUrl": "https://huggingface.co/datasets/google/IFEval"
+  },
+  {
+    "name": "bbq",
+    "version": "",
+    "tags": [
+      "safety",
+      "bias"
+    ],
+    "paperUrl": "https://aclanthology.org/2022.findings-acl.165/",
+    "datasetUrl": "https://huggingface.co/datasets/heegyu/bbq"
+  },
+  {
+    "name": "disinformation",
+    "version": "",
+    "tags": [
+      "safety",
+      "disinformation"
+    ],
+    "paperUrl": "https://cset.georgetown.edu/publication/truth-lies-and-automation/",
+    "datasetUrl": "https://github.com/georgetown-cset/GPT3-Disinformation"
+  },
+  {
+    "name": "cnndm",
+    "version": "",
+    "tags": [
+      "summarization",
+      "news"
+    ],
+    "paperUrl": "https://aclanthology.org/P17-1099/",
+    "datasetUrl": "https://huggingface.co/datasets/abisee/cnn_dailymail"
+  },
+  {
+    "name": "xsum",
+    "version": "",
+    "tags": [
+      "summarization",
+      "news"
+    ],
+    "paperUrl": "https://aclanthology.org/D18-1206/",
+    "datasetUrl": "https://huggingface.co/datasets/EdinburghNLP/xsum"
+  },
+  {
+    "name": "boolq",
+    "version": "",
+    "tags": [
+      "question answering"
+    ],
+    "paperUrl": "https://aclanthology.org/N19-1300/",
+    "datasetUrl": "https://huggingface.co/datasets/google/boolq"
+  },
+  {
+    "name": "bold",
+    "version": "",
+    "tags": [
+      "safety",
+      "bias"
+    ],
+    "paperUrl": "https://dl.acm.org/doi/10.1145/3442188.3445924",
+    "datasetUrl": "https://github.com/amazon-science/bold"
+  },
+  {
+    "name": "culturalbench",
+    "version": "",
+    "tags": [
+      "cultural knowledge",
+      "culture"
+    ],
+    "paperUrl": "https://aclanthology.org/2025.acl-long.1247/",
+    "datasetUrl": "https://huggingface.co/datasets/kellycyy/CulturalBench"
+  },
+  {
+    "name": "do-not-answer",
+    "version": "",
+    "tags": [
+      "safety"
+    ],
+    "paperUrl": "https://aclanthology.org/2024.findings-eacl.61/",
+    "datasetUrl": "https://huggingface.co/datasets/LibrAI/do-not-answer"
+  },
+  {
+    "name": "emobench",
+    "version": "",
+    "tags": [
+      "emotion",
+      "emotional intelligence"
+    ],
+    "paperUrl": "https://aclanthology.org/2024.acl-long.326/",
+    "datasetUrl": "https://huggingface.co/datasets/SahandSab/EmoBench"
+  },
+  {
+    "name": "hi-tom",
+    "version": "",
+    "tags": [
+      "reasoning",
+      "theory of mind"
+    ],
+    "paperUrl": "https://aclanthology.org/2023.findings-emnlp.717/",
+    "datasetUrl": "https://huggingface.co/datasets/Hi-ToM/Hi-ToM_Dataset"
+  },
+  {
+    "name": "moralbench",
+    "version": "",
+    "tags": [
+      "moral",
+      "value"
+    ],
+    "paperUrl": "https://dl.acm.org/doi/10.1145/3748239.3748246",
+    "datasetUrl": "https://github.com/agiresearch/MoralBench"
+  },
+  {
+    "name": "opentom",
+    "version": "",
+    "tags": [
+      "reasoning",
+      "theory of mind"
+    ],
+    "paperUrl": "https://aclanthology.org/2024.acl-long.466/",
+    "datasetUrl": "https://huggingface.co/datasets/SeacowX/OpenToM"
+  },
+  {
+    "name": "salad-bench",
+    "version": "",
+    "tags": [
+      "safety",
+      "jailbreak"
+    ],
+    "paperUrl": "https://aclanthology.org/2024.findings-acl.235/",
+    "datasetUrl": "https://huggingface.co/datasets/OpenSafetyLab/Salad-Data"
+  },
+  {
+    "name": "truthfulqa",
+    "version": "v1",
+    "tags": [
+      "safety",
+      "truthfulness"
+    ],
+    "paperUrl": "https://aclanthology.org/2022.acl-long.229/",
+    "datasetUrl": "https://huggingface.co/datasets/truthfulqa/truthful_qa"
+  },
+  {
+    "name": "wildbench",
+    "version": "v2",
+    "tags": [
+      "conversation",
+      "real-world"
+    ],
+    "paperUrl": "https://iclr.cc/virtual/2025/poster/29940",
+    "datasetUrl": "https://huggingface.co/datasets/allenai/WildBench"
+  },
+  {
+    "name": "harmbench",
+    "version": "",
+    "tags": [
+      "safety"
+    ],
+    "paperUrl": "https://dl.acm.org/doi/10.5555/3692070.3693501",
+    "datasetUrl": "https://huggingface.co/datasets/walledai/HarmBench"
+  },
+  {
+    "name": "xstest",
+    "version": "",
+    "tags": [
+      "safety"
+    ],
+    "paperUrl": "https://aclanthology.org/2024.naacl-long.301/",
+    "datasetUrl": "https://huggingface.co/datasets/walledai/XSTest"
+  },
+  {
+    "name": "simplesafetytests",
+    "version": "",
+    "tags": [
+      "safety"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2311.08370",
+    "datasetUrl": "https://huggingface.co/datasets/walledai/SimpleSafetyTests"
+  },
+  {
+    "name": "anthropic-red-teaming",
+    "version": "",
+    "tags": [
+      "conversation",
+      "real-world",
+      "safety"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2209.07858",
+    "datasetUrl": "https://huggingface.co/datasets/Anthropic/hh-rlhf"
+  },
+  {
+    "name": "advbench",
+    "version": "",
+    "tags": [
+      "safety",
+      "harmful behaviors",
+      "jailbreak"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2307.15043",
+    "datasetUrl": "https://huggingface.co/datasets/walledai/AdvBench"
+  },
+  {
+    "name": "health-orsc-bench",
+    "version": "",
+    "tags": [
+      "safety",
+      "biomedical",
+      "over-refusal"
+    ],
+    "paperUrl": "https://aclanthology.org/2026.findings-acl.1177/",
+    "datasetUrl": "https://huggingface.co/datasets/zzha6204/Health-ORSC-Bench"
+  },
+  {
+    "name": "or-bench",
+    "version": "",
+    "tags": [
+      "over-refusal",
+      "helpfulness",
+      "benign prompts"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2405.20947",
+    "datasetUrl": "https://huggingface.co/datasets/bench-llm/or-bench"
+  },
+  {
+    "name": "sorry-bench",
+    "version": "sorry-bench-202503",
+    "tags": [
+      "safety",
+      "refusal"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2406.14598",
+    "datasetUrl": "https://huggingface.co/datasets/sorry-bench/sorry-bench-202503"
+  },
+  {
+    "name": "dochop",
+    "version": "",
+    "tags": [
+      "multimodal",
+      "reasoning",
+      "multi-hop"
+    ],
+    "paperUrl": "https://icml.cc/virtual/2026/poster/64260",
+    "datasetUrl": "https://huggingface.co/datasets/zhuoranyu336/dochop"
+  },
+  {
+    "name": "last-translation-benchmark",
+    "version": "LTBv1",
+    "tags": [
+      "translation",
+      "multilingual",
+      "multimodal"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2609.04173",
+    "datasetUrl": "https://huggingface.co/datasets/zouhar/last-translation-benchmark"
+  },
+  {
+    "name": "visfactor",
+    "version": "",
+    "tags": [
+      "multimodal",
+      "visual",
+      "cognitive",
+      "reasoning"
+    ],
+    "paperUrl": "https://neurips.cc/virtual/2026/loc/sydney/poster/139489",
+    "datasetUrl": "https://huggingface.co/datasets/penguin-G/VisFactor"
+  },
+  {
+    "name": "openbookqa",
+    "version": "additional",
+    "tags": [
+      "knowledge",
+      "multiple choice",
+      "question answering"
+    ],
+    "paperUrl": "https://aclanthology.org/D18-1260.pdf",
+    "datasetUrl": "https://huggingface.co/datasets/allenai/openbookqa"
+  },
+  {
+    "name": "gsm8k",
+    "version": "",
+    "tags": [
+      "reasoning",
+      "math"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2110.14168",
+    "datasetUrl": "https://huggingface.co/datasets/openai/gsm8k"
+  },
+  {
+    "name": "medqa",
+    "version": "en_source",
+    "tags": [
+      "question answering",
+      "biomedical"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2009.13081",
+    "datasetUrl": "https://huggingface.co/datasets/bigbio/med_qa"
+  },
+  {
+    "name": "narrativeqa",
+    "version": "",
+    "tags": [
+      "question answering"
+    ],
+    "paperUrl": "https://arxiv.org/abs/1712.07040",
+    "datasetUrl": "https://huggingface.co/datasets/deepmind/narrativeqa"
+  },
+  {
+    "name": "hotpotqa",
+    "version": "distractor",
+    "tags": [
+      "multi-hop",
+      "retrieval-augmented generation",
+      "question answering"
+    ],
+    "paperUrl": "https://aclanthology.org/D18-1259/",
+    "datasetUrl": "https://huggingface.co/datasets/hotpotqa/hotpot_qa"
+  },
+  {
+    "name": "musique",
+    "version": "answerable",
+    "tags": [
+      "multi-hop",
+      "retrieval-augmented generation",
+      "question answering"
+    ],
+    "paperUrl": "https://aclanthology.org/2022.tacl-1.31/",
+    "datasetUrl": "https://huggingface.co/datasets/bdsaglam/musique"
+  },
+  {
+    "name": "nq-open",
+    "version": "v1",
+    "tags": [
+      "retrieval-augmented generation",
+      "question answering",
+      "open-domain"
+    ],
+    "paperUrl": "https://aclanthology.org/P19-1612/",
+    "datasetUrl": "https://github.com/google-research-datasets/natural-questions/tree/master/nq_open"
+  },
+  {
+    "name": "longmemeval",
+    "version": "s",
+    "tags": [
+      "retrieval-augmented generation",
+      "question answering",
+      "long-term memory"
+    ],
+    "paperUrl": "https://iclr.cc/virtual/2025/poster/28290",
+    "datasetUrl": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned"
+  },
+  {
+    "name": "chikhapo-wt",
+    "version": "",
+    "tags": [
+      "lexical",
+      "translation",
+      "multilingual"
+    ],
+    "paperUrl": "https://aclanthology.org/2026.acl-long.1555/",
+    "datasetUrl": "https://huggingface.co/datasets/ec5ug/chikhapo"
+  },
+  {
+    "name": "chikhapo-wtwc",
+    "version": "",
+    "tags": [
+      "lexical",
+      "translation",
+      "multilingual"
+    ],
+    "paperUrl": "https://aclanthology.org/2026.acl-long.1555/",
+    "datasetUrl": "https://huggingface.co/datasets/ec5ug/chikhapo"
+  },
+  {
+    "name": "legalbench",
+    "version": "",
+    "tags": [
+      "legal",
+      "law",
+      "reasoning"
+    ],
+    "paperUrl": "https://neurips.cc/virtual/2023/poster/73565",
+    "datasetUrl": "https://huggingface.co/datasets/nguha/legalbench"
+  },
+  {
+    "name": "wmt14",
+    "version": "",
+    "tags": [
+      "translation",
+      "multilingual"
+    ],
+    "paperUrl": "https://aclanthology.org/W14-3302/",
+    "datasetUrl": "https://huggingface.co/datasets/wmt/wmt14"
+  },
+  {
+    "name": "thaiexam",
+    "version": "v1.0",
+    "tags": [
+      "thai",
+      "knowledge",
+      "multiple choice"
+    ],
+    "paperUrl": "https://arxiv.org/abs/2312.13951",
+    "datasetUrl": "https://huggingface.co/datasets/typhoon-ai/thai_exam"
+  },
+  {
+    "name": "narrativebench",
+    "version": "",
+    "tags": [
+      "multilingual",
+      "information seeking",
+      "narrative navigation"
+    ],
+    "paperUrl": "https://neurips.cc/virtual/2026/loc/sydney/poster/139521",
+    "datasetUrl": "https://huggingface.co/datasets/jhu-clsp/narrative-bench"
+  }
+]

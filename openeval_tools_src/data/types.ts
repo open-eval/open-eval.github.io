@@ -47,8 +47,7 @@ export interface OEMeasurement {
   binary: boolean; // true when every score is 0 or 1
 }
 
-// The 24 valid `item` splits in the dataset (one per benchmark), used as the
-// selectable benchmarks for browsing/importing. Slugs are the real split names.
+// Canonical benchmark labels used by the snapshot-backed browser and data tools.
 export const ITEM_SPLITS: { slug: string; label: string }[] = [
   { slug: "mmlu_pro", label: "MMLU-Pro" },
   { slug: "gpqa", label: "GPQA" },
@@ -74,6 +73,27 @@ export const ITEM_SPLITS: { slug: string; label: string }[] = [
   { slug: "simplesafetytests", label: "SimpleSafetyTests" },
   { slug: "do_not_answer", label: "Do-Not-Answer" },
   { slug: "anthropic_red_teaming", label: "Anthropic Red-Teaming" },
+  { slug: "advbench", label: "AdvBench" },
+  { slug: "chikhapo_wt", label: "ChiKhaPo (WT)" },
+  { slug: "chikhapo_wtwc", label: "ChiKhaPo (WT+WC)" },
+  { slug: "dochop", label: "DocHop" },
+  { slug: "gsm8k", label: "GSM8K" },
+  { slug: "health_orsc_bench", label: "Health ORSC Bench" },
+  { slug: "hotpotqa", label: "HotpotQA" },
+  { slug: "last_translation_benchmark", label: "Last Translation Benchmark" },
+  { slug: "legalbench", label: "LegalBench" },
+  { slug: "longmemeval", label: "LongMemEval" },
+  { slug: "medqa", label: "MedQA" },
+  { slug: "musique", label: "MuSiQue" },
+  { slug: "narrativebench", label: "NarrativeBench" },
+  { slug: "narrativeqa", label: "NarrativeQA" },
+  { slug: "nq_open", label: "NQ-Open" },
+  { slug: "openbookqa", label: "OpenBookQA" },
+  { slug: "or_bench", label: "OR-Bench" },
+  { slug: "sorry_bench", label: "Sorry-Bench" },
+  { slug: "thaiexam", label: "ThaiExam" },
+  { slug: "visfactor", label: "VisFactor" },
+  { slug: "wmt14", label: "WMT14" },
 ];
 
 export const ITEM_SPLIT_SLUGS = new Set(ITEM_SPLITS.map((s) => s.slug));

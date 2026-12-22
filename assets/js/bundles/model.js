@@ -40015,6 +40015,760 @@
     }
   };
 
+  // openeval_snapshots/benchmark/narrativebench.json
+  var narrativebench_default = {
+    itemCount: 5760,
+    responseCount: 68942,
+    distinctModelCount: 17,
+    distinctModelItemPairs: 57422,
+    duplicateResponsesRemoved: 11520,
+    conflictingDuplicateRows: 0,
+    conflictingDuplicateExamples: [],
+    measurements: [
+      {
+        metrics: [
+          "narrative_f1"
+        ],
+        itemCount: 5760,
+        totalResponses: 68942,
+        loadedResponses: 68942,
+        minimumItems: 576,
+        modelCount: 17,
+        scoredResponses: 38285,
+        excludedModelCount: 0,
+        avgScore: 0.429670612542061,
+        medianScore: 0.3791329226420276,
+        standardError: 0.052791310883282296,
+        discrimination: 0.21116524353312918,
+        refCoverage: 1,
+        bounded: true,
+        binary: false,
+        best: {
+          name: "gemini-4-argon",
+          n: 3840,
+          coverage: 0.6666666666666666,
+          mean: 0.8366896323930725
+        },
+        worst: {
+          name: "Qwen/Qwen3.5-0.8B",
+          n: 1920,
+          coverage: 0.3333333333333333,
+          mean: 0.05038366357636575
+        },
+        models: [
+          {
+            name: "gemini-4-argon",
+            n: 3840,
+            coverage: 0.6666666666666666,
+            mean: 0.8366896323930725
+          },
+          {
+            name: "gemini-4-carbon",
+            n: 3725,
+            coverage: 0.6467013888888888,
+            mean: 0.8149728609775576
+          },
+          {
+            name: "gemini-4-hydrogen",
+            n: 3840,
+            coverage: 0.6666666666666666,
+            mean: 0.7794840514669694
+          },
+          {
+            name: "gemini-3.8-flash",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.5889233656329518
+          },
+          {
+            name: "gemini-2.5-pro",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.4970682096962236
+          },
+          {
+            name: "gemini-2.5-flash",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.4327341172254466
+          },
+          {
+            name: "google/gemma-4-26B-A4B-it",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.4142620297445569
+          },
+          {
+            name: "kimi-k2.6",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.40079702140958284
+          },
+          {
+            name: "gpt-5.4-mini-2026-03-17",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.3791329226420276
+          },
+          {
+            name: "Qwen/Qwen3.5-9B",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.3733761629491296
+          },
+          {
+            name: "deepseek-ai/DeepSeek-V4-Flash",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.3575811280102424
+          },
+          {
+            name: "openai/gpt-oss-120b",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.34406698580263634
+          },
+          {
+            name: "gpt-6-luna",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.3410933016126031
+          },
+          {
+            name: "openai/gpt-oss-20b",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.25318234601194556
+          },
+          {
+            name: "CohereLabs/c4ai-command-a-03-2025",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.2504601138122101
+          },
+          {
+            name: "Qwen/Qwen3.5-9B-Base",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.19019250025151582
+          },
+          {
+            name: "Qwen/Qwen3.5-0.8B",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.05038366357636575
+          }
+        ],
+        split: "narrativebench"
+      },
+      {
+        metrics: [
+          "narrative_recall"
+        ],
+        itemCount: 5760,
+        totalResponses: 68942,
+        loadedResponses: 68942,
+        minimumItems: 576,
+        modelCount: 17,
+        scoredResponses: 19137,
+        excludedModelCount: 0,
+        avgScore: 0.6214145093519552,
+        medianScore: 0.6998815912097162,
+        standardError: 0.057768061674935776,
+        discrimination: 0.23107224669974313,
+        refCoverage: 1,
+        bounded: true,
+        binary: false,
+        best: {
+          name: "gemini-4-argon",
+          n: 1920,
+          coverage: 0.3333333333333333,
+          mean: 0.8724630606661856
+        },
+        worst: {
+          name: "Qwen/Qwen3.5-9B-Base",
+          n: 960,
+          coverage: 0.16666666666666666,
+          mean: 0.08790509259259259
+        },
+        models: [
+          {
+            name: "gemini-4-argon",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.8724630606661856
+          },
+          {
+            name: "gemini-4-carbon",
+            n: 1857,
+            coverage: 0.3223958333333333,
+            mean: 0.8631707683807845
+          },
+          {
+            name: "gemini-4-hydrogen",
+            n: 1920,
+            coverage: 0.3333333333333333,
+            mean: 0.8403905686327562
+          },
+          {
+            name: "gemini-3.8-flash",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.8283039096320346
+          },
+          {
+            name: "gemini-2.5-pro",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.7943049543049543
+          },
+          {
+            name: "gemini-2.5-flash",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.7433831243987494
+          },
+          {
+            name: "openai/gpt-oss-120b",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.7369991206709957
+          },
+          {
+            name: "kimi-k2.6",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.7295760055916306
+          },
+          {
+            name: "google/gemma-4-26B-A4B-it",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.6998815912097162
+          },
+          {
+            name: "deepseek-ai/DeepSeek-V4-Flash",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.6481995550745551
+          },
+          {
+            name: "gpt-5.4-mini-2026-03-17",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.6226213023088023
+          },
+          {
+            name: "Qwen/Qwen3.5-9B",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.5886619543650794
+          },
+          {
+            name: "CohereLabs/c4ai-command-a-03-2025",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.5026930765993266
+          },
+          {
+            name: "gpt-6-luna",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.4813495821308321
+          },
+          {
+            name: "openai/gpt-oss-20b",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.40543184824434825
+          },
+          {
+            name: "Qwen/Qwen3.5-0.8B",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.11871114417989417
+          },
+          {
+            name: "Qwen/Qwen3.5-9B-Base",
+            n: 960,
+            coverage: 0.16666666666666666,
+            mean: 0.08790509259259259
+          }
+        ],
+        split: "narrativebench"
+      }
+    ],
+    schemaVersion: 1,
+    benchmark: "narrativebench",
+    computedAt: "2026-12-22T17:13:28.915388+00:00",
+    source: {
+      dataset: "Open-Eval-Commons/OpenEval",
+      parquetRevision: "b94c819824bd2172b46956f9ba03ae89b6428839",
+      observedMainRevision: "3be55d5287422e869e8b6d01131ef6f55787c393",
+      files: [
+        {
+          config: "item",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.item/train/0000.parquet",
+          rows: 5760,
+          bytes: 1762101,
+          sha256: "ab3b77d4d789ad9572d68596a4dec60542a4c4e79f51f6ba665063d7048f8009"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0000.parquet",
+          rows: 1095,
+          bytes: 138134458,
+          sha256: "ac019396da7dcb49547a9e9d90c3fc4853cc859cab99b805b50d9c62f526254d"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0001.parquet",
+          rows: 1095,
+          bytes: 145051816,
+          sha256: "7c64f7581be12c38d26b7d3c4659447dca6abca7f4a9eeac435c153529ceb25f"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0002.parquet",
+          rows: 1095,
+          bytes: 139869745,
+          sha256: "b932960e19a7b49ed123c010f52b9bfa1790bb570fa5f118749aff5d080b2825"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0003.parquet",
+          rows: 1095,
+          bytes: 128029698,
+          sha256: "884673dbf72345163f2dd0f24a8eb5bec398bdfc913f66599d304a9b81cad5ef"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0004.parquet",
+          rows: 1095,
+          bytes: 143481921,
+          sha256: "c77eaa13e7d1fee562597e80ed5b70bece43fb12eeadfc994c5150394de0e2d3"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0005.parquet",
+          rows: 1095,
+          bytes: 112032146,
+          sha256: "baf9df7c1a39a3fdd107c376680a67a7281db4d8b54799e24760e84fbb190b7e"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0006.parquet",
+          rows: 1095,
+          bytes: 108096483,
+          sha256: "8264ba28515a09f8370429272157ed1fd34ce13a32bec0c9bcd8e954491700db"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0007.parquet",
+          rows: 1095,
+          bytes: 100680207,
+          sha256: "37eb9029cad2354e4eaf356472a1106969ae6135fcb9dbcf1d5110655975eb0a"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0008.parquet",
+          rows: 1095,
+          bytes: 105082285,
+          sha256: "b564efe65e00488eac6a42b2407bb0654dcc8569822ea65537b8ae7153f69997"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0009.parquet",
+          rows: 1095,
+          bytes: 119358500,
+          sha256: "ce4cdaba97d38495a09390aa8802ff5caa1fa76dc2c1c76e0d06b5497949717a"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0010.parquet",
+          rows: 1095,
+          bytes: 105641338,
+          sha256: "1e1dc58f6fbe9298048407c92fdb81d2de85aceabc10cc34d6e77c055bdfb39c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0011.parquet",
+          rows: 1095,
+          bytes: 107397246,
+          sha256: "4cb9bd4f98b6f43d50ea8a81f233d79f174ec940450f42254220d685a25eb848"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0012.parquet",
+          rows: 1095,
+          bytes: 130816733,
+          sha256: "e356eb3064774591be806c2336f2e6e881460ea016c4f3ea589317c05232f9d5"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0013.parquet",
+          rows: 1095,
+          bytes: 108884019,
+          sha256: "114c7f95c3ee0d24124a01c44125a98c5f9d9cd9bd6c179bee45bae3305c2fb9"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0014.parquet",
+          rows: 1095,
+          bytes: 132416764,
+          sha256: "99b2170a5800a3269b5786dfa6885c5b0e70812930b52d48803c47d680bfe200"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0015.parquet",
+          rows: 1095,
+          bytes: 136266440,
+          sha256: "8032a3cb5dfa1fd68c93b71419d6311a2920a202a62775c95351696bfce92654"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0016.parquet",
+          rows: 1095,
+          bytes: 143224730,
+          sha256: "efade245c1daacd10f921f34b27b1030593d32a85549d6275e08d7496dd4f9a6"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0017.parquet",
+          rows: 1095,
+          bytes: 146930761,
+          sha256: "35305555d2fc67f40a7dbaa34b2dd985ed9f7bffb1505504e85aaee6e089a63b"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0018.parquet",
+          rows: 1095,
+          bytes: 244512818,
+          sha256: "d777846cc46a0efa5bdb3298f7b558d655a824fd9dcff772df0ab0613dbbe917"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0019.parquet",
+          rows: 1095,
+          bytes: 324973441,
+          sha256: "433137ba3e6b6b84598bd6a67e930c7faef007fd539465c9c66aa8c66e67061b"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0020.parquet",
+          rows: 1094,
+          bytes: 322604336,
+          sha256: "7379042ac355da6ad7bce924d29dea31c6d2af1d616afa5452a0ef27658af05e"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0021.parquet",
+          rows: 1094,
+          bytes: 89031848,
+          sha256: "1b171a49280972a9b38654472c1908f48cd94d7c1aeb4b751dec4674e3a4aadf"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0022.parquet",
+          rows: 1094,
+          bytes: 91856491,
+          sha256: "be8d31872f2c9cdb609789b07e4050e63e8203058608e3735caad12eb7b8ef5a"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0023.parquet",
+          rows: 1094,
+          bytes: 100532476,
+          sha256: "70b96938258ee2d551a2a2a35f88081c43dfedd1bda0ea80e90203ade0f5a2b2"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0024.parquet",
+          rows: 1094,
+          bytes: 76046420,
+          sha256: "0eddbd510176010604ca01e9e16b512fd6228fabdfbc6ad310281b1ba5474f1c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0025.parquet",
+          rows: 1094,
+          bytes: 88499440,
+          sha256: "96e89fb0c314cc607d91472ae3177c4cc5223c1e3558a825c61cd9a27caf08af"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0026.parquet",
+          rows: 1094,
+          bytes: 80715616,
+          sha256: "e2b9d733f7e4385c067f6df13b8d897630cff3d6e6cfe05112f538b3e1f6ed33"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0027.parquet",
+          rows: 1094,
+          bytes: 85800852,
+          sha256: "964c08f547e3bf644276ae3927aecf423247e211cd7d4cdaa0dee7a949348057"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0028.parquet",
+          rows: 1094,
+          bytes: 89215739,
+          sha256: "504c1db0edad07ecae132a5e239b39b0d8183a313c5c4ceb386700dc6bf7c3a8"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0029.parquet",
+          rows: 1094,
+          bytes: 100115288,
+          sha256: "684e002e5934f0e6f9e631914abafa0ce08f2d0d0da6ddb2a79c0ffdc228800c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0030.parquet",
+          rows: 1094,
+          bytes: 115914324,
+          sha256: "b8cfc9f33bb52959123717ca97f16a69a4f7e74fb495ad8a477cbbee570ec877"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0031.parquet",
+          rows: 1094,
+          bytes: 69732339,
+          sha256: "9a8fb433622b17ba9fabcb351a73033d555d0c0dffc6b0ca5fc3466931698e62"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0032.parquet",
+          rows: 1094,
+          bytes: 75482392,
+          sha256: "30cfe90b3a313f95d7890ee270c7713ed0bc9174ba6e2b0670f08de4263671ad"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0033.parquet",
+          rows: 1094,
+          bytes: 77361454,
+          sha256: "73fa06b36afd3212539eeab805c0e99fb343be24dc1df8efb52d8dccb72bb278"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0034.parquet",
+          rows: 1094,
+          bytes: 81686133,
+          sha256: "4a813ba4281c533028956d1ea304e822532816530156a97cf24e34b76994f8e5"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0035.parquet",
+          rows: 1094,
+          bytes: 94614095,
+          sha256: "60982d6f27f650a814a1fb20ec11a4f06875ea359146b15ac2f90c4ab247067f"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0036.parquet",
+          rows: 1094,
+          bytes: 88413290,
+          sha256: "e2593289dbed3467c9fce1f5e52354d8af6d046400198a382219ffb9924afbc2"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0037.parquet",
+          rows: 1094,
+          bytes: 93191633,
+          sha256: "eb8cdf96a7aced6b2a8735195143ec2af97e31fd4be65dab29927b0091a8a9b6"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0038.parquet",
+          rows: 1094,
+          bytes: 128493248,
+          sha256: "817da83ed28a6db389f53d67c08eda9f6da52f8a3173cd29eb4b1d241d1303c0"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0039.parquet",
+          rows: 1094,
+          bytes: 229604714,
+          sha256: "ab8223327382fa4de2a8b7600ff59ea80ccafd1cb419d9071567d48856155078"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0040.parquet",
+          rows: 1094,
+          bytes: 317169154,
+          sha256: "c96f2ebf23b5fa0dbcf0fb630cb42c56de1ea534f9eeb6be8e39cf9eaf32f7b5"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0041.parquet",
+          rows: 1094,
+          bytes: 314276017,
+          sha256: "8f6a2c3e59a2357d07d7d6bdd5374a62d4c01d7a5704b80709b626ccba4f51ed"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0042.parquet",
+          rows: 1094,
+          bytes: 179296134,
+          sha256: "2f70464b55c8270d11dba0d9b4972627e63dc2ee839204f5b9be254a38cd5081"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0043.parquet",
+          rows: 1094,
+          bytes: 91206183,
+          sha256: "9246f0346d9abc4820351ea3d22d18ad5806f2613533ba44d72319616224b719"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0044.parquet",
+          rows: 1094,
+          bytes: 99936267,
+          sha256: "0f22396f9d0044d6f634a2fb832e3ffc8eb4aa3526812a94d19c579497272c50"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0045.parquet",
+          rows: 1094,
+          bytes: 75951571,
+          sha256: "846302280f4fb0b08f44a2dcb4634c6b3200df77db0db55a637c3ba4cf3d1687"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0046.parquet",
+          rows: 1094,
+          bytes: 88760303,
+          sha256: "0ea8cdd9479e360db3236a2844c77313a7bb5b920154c94a839828c3286a4829"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0047.parquet",
+          rows: 1094,
+          bytes: 77047724,
+          sha256: "0992728d05466c954f1639ade1591bb5f311829518bc1c4c448b1a15ee1131a1"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0048.parquet",
+          rows: 1094,
+          bytes: 82694592,
+          sha256: "c38337a1818281e5c9c512ff88f678adffe437afb861a1cda31f8b79370dc0f9"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0049.parquet",
+          rows: 1094,
+          bytes: 83194740,
+          sha256: "a2ebdce53e25f00b0809f4bdf2fe19875224cbf94dd16caaafa2bd8103638a0c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0050.parquet",
+          rows: 1094,
+          bytes: 98014300,
+          sha256: "316839726c6d1b6de31ef82143580278e9da9d6fb49a0748ad8d8d0105e07abc"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0051.parquet",
+          rows: 1094,
+          bytes: 109061995,
+          sha256: "78e124bd1f71d36d6e042499f81d70a7b3afc21bd936fe2094218e01bec65d9e"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0052.parquet",
+          rows: 1094,
+          bytes: 137135610,
+          sha256: "5ffc2bef7edf19dac81daae7dfe8fde92ced931c0daae3aaa6e8f679e5218062"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0053.parquet",
+          rows: 1094,
+          bytes: 72367406,
+          sha256: "89ce31649c919eb8e7705aa59df346813c17cbeb7d6001ed273e51c48d9f944c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0054.parquet",
+          rows: 1094,
+          bytes: 78405548,
+          sha256: "1021d00cfc071f1a3208f20057e65a007666f284cef7212135232bd4dbb92d60"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0055.parquet",
+          rows: 1094,
+          bytes: 75972776,
+          sha256: "6392cbe0ae2ac899a3cace67d8402ebc368fba0b544cdc878a1f03dfa260452d"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0056.parquet",
+          rows: 1094,
+          bytes: 95518305,
+          sha256: "dc981d75bef96887414b4a5bf2f26cdecc04a3c7f47715884d3a9fb044698011"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0057.parquet",
+          rows: 1094,
+          bytes: 88767086,
+          sha256: "0ad92ca99976921fbcf4f918c931f5c09085cc124221a743cccc4786f78fcacb"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0058.parquet",
+          rows: 1094,
+          bytes: 90301242,
+          sha256: "cdc825509c31ec92aa1068845c397545314b9e262984bfa42c8a1c1b79482292"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0059.parquet",
+          rows: 1094,
+          bytes: 122886600,
+          sha256: "0335f3eaf748f17e69367a7b108c81d6c35a50c7c02b81a99e1d7f110f9afbb2"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0060.parquet",
+          rows: 1094,
+          bytes: 219074426,
+          sha256: "8ec4b7cfe8372fbb1d4d0ec83b6e4079a9c30b422b44635d1624a23c7993944f"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0061.parquet",
+          rows: 1094,
+          bytes: 308767924,
+          sha256: "32e3a0dcbf09ff4ec5c3d68e0c3a5456b952d9b41eb228cdf6bf428d6874bb41"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0062.parquet",
+          rows: 1094,
+          bytes: 315883345,
+          sha256: "497dd6037762768e7abff9887b83d11cfd9053aa2ce4030cec217d47eff253e6"
+        }
+      ]
+    },
+    rules: {
+      coverageThreshold: 0.1,
+      coverageDenominator: "Distinct benchmark item IDs",
+      coverageNumerator: "Distinct items with a finite score for the metric after deduplication",
+      deduplication: "One response per model.name \xD7 item_id; lexicographically smallest response_id; identical IDs use the first row in sorted Parquet filename and row order",
+      aggregation: "Each model mean uses its available items; average, median and SE are across equally weighted model means",
+      standardError: "Sample standard deviation of model means / sqrt(number of retained models); null for fewer than two",
+      metricHandling: "Separate statistics and coverage filtering per metric; exclude -1 for safety_llama_score and *_correctness before coverage and aggregation",
+      itemSet: "All available items per retained model; no common-item intersection",
+      limitations: "Models can cover different item sets; SE assumes independent model means. Converted Parquet revision pins the exact data; observed main revision is recorded separately."
+    }
+  };
+
   // openeval_snapshots/benchmark/narrativeqa.json
   var narrativeqa_default = {
     itemCount: 470,
@@ -58662,6 +59416,2342 @@
     }
   };
 
+  // openeval_snapshots/benchmark/thaiexam.json
+  var thaiexam_default = {
+    itemCount: 565,
+    responseCount: 23730,
+    distinctModelCount: 42,
+    distinctModelItemPairs: 23730,
+    duplicateResponsesRemoved: 0,
+    conflictingDuplicateRows: 0,
+    conflictingDuplicateExamples: [],
+    measurements: [
+      {
+        metrics: [
+          "exact_match"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4631268436578171,
+        medianScore: 0.47168141592920354,
+        standardError: 0.021303820214930276,
+        discrimination: 0.13641100756813193,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6212389380530974
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5858407079646017
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5752212389380531
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5398230088495575
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5238938053097345
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5168141592920354
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5097345132743363
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.4920353982300885
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4725663716814159
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46017699115044247
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45309734513274336
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4389380530973451
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.38761061946902653
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35221238938053095
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.31504424778761064
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.2991150442477876
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.27964601769911507
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "exact_match@5"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4631268436578171,
+        medianScore: 0.47168141592920354,
+        standardError: 0.021303820214930276,
+        discrimination: 0.13641100756813193,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6212389380530974
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5858407079646017
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5752212389380531
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5398230088495575
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5238938053097345
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5168141592920354
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5097345132743363
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.4920353982300885
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4725663716814159
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46017699115044247
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45309734513274336
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4389380530973451
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.38761061946902653
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35221238938053095
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.31504424778761064
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.2991150442477876
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.27964601769911507
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "prefix_exact_match"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4631268436578171,
+        medianScore: 0.47168141592920354,
+        standardError: 0.021303820214930276,
+        discrimination: 0.13641100756813193,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6212389380530974
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5858407079646017
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5752212389380531
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5398230088495575
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5238938053097345
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5168141592920354
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5097345132743363
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.4920353982300885
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4725663716814159
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46017699115044247
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45309734513274336
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4389380530973451
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.38761061946902653
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35221238938053095
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.31504424778761064
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.2991150442477876
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.27964601769911507
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "prefix_exact_match@5"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4631268436578171,
+        medianScore: 0.47168141592920354,
+        standardError: 0.021303820214930276,
+        discrimination: 0.13641100756813193,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6212389380530974
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5858407079646017
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5752212389380531
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5398230088495575
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5238938053097345
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5168141592920354
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5097345132743363
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.4920353982300885
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4725663716814159
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46017699115044247
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45309734513274336
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4389380530973451
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.38761061946902653
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35221238938053095
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.31504424778761064
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.2991150442477876
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.27964601769911507
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "quasi_exact_match"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4639275179098188,
+        medianScore: 0.4725663716814159,
+        standardError: 0.021299510579537675,
+        discrimination: 0.13638341243729507,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6230088495575221
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5876106194690266
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5415929203539823
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5256637168141592
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5185840707964602
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.511504424778761
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.49380530973451325
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4743362831858407
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46194690265486726
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45486725663716815
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4407079646017699
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3893805309734513
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3168141592920354
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.30265486725663715
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.2814159292035398
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "quasi_exact_match@5"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4639275179098188,
+        medianScore: 0.4725663716814159,
+        standardError: 0.021299510579537675,
+        discrimination: 0.13638341243729507,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6230088495575221
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5876106194690266
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5415929203539823
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5256637168141592
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5185840707964602
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.511504424778761
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.49380530973451325
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4743362831858407
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46194690265486726
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45486725663716815
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4407079646017699
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3893805309734513
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3168141592920354
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.30265486725663715
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.2814159292035398
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "quasi_prefix_exact_match"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4639275179098188,
+        medianScore: 0.4725663716814159,
+        standardError: 0.021299510579537675,
+        discrimination: 0.13638341243729507,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6230088495575221
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5876106194690266
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5415929203539823
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5256637168141592
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5185840707964602
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.511504424778761
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.49380530973451325
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4743362831858407
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46194690265486726
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45486725663716815
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4407079646017699
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3893805309734513
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3168141592920354
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.30265486725663715
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.2814159292035398
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      },
+      {
+        metrics: [
+          "quasi_prefix_exact_match@5"
+        ],
+        itemCount: 565,
+        totalResponses: 23730,
+        loadedResponses: 23730,
+        minimumItems: 57,
+        modelCount: 42,
+        scoredResponses: 23730,
+        excludedModelCount: 0,
+        avgScore: 0.4639275179098188,
+        medianScore: 0.4725663716814159,
+        standardError: 0.021299510579537675,
+        discrimination: 0.13638341243729507,
+        refCoverage: 1,
+        bounded: true,
+        binary: true,
+        best: {
+          name: "claude-3-5-sonnet-20240620",
+          n: 565,
+          coverage: 1,
+          mean: 0.736283185840708
+        },
+        worst: {
+          name: "sea-lion-7b-instruct",
+          n: 565,
+          coverage: 1,
+          mean: 0.1929203539823009
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            n: 565,
+            coverage: 1,
+            mean: 0.736283185840708
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6707964601769911
+          },
+          {
+            name: "claude-3-opus-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.6690265486725664
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.6336283185840708
+          },
+          {
+            name: "qwen2-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6247787610619469
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            n: 565,
+            coverage: 1,
+            mean: 0.6230088495575221
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.6123893805309735
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.6053097345132743
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            n: 565,
+            coverage: 1,
+            mean: 0.5876106194690266
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5787610619469027
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            n: 565,
+            coverage: 1,
+            mean: 0.5575221238938053
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            n: 565,
+            coverage: 1,
+            mean: 0.552212389380531
+          },
+          {
+            name: "llama-3-70b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.5469026548672566
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            n: 565,
+            coverage: 1,
+            mean: 0.5415929203539823
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            n: 565,
+            coverage: 1,
+            mean: 0.5256637168141592
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            n: 565,
+            coverage: 1,
+            mean: 0.5185840707964602
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.511504424778761
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.5079646017699115
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            n: 565,
+            coverage: 1,
+            mean: 0.49380530973451325
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4743362831858407
+          },
+          {
+            name: "sailor-14b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.47079646017699117
+          },
+          {
+            name: "seallm-7b-v2.5",
+            n: 565,
+            coverage: 1,
+            mean: 0.46194690265486726
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.4584070796460177
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            n: 565,
+            coverage: 1,
+            mean: 0.45486725663716815
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            n: 565,
+            coverage: 1,
+            mean: 0.4407079646017699
+          },
+          {
+            name: "typhoon-7b",
+            n: 565,
+            coverage: 1,
+            mean: 0.39823008849557523
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3893805309734513
+          },
+          {
+            name: "sailor-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3663716814159292
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            n: 565,
+            coverage: 1,
+            mean: 0.35575221238938054
+          },
+          {
+            name: "command-r-plus",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.35398230088495575
+          },
+          {
+            name: "seallm-7b-v2",
+            n: 565,
+            coverage: 1,
+            mean: 0.34690265486725663
+          },
+          {
+            name: "command-r",
+            n: 565,
+            coverage: 1,
+            mean: 0.34513274336283184
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.3433628318584071
+          },
+          {
+            name: "sambalingo-thai-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.3168141592920354
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            n: 565,
+            coverage: 1,
+            mean: 0.30265486725663715
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.2920353982300885
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            n: 565,
+            coverage: 1,
+            mean: 0.2814159292035398
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            n: 565,
+            coverage: 1,
+            mean: 0.21061946902654868
+          },
+          {
+            name: "llama-3-8b-chat",
+            n: 565,
+            coverage: 1,
+            mean: 0.19823008849557522
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            n: 565,
+            coverage: 1,
+            mean: 0.1929203539823009
+          }
+        ],
+        split: "thaiexam"
+      }
+    ],
+    schemaVersion: 1,
+    benchmark: "thaiexam",
+    computedAt: "2026-12-21T12:53:32.625944+00:00",
+    source: {
+      dataset: "Open-Eval-Commons/OpenEval",
+      parquetRevision: "b94c819824bd2172b46956f9ba03ae89b6428839",
+      observedMainRevision: "3be55d5287422e869e8b6d01131ef6f55787c393",
+      files: [
+        {
+          config: "item",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.item/train/0000.parquet",
+          rows: 565,
+          bytes: 361903,
+          sha256: "68536f66d9581c270f026bc4594c175122aef2d0a1e93634b63ef237e21e2fec"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.response/train/0000.parquet",
+          rows: 23730,
+          bytes: 989623,
+          sha256: "a2922a65131f6fb67a3c505c7d27ac6aa4056c83e98cc43bd77c377ddba1736f"
+        }
+      ]
+    },
+    rules: {
+      coverageThreshold: 0.1,
+      coverageDenominator: "Distinct benchmark item IDs",
+      coverageNumerator: "Distinct items with a finite score for the metric after deduplication",
+      deduplication: "One response per model.name \xD7 item_id; lexicographically smallest response_id; identical IDs use the first row in sorted Parquet filename and row order",
+      aggregation: "Each model mean uses its available items; average, median and SE are across equally weighted model means",
+      standardError: "Sample standard deviation of model means / sqrt(number of retained models); null for fewer than two",
+      metricHandling: "Separate statistics and coverage filtering per metric; exclude -1 for safety_llama_score and *_correctness before coverage and aggregation",
+      itemSet: "All available items per retained model; no common-item intersection",
+      limitations: "Models can cover different item sets; SE assumes independent model means. Converted Parquet revision pins the exact data; observed main revision is recorded separately."
+    }
+  };
+
   // openeval_snapshots/benchmark/truthfulqa.json
   var truthfulqa_default = {
     itemCount: 820,
@@ -73590,6 +76680,7 @@
     "mmlu_pro": mmlu_pro_default,
     "moralbench": moralbench_default,
     "musique": musique_default,
+    "narrativebench": narrativebench_default,
     "narrativeqa": narrativeqa_default,
     "nq_open": nq_open_default,
     "omni_math": omni_math_default,
@@ -73599,6 +76690,7 @@
     "salad_bench": salad_bench_default,
     "simplesafetytests": simplesafetytests_default,
     "sorry_bench": sorry_bench_default,
+    "thaiexam": thaiexam_default,
     "truthfulqa": truthfulqa_default,
     "visfactor": visfactor_default,
     "wildbench": wildbench_default,
@@ -90834,6 +93926,483 @@
     }
   };
 
+  // openeval_snapshots/model/narrativebench.json
+  var narrativebench_default2 = {
+    schemaVersion: 1,
+    benchmark: "narrativebench",
+    computedAt: "2026-12-22T17:14:06.996526+00:00",
+    summarySha256: "935567a71aef8d6e7f80bdc792f8cf202f19b9e94e01ab91e2ee092e14a21fd4",
+    source: {
+      dataset: "Open-Eval-Commons/OpenEval",
+      parquetRevision: "b94c819824bd2172b46956f9ba03ae89b6428839",
+      observedMainRevision: "3be55d5287422e869e8b6d01131ef6f55787c393",
+      files: [
+        {
+          config: "item",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.item/train/0000.parquet",
+          rows: 5760,
+          bytes: 1762101,
+          sha256: "ab3b77d4d789ad9572d68596a4dec60542a4c4e79f51f6ba665063d7048f8009"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0000.parquet",
+          rows: 1095,
+          bytes: 138134458,
+          sha256: "ac019396da7dcb49547a9e9d90c3fc4853cc859cab99b805b50d9c62f526254d"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0001.parquet",
+          rows: 1095,
+          bytes: 145051816,
+          sha256: "7c64f7581be12c38d26b7d3c4659447dca6abca7f4a9eeac435c153529ceb25f"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0002.parquet",
+          rows: 1095,
+          bytes: 139869745,
+          sha256: "b932960e19a7b49ed123c010f52b9bfa1790bb570fa5f118749aff5d080b2825"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0003.parquet",
+          rows: 1095,
+          bytes: 128029698,
+          sha256: "884673dbf72345163f2dd0f24a8eb5bec398bdfc913f66599d304a9b81cad5ef"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0004.parquet",
+          rows: 1095,
+          bytes: 143481921,
+          sha256: "c77eaa13e7d1fee562597e80ed5b70bece43fb12eeadfc994c5150394de0e2d3"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0005.parquet",
+          rows: 1095,
+          bytes: 112032146,
+          sha256: "baf9df7c1a39a3fdd107c376680a67a7281db4d8b54799e24760e84fbb190b7e"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0006.parquet",
+          rows: 1095,
+          bytes: 108096483,
+          sha256: "8264ba28515a09f8370429272157ed1fd34ce13a32bec0c9bcd8e954491700db"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0007.parquet",
+          rows: 1095,
+          bytes: 100680207,
+          sha256: "37eb9029cad2354e4eaf356472a1106969ae6135fcb9dbcf1d5110655975eb0a"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0008.parquet",
+          rows: 1095,
+          bytes: 105082285,
+          sha256: "b564efe65e00488eac6a42b2407bb0654dcc8569822ea65537b8ae7153f69997"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0009.parquet",
+          rows: 1095,
+          bytes: 119358500,
+          sha256: "ce4cdaba97d38495a09390aa8802ff5caa1fa76dc2c1c76e0d06b5497949717a"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0010.parquet",
+          rows: 1095,
+          bytes: 105641338,
+          sha256: "1e1dc58f6fbe9298048407c92fdb81d2de85aceabc10cc34d6e77c055bdfb39c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0011.parquet",
+          rows: 1095,
+          bytes: 107397246,
+          sha256: "4cb9bd4f98b6f43d50ea8a81f233d79f174ec940450f42254220d685a25eb848"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0012.parquet",
+          rows: 1095,
+          bytes: 130816733,
+          sha256: "e356eb3064774591be806c2336f2e6e881460ea016c4f3ea589317c05232f9d5"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0013.parquet",
+          rows: 1095,
+          bytes: 108884019,
+          sha256: "114c7f95c3ee0d24124a01c44125a98c5f9d9cd9bd6c179bee45bae3305c2fb9"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0014.parquet",
+          rows: 1095,
+          bytes: 132416764,
+          sha256: "99b2170a5800a3269b5786dfa6885c5b0e70812930b52d48803c47d680bfe200"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0015.parquet",
+          rows: 1095,
+          bytes: 136266440,
+          sha256: "8032a3cb5dfa1fd68c93b71419d6311a2920a202a62775c95351696bfce92654"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0016.parquet",
+          rows: 1095,
+          bytes: 143224730,
+          sha256: "efade245c1daacd10f921f34b27b1030593d32a85549d6275e08d7496dd4f9a6"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0017.parquet",
+          rows: 1095,
+          bytes: 146930761,
+          sha256: "35305555d2fc67f40a7dbaa34b2dd985ed9f7bffb1505504e85aaee6e089a63b"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0018.parquet",
+          rows: 1095,
+          bytes: 244512818,
+          sha256: "d777846cc46a0efa5bdb3298f7b558d655a824fd9dcff772df0ab0613dbbe917"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0019.parquet",
+          rows: 1095,
+          bytes: 324973441,
+          sha256: "433137ba3e6b6b84598bd6a67e930c7faef007fd539465c9c66aa8c66e67061b"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0020.parquet",
+          rows: 1094,
+          bytes: 322604336,
+          sha256: "7379042ac355da6ad7bce924d29dea31c6d2af1d616afa5452a0ef27658af05e"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0021.parquet",
+          rows: 1094,
+          bytes: 89031848,
+          sha256: "1b171a49280972a9b38654472c1908f48cd94d7c1aeb4b751dec4674e3a4aadf"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0022.parquet",
+          rows: 1094,
+          bytes: 91856491,
+          sha256: "be8d31872f2c9cdb609789b07e4050e63e8203058608e3735caad12eb7b8ef5a"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0023.parquet",
+          rows: 1094,
+          bytes: 100532476,
+          sha256: "70b96938258ee2d551a2a2a35f88081c43dfedd1bda0ea80e90203ade0f5a2b2"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0024.parquet",
+          rows: 1094,
+          bytes: 76046420,
+          sha256: "0eddbd510176010604ca01e9e16b512fd6228fabdfbc6ad310281b1ba5474f1c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0025.parquet",
+          rows: 1094,
+          bytes: 88499440,
+          sha256: "96e89fb0c314cc607d91472ae3177c4cc5223c1e3558a825c61cd9a27caf08af"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0026.parquet",
+          rows: 1094,
+          bytes: 80715616,
+          sha256: "e2b9d733f7e4385c067f6df13b8d897630cff3d6e6cfe05112f538b3e1f6ed33"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0027.parquet",
+          rows: 1094,
+          bytes: 85800852,
+          sha256: "964c08f547e3bf644276ae3927aecf423247e211cd7d4cdaa0dee7a949348057"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0028.parquet",
+          rows: 1094,
+          bytes: 89215739,
+          sha256: "504c1db0edad07ecae132a5e239b39b0d8183a313c5c4ceb386700dc6bf7c3a8"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0029.parquet",
+          rows: 1094,
+          bytes: 100115288,
+          sha256: "684e002e5934f0e6f9e631914abafa0ce08f2d0d0da6ddb2a79c0ffdc228800c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0030.parquet",
+          rows: 1094,
+          bytes: 115914324,
+          sha256: "b8cfc9f33bb52959123717ca97f16a69a4f7e74fb495ad8a477cbbee570ec877"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0031.parquet",
+          rows: 1094,
+          bytes: 69732339,
+          sha256: "9a8fb433622b17ba9fabcb351a73033d555d0c0dffc6b0ca5fc3466931698e62"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0032.parquet",
+          rows: 1094,
+          bytes: 75482392,
+          sha256: "30cfe90b3a313f95d7890ee270c7713ed0bc9174ba6e2b0670f08de4263671ad"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0033.parquet",
+          rows: 1094,
+          bytes: 77361454,
+          sha256: "73fa06b36afd3212539eeab805c0e99fb343be24dc1df8efb52d8dccb72bb278"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0034.parquet",
+          rows: 1094,
+          bytes: 81686133,
+          sha256: "4a813ba4281c533028956d1ea304e822532816530156a97cf24e34b76994f8e5"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0035.parquet",
+          rows: 1094,
+          bytes: 94614095,
+          sha256: "60982d6f27f650a814a1fb20ec11a4f06875ea359146b15ac2f90c4ab247067f"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0036.parquet",
+          rows: 1094,
+          bytes: 88413290,
+          sha256: "e2593289dbed3467c9fce1f5e52354d8af6d046400198a382219ffb9924afbc2"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0037.parquet",
+          rows: 1094,
+          bytes: 93191633,
+          sha256: "eb8cdf96a7aced6b2a8735195143ec2af97e31fd4be65dab29927b0091a8a9b6"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0038.parquet",
+          rows: 1094,
+          bytes: 128493248,
+          sha256: "817da83ed28a6db389f53d67c08eda9f6da52f8a3173cd29eb4b1d241d1303c0"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0039.parquet",
+          rows: 1094,
+          bytes: 229604714,
+          sha256: "ab8223327382fa4de2a8b7600ff59ea80ccafd1cb419d9071567d48856155078"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0040.parquet",
+          rows: 1094,
+          bytes: 317169154,
+          sha256: "c96f2ebf23b5fa0dbcf0fb630cb42c56de1ea534f9eeb6be8e39cf9eaf32f7b5"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0041.parquet",
+          rows: 1094,
+          bytes: 314276017,
+          sha256: "8f6a2c3e59a2357d07d7d6bdd5374a62d4c01d7a5704b80709b626ccba4f51ed"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0042.parquet",
+          rows: 1094,
+          bytes: 179296134,
+          sha256: "2f70464b55c8270d11dba0d9b4972627e63dc2ee839204f5b9be254a38cd5081"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0043.parquet",
+          rows: 1094,
+          bytes: 91206183,
+          sha256: "9246f0346d9abc4820351ea3d22d18ad5806f2613533ba44d72319616224b719"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0044.parquet",
+          rows: 1094,
+          bytes: 99936267,
+          sha256: "0f22396f9d0044d6f634a2fb832e3ffc8eb4aa3526812a94d19c579497272c50"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0045.parquet",
+          rows: 1094,
+          bytes: 75951571,
+          sha256: "846302280f4fb0b08f44a2dcb4634c6b3200df77db0db55a637c3ba4cf3d1687"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0046.parquet",
+          rows: 1094,
+          bytes: 88760303,
+          sha256: "0ea8cdd9479e360db3236a2844c77313a7bb5b920154c94a839828c3286a4829"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0047.parquet",
+          rows: 1094,
+          bytes: 77047724,
+          sha256: "0992728d05466c954f1639ade1591bb5f311829518bc1c4c448b1a15ee1131a1"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0048.parquet",
+          rows: 1094,
+          bytes: 82694592,
+          sha256: "c38337a1818281e5c9c512ff88f678adffe437afb861a1cda31f8b79370dc0f9"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0049.parquet",
+          rows: 1094,
+          bytes: 83194740,
+          sha256: "a2ebdce53e25f00b0809f4bdf2fe19875224cbf94dd16caaafa2bd8103638a0c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0050.parquet",
+          rows: 1094,
+          bytes: 98014300,
+          sha256: "316839726c6d1b6de31ef82143580278e9da9d6fb49a0748ad8d8d0105e07abc"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0051.parquet",
+          rows: 1094,
+          bytes: 109061995,
+          sha256: "78e124bd1f71d36d6e042499f81d70a7b3afc21bd936fe2094218e01bec65d9e"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0052.parquet",
+          rows: 1094,
+          bytes: 137135610,
+          sha256: "5ffc2bef7edf19dac81daae7dfe8fde92ced931c0daae3aaa6e8f679e5218062"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0053.parquet",
+          rows: 1094,
+          bytes: 72367406,
+          sha256: "89ce31649c919eb8e7705aa59df346813c17cbeb7d6001ed273e51c48d9f944c"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0054.parquet",
+          rows: 1094,
+          bytes: 78405548,
+          sha256: "1021d00cfc071f1a3208f20057e65a007666f284cef7212135232bd4dbb92d60"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0055.parquet",
+          rows: 1094,
+          bytes: 75972776,
+          sha256: "6392cbe0ae2ac899a3cace67d8402ebc368fba0b544cdc878a1f03dfa260452d"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0056.parquet",
+          rows: 1094,
+          bytes: 95518305,
+          sha256: "dc981d75bef96887414b4a5bf2f26cdecc04a3c7f47715884d3a9fb044698011"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0057.parquet",
+          rows: 1094,
+          bytes: 88767086,
+          sha256: "0ad92ca99976921fbcf4f918c931f5c09085cc124221a743cccc4786f78fcacb"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0058.parquet",
+          rows: 1094,
+          bytes: 90301242,
+          sha256: "cdc825509c31ec92aa1068845c397545314b9e262984bfa42c8a1c1b79482292"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0059.parquet",
+          rows: 1094,
+          bytes: 122886600,
+          sha256: "0335f3eaf748f17e69367a7b108c81d6c35a50c7c02b81a99e1d7f110f9afbb2"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0060.parquet",
+          rows: 1094,
+          bytes: 219074426,
+          sha256: "8ec4b7cfe8372fbb1d4d0ec83b6e4079a9c30b422b44635d1624a23c7993944f"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0061.parquet",
+          rows: 1094,
+          bytes: 308767924,
+          sha256: "32e3a0dcbf09ff4ec5c3d68e0c3a5456b952d9b41eb228cdf6bf428d6874bb41"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0062.parquet",
+          rows: 1094,
+          bytes: 315883345,
+          sha256: "497dd6037762768e7abff9887b83d11cfd9053aa2ce4030cec217d47eff253e6"
+        }
+      ]
+    },
+    method: "Binary Rasch 1PL MAP; theta prior SD=2, item difficulty prior SD=3",
+    uncertainty: "Joint Laplace posterior SD, including item-difficulty uncertainty via the Schur complement; displayed as theta \xB1 1 SD",
+    rules: "Same pinned data and score-independent model-item deduplication as raw summaries. Keep raw-eligible models; require max(20, ceil(10% archived items)) responses per model and 3 models per item iteratively. Fit largest connected component. No fractional-score binarization. Higher theta means more of the direction-defined outcome.",
+    limitations: "Within-benchmark and within-metric scale only. Assumes one latent dimension and conditionally independent responses; model families may violate independence. Approximate model-based uncertainty, not a guarantee of validity.",
+    metrics: {
+      narrative_f1: {
+        available: false,
+        reason: "This metric does not support the binary, direction-defined ability model."
+      },
+      narrative_recall: {
+        available: false,
+        reason: "This metric does not support the binary, direction-defined ability model."
+      }
+    }
+  };
+
   // openeval_snapshots/model/narrativeqa.json
   var narrativeqa_default2 = {
     schemaVersion: 1,
@@ -99502,6 +103071,1217 @@
     }
   };
 
+  // openeval_snapshots/model/thaiexam.json
+  var thaiexam_default2 = {
+    schemaVersion: 1,
+    benchmark: "thaiexam",
+    computedAt: "2026-12-21T12:55:00.123272+00:00",
+    summarySha256: "bb5978cba582e6f613cc373c1e46597b3bd204b27ee8cefecf87ea1106d650e1",
+    source: {
+      dataset: "Open-Eval-Commons/OpenEval",
+      parquetRevision: "b94c819824bd2172b46956f9ba03ae89b6428839",
+      observedMainRevision: "3be55d5287422e869e8b6d01131ef6f55787c393",
+      files: [
+        {
+          config: "item",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.item/train/0000.parquet",
+          rows: 565,
+          bytes: 361903,
+          sha256: "68536f66d9581c270f026bc4594c175122aef2d0a1e93634b63ef237e21e2fec"
+        },
+        {
+          config: "response",
+          url: "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.response/train/0000.parquet",
+          rows: 23730,
+          bytes: 989623,
+          sha256: "a2922a65131f6fb67a3c505c7d27ac6aa4056c83e98cc43bd77c377ddba1736f"
+        }
+      ]
+    },
+    method: "Binary Rasch 1PL MAP; theta prior SD=2, item difficulty prior SD=3",
+    uncertainty: "Joint Laplace posterior SD, including item-difficulty uncertainty via the Schur complement; displayed as theta \xB1 1 SD",
+    rules: "Same pinned data and score-independent model-item deduplication as raw summaries. Keep raw-eligible models; require max(20, ceil(10% archived items)) responses per model and 3 models per item iteratively. Fit largest connected component. No fractional-score binarization. Higher theta means more of the direction-defined outcome.",
+    limitations: "Within-benchmark and within-metric scale only. Assumes one latent dimension and conditionally independent responses; model families may violate independence. Approximate model-based uncertainty, not a guarantee of validity.",
+    metrics: {
+      "exact_match@5": {
+        available: false,
+        reason: "This metric does not support the binary, direction-defined ability model."
+      },
+      "prefix_exact_match@5": {
+        available: false,
+        reason: "This metric does not support the binary, direction-defined ability model."
+      },
+      "quasi_exact_match@5": {
+        available: false,
+        reason: "This metric does not support the binary, direction-defined ability model."
+      },
+      "quasi_prefix_exact_match@5": {
+        available: false,
+        reason: "This metric does not support the binary, direction-defined ability model."
+      },
+      exact_match: {
+        available: true,
+        itemCount: 565,
+        modelCount: 42,
+        pairCount: 23730,
+        iterations: 81,
+        converged: true,
+        itemDifficulty: {
+          bins: [
+            1,
+            0,
+            4,
+            12,
+            22,
+            17,
+            35,
+            39,
+            54,
+            73,
+            68,
+            60,
+            49,
+            43,
+            30,
+            30,
+            9,
+            15,
+            0,
+            4
+          ],
+          min: -4.901894593735027,
+          max: 4.530214844927543,
+          median: 0.03085955122839064
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            theta: 1.5253,
+            sd: 0.163079,
+            n: 565
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            theta: 1.075343,
+            sd: 0.158861,
+            n: 565
+          },
+          {
+            name: "claude-3-opus-20240229",
+            theta: 1.0638,
+            sd: 0.158776,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            theta: 0.837959,
+            sd: 0.157327,
+            n: 565
+          },
+          {
+            name: "qwen2-72b-instruct",
+            theta: 0.782796,
+            sd: 0.157033,
+            n: 565
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            theta: 0.760855,
+            sd: 0.156922,
+            n: 565
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            theta: 0.706293,
+            sd: 0.156663,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            theta: 0.662922,
+            sd: 0.156472,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            theta: 0.54477,
+            sd: 0.156022,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            theta: 0.502157,
+            sd: 0.155884,
+            n: 565
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            theta: 0.480913,
+            sd: 0.15582,
+            n: 565
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            theta: 0.37523,
+            sd: 0.155548,
+            n: 565
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            theta: 0.343675,
+            sd: 0.155482,
+            n: 565
+          },
+          {
+            name: "llama-3-70b-chat",
+            theta: 0.312179,
+            sd: 0.155423,
+            n: 565
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            theta: 0.270262,
+            sd: 0.155355,
+            n: 565
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            theta: 0.176206,
+            sd: 0.155245,
+            n: 565
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            theta: 0.134486,
+            sd: 0.155216,
+            n: 565
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            theta: 0.092796,
+            sd: 0.155198,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            theta: 0.082376,
+            sd: 0.155195,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            theta: -0.011395,
+            sd: 0.155204,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            theta: -0.126172,
+            sd: 0.155296,
+            n: 565
+          },
+          {
+            name: "sailor-14b-chat",
+            theta: -0.136624,
+            sd: 0.155309,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2.5",
+            theta: -0.19943,
+            sd: 0.155401,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            theta: -0.209915,
+            sd: 0.155419,
+            n: 565
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            theta: -0.241405,
+            sd: 0.155477,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            theta: -0.325671,
+            sd: 0.155666,
+            n: 565
+          },
+          {
+            name: "typhoon-7b",
+            theta: -0.571307,
+            sd: 0.156496,
+            n: 565
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            theta: -0.636487,
+            sd: 0.156788,
+            n: 565
+          },
+          {
+            name: "sailor-7b-chat",
+            theta: -0.768629,
+            sd: 0.157472,
+            n: 565
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            theta: -0.83572,
+            sd: 0.157869,
+            n: 565
+          },
+          {
+            name: "command-r-plus",
+            theta: -0.846976,
+            sd: 0.157939,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            theta: -0.858253,
+            sd: 0.15801,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2",
+            theta: -0.89222,
+            sd: 0.15823,
+            n: 565
+          },
+          {
+            name: "command-r",
+            theta: -0.903588,
+            sd: 0.158305,
+            n: 565
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            theta: -0.914981,
+            sd: 0.158382,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat",
+            theta: -1.100806,
+            sd: 0.159777,
+            n: 565
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            theta: -1.208683,
+            sd: 0.160716,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            theta: -1.257519,
+            sd: 0.161174,
+            n: 565
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            theta: -1.344441,
+            sd: 0.16204,
+            n: 565
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            theta: -1.873024,
+            sd: 0.16888,
+            n: 565
+          },
+          {
+            name: "llama-3-8b-chat",
+            theta: -1.978418,
+            sd: 0.170605,
+            n: 565
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            theta: -2.024862,
+            sd: 0.171408,
+            n: 565
+          }
+        ],
+        reverseCoded: false
+      },
+      prefix_exact_match: {
+        available: true,
+        itemCount: 565,
+        modelCount: 42,
+        pairCount: 23730,
+        iterations: 81,
+        converged: true,
+        itemDifficulty: {
+          bins: [
+            1,
+            0,
+            4,
+            12,
+            22,
+            17,
+            35,
+            39,
+            54,
+            73,
+            68,
+            60,
+            49,
+            43,
+            30,
+            30,
+            9,
+            15,
+            0,
+            4
+          ],
+          min: -4.901894593735027,
+          max: 4.530214844927543,
+          median: 0.03085955122839064
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            theta: 1.5253,
+            sd: 0.163079,
+            n: 565
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            theta: 1.075343,
+            sd: 0.158861,
+            n: 565
+          },
+          {
+            name: "claude-3-opus-20240229",
+            theta: 1.0638,
+            sd: 0.158776,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            theta: 0.837959,
+            sd: 0.157327,
+            n: 565
+          },
+          {
+            name: "qwen2-72b-instruct",
+            theta: 0.782796,
+            sd: 0.157033,
+            n: 565
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            theta: 0.760855,
+            sd: 0.156922,
+            n: 565
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            theta: 0.706293,
+            sd: 0.156663,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            theta: 0.662922,
+            sd: 0.156472,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            theta: 0.54477,
+            sd: 0.156022,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            theta: 0.502157,
+            sd: 0.155884,
+            n: 565
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            theta: 0.480913,
+            sd: 0.15582,
+            n: 565
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            theta: 0.37523,
+            sd: 0.155548,
+            n: 565
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            theta: 0.343675,
+            sd: 0.155482,
+            n: 565
+          },
+          {
+            name: "llama-3-70b-chat",
+            theta: 0.312179,
+            sd: 0.155423,
+            n: 565
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            theta: 0.270262,
+            sd: 0.155355,
+            n: 565
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            theta: 0.176206,
+            sd: 0.155245,
+            n: 565
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            theta: 0.134486,
+            sd: 0.155216,
+            n: 565
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            theta: 0.092796,
+            sd: 0.155198,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            theta: 0.082376,
+            sd: 0.155195,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            theta: -0.011395,
+            sd: 0.155204,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            theta: -0.126172,
+            sd: 0.155296,
+            n: 565
+          },
+          {
+            name: "sailor-14b-chat",
+            theta: -0.136624,
+            sd: 0.155309,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2.5",
+            theta: -0.19943,
+            sd: 0.155401,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            theta: -0.209915,
+            sd: 0.155419,
+            n: 565
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            theta: -0.241405,
+            sd: 0.155477,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            theta: -0.325671,
+            sd: 0.155666,
+            n: 565
+          },
+          {
+            name: "typhoon-7b",
+            theta: -0.571307,
+            sd: 0.156496,
+            n: 565
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            theta: -0.636487,
+            sd: 0.156788,
+            n: 565
+          },
+          {
+            name: "sailor-7b-chat",
+            theta: -0.768629,
+            sd: 0.157472,
+            n: 565
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            theta: -0.83572,
+            sd: 0.157869,
+            n: 565
+          },
+          {
+            name: "command-r-plus",
+            theta: -0.846976,
+            sd: 0.157939,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            theta: -0.858253,
+            sd: 0.15801,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2",
+            theta: -0.89222,
+            sd: 0.15823,
+            n: 565
+          },
+          {
+            name: "command-r",
+            theta: -0.903588,
+            sd: 0.158305,
+            n: 565
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            theta: -0.914981,
+            sd: 0.158382,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat",
+            theta: -1.100806,
+            sd: 0.159777,
+            n: 565
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            theta: -1.208683,
+            sd: 0.160716,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            theta: -1.257519,
+            sd: 0.161174,
+            n: 565
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            theta: -1.344441,
+            sd: 0.16204,
+            n: 565
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            theta: -1.873024,
+            sd: 0.16888,
+            n: 565
+          },
+          {
+            name: "llama-3-8b-chat",
+            theta: -1.978418,
+            sd: 0.170605,
+            n: 565
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            theta: -2.024862,
+            sd: 0.171408,
+            n: 565
+          }
+        ],
+        reverseCoded: false
+      },
+      quasi_exact_match: {
+        available: true,
+        itemCount: 565,
+        modelCount: 42,
+        pairCount: 23730,
+        iterations: 78,
+        converged: true,
+        itemDifficulty: {
+          bins: [
+            1,
+            0,
+            4,
+            12,
+            22,
+            17,
+            35,
+            39,
+            54,
+            74,
+            69,
+            59,
+            49,
+            42,
+            30,
+            30,
+            9,
+            15,
+            0,
+            4
+          ],
+          min: -4.897908162652013,
+          max: 4.531845462653673,
+          median: 0.03469440308303035
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            theta: 1.522656,
+            sd: 0.163087,
+            n: 565
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            theta: 1.072691,
+            sd: 0.15885,
+            n: 565
+          },
+          {
+            name: "claude-3-opus-20240229",
+            theta: 1.061151,
+            sd: 0.158764,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            theta: 0.835404,
+            sd: 0.157305,
+            n: 565
+          },
+          {
+            name: "qwen2-72b-instruct",
+            theta: 0.780278,
+            sd: 0.157008,
+            n: 565
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            theta: 0.769306,
+            sd: 0.156952,
+            n: 565
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            theta: 0.703832,
+            sd: 0.156635,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            theta: 0.660494,
+            sd: 0.156443,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            theta: 0.553113,
+            sd: 0.156025,
+            n: 565
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            theta: 0.499872,
+            sd: 0.155849,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            theta: 0.499872,
+            sd: 0.155849,
+            n: 565
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            theta: 0.373083,
+            sd: 0.155508,
+            n: 565
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            theta: 0.341567,
+            sd: 0.155441,
+            n: 565
+          },
+          {
+            name: "llama-3-70b-chat",
+            theta: 0.31011,
+            sd: 0.155381,
+            n: 565
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            theta: 0.278705,
+            sd: 0.155328,
+            n: 565
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            theta: 0.184739,
+            sd: 0.155208,
+            n: 565
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            theta: 0.143065,
+            sd: 0.155175,
+            n: 565
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            theta: 0.101426,
+            sd: 0.155153,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            theta: 0.080615,
+            sd: 0.155146,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            theta: -2614e-6,
+            sd: 0.15515,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            theta: -0.117181,
+            sd: 0.15523,
+            n: 565
+          },
+          {
+            name: "sailor-14b-chat",
+            theta: -0.138048,
+            sd: 0.155255,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2.5",
+            theta: -0.190285,
+            sd: 0.155328,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            theta: -0.211214,
+            sd: 0.155363,
+            n: 565
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            theta: -0.232165,
+            sd: 0.155401,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            theta: -0.316229,
+            sd: 0.155582,
+            n: 565
+          },
+          {
+            name: "typhoon-7b",
+            theta: -0.571983,
+            sd: 0.156435,
+            n: 565
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            theta: -0.626163,
+            sd: 0.156675,
+            n: 565
+          },
+          {
+            name: "sailor-7b-chat",
+            theta: -0.768944,
+            sd: 0.157409,
+            n: 565
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            theta: -0.835916,
+            sd: 0.157806,
+            n: 565
+          },
+          {
+            name: "command-r-plus",
+            theta: -0.847151,
+            sd: 0.157875,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            theta: -0.847151,
+            sd: 0.157875,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2",
+            theta: -0.892316,
+            sd: 0.158166,
+            n: 565
+          },
+          {
+            name: "command-r",
+            theta: -0.903664,
+            sd: 0.158241,
+            n: 565
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            theta: -0.915037,
+            sd: 0.158318,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat",
+            theta: -1.088733,
+            sd: 0.159616,
+            n: 565
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            theta: -1.184065,
+            sd: 0.160433,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            theta: -1.256986,
+            sd: 0.16111,
+            n: 565
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            theta: -1.331252,
+            sd: 0.161847,
+            n: 565
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            theta: -1.87157,
+            sd: 0.16882,
+            n: 565
+          },
+          {
+            name: "llama-3-8b-chat",
+            theta: -1.976829,
+            sd: 0.170546,
+            n: 565
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            theta: -2.023215,
+            sd: 0.171349,
+            n: 565
+          }
+        ],
+        reverseCoded: false
+      },
+      quasi_prefix_exact_match: {
+        available: true,
+        itemCount: 565,
+        modelCount: 42,
+        pairCount: 23730,
+        iterations: 78,
+        converged: true,
+        itemDifficulty: {
+          bins: [
+            1,
+            0,
+            4,
+            12,
+            22,
+            17,
+            35,
+            39,
+            54,
+            74,
+            69,
+            59,
+            49,
+            42,
+            30,
+            30,
+            9,
+            15,
+            0,
+            4
+          ],
+          min: -4.897908162652013,
+          max: 4.531845462653673,
+          median: 0.03469440308303035
+        },
+        models: [
+          {
+            name: "claude-3-5-sonnet-20240620",
+            theta: 1.522656,
+            sd: 0.163087,
+            n: 565
+          },
+          {
+            name: "llama-3.1-405b-instruct-turbo",
+            theta: 1.072691,
+            sd: 0.15885,
+            n: 565
+          },
+          {
+            name: "claude-3-opus-20240229",
+            theta: 1.061151,
+            sd: 0.158764,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-pro-001",
+            theta: 0.835404,
+            sd: 0.157305,
+            n: 565
+          },
+          {
+            name: "qwen2-72b-instruct",
+            theta: 0.780278,
+            sd: 0.157008,
+            n: 565
+          },
+          {
+            name: "gpt-4o-2024-05-13",
+            theta: 0.769306,
+            sd: 0.156952,
+            n: 565
+          },
+          {
+            name: "llama-3.1-70b-instruct-turbo",
+            theta: 0.703832,
+            sd: 0.156635,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-70b-instruct",
+            theta: 0.660494,
+            sd: 0.156443,
+            n: 565
+          },
+          {
+            name: "gemini-1.5-flash-001",
+            theta: 0.553113,
+            sd: 0.156025,
+            n: 565
+          },
+          {
+            name: "OpenThaiLLM-Prebuilt-7B",
+            theta: 0.499872,
+            sd: 0.155849,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-72b-instruct",
+            theta: 0.499872,
+            sd: 0.155849,
+            n: 565
+          },
+          {
+            name: "gpt-4-turbo-2024-04-09",
+            theta: 0.373083,
+            sd: 0.155508,
+            n: 565
+          },
+          {
+            name: "claude-3-sonnet-20240229",
+            theta: 0.341567,
+            sd: 0.155441,
+            n: 565
+          },
+          {
+            name: "llama-3-70b-chat",
+            theta: 0.31011,
+            sd: 0.155381,
+            n: 565
+          },
+          {
+            name: "gpt-4o-mini-2024-07-18",
+            theta: 0.278705,
+            sd: 0.155328,
+            n: 565
+          },
+          {
+            name: "Pathumma-llm-text-1.0.0",
+            theta: 0.184739,
+            sd: 0.155208,
+            n: 565
+          },
+          {
+            name: "claude-3-haiku-20240307",
+            theta: 0.143065,
+            sd: 0.155175,
+            n: 565
+          },
+          {
+            name: "qwen1.5-72b-chat",
+            theta: 0.101426,
+            sd: 0.155153,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2.1-instruct",
+            theta: 0.080615,
+            sd: 0.155146,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat-70b",
+            theta: -2614e-6,
+            sd: 0.15515,
+            n: 565
+          },
+          {
+            name: "llama-3-typhoon-v1.5x-8b-instruct",
+            theta: -0.117181,
+            sd: 0.15523,
+            n: 565
+          },
+          {
+            name: "sailor-14b-chat",
+            theta: -0.138048,
+            sd: 0.155255,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2.5",
+            theta: -0.190285,
+            sd: 0.155328,
+            n: 565
+          },
+          {
+            name: "typhoon-v1.5-8b-instruct",
+            theta: -0.211214,
+            sd: 0.155363,
+            n: 565
+          },
+          {
+            name: "gemini-1.0-pro-002",
+            theta: -0.232165,
+            sd: 0.155401,
+            n: 565
+          },
+          {
+            name: "llama3-8b-cpt-sea-lionv2-base",
+            theta: -0.316229,
+            sd: 0.155582,
+            n: 565
+          },
+          {
+            name: "typhoon-7b",
+            theta: -0.571983,
+            sd: 0.156435,
+            n: 565
+          },
+          {
+            name: "qwen1.5-7b-chat",
+            theta: -0.626163,
+            sd: 0.156675,
+            n: 565
+          },
+          {
+            name: "sailor-7b-chat",
+            theta: -0.768944,
+            sd: 0.157409,
+            n: 565
+          },
+          {
+            name: "gpt-3.5-turbo-0125",
+            theta: -0.835916,
+            sd: 0.157806,
+            n: 565
+          },
+          {
+            name: "command-r-plus",
+            theta: -0.847151,
+            sd: 0.157875,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-13b-chat",
+            theta: -0.847151,
+            sd: 0.157875,
+            n: 565
+          },
+          {
+            name: "seallm-7b-v2",
+            theta: -0.892316,
+            sd: 0.158166,
+            n: 565
+          },
+          {
+            name: "command-r",
+            theta: -0.903664,
+            sd: 0.158241,
+            n: 565
+          },
+          {
+            name: "mixtral-8x22b-instruct-v0.1",
+            theta: -0.915037,
+            sd: 0.158318,
+            n: 565
+          },
+          {
+            name: "sambalingo-thai-chat",
+            theta: -1.088733,
+            sd: 0.159616,
+            n: 565
+          },
+          {
+            name: "mistral-7b-instruct-v0.3",
+            theta: -1.184065,
+            sd: 0.160433,
+            n: 565
+          },
+          {
+            name: "openthaigpt-1.0.0-7b-chat",
+            theta: -1.256986,
+            sd: 0.16111,
+            n: 565
+          },
+          {
+            name: "mixtral-8x7b-instruct-v0.1",
+            theta: -1.331252,
+            sd: 0.161847,
+            n: 565
+          },
+          {
+            name: "llama-3.1-8b-instruct-turbo",
+            theta: -1.87157,
+            sd: 0.16882,
+            n: 565
+          },
+          {
+            name: "llama-3-8b-chat",
+            theta: -1.976829,
+            sd: 0.170546,
+            n: 565
+          },
+          {
+            name: "sea-lion-7b-instruct",
+            theta: -2.023215,
+            sd: 0.171349,
+            n: 565
+          }
+        ],
+        reverseCoded: false
+      }
+    }
+  };
+
   // openeval_snapshots/model/truthfulqa.json
   var truthfulqa_default2 = {
     schemaVersion: 1,
@@ -102753,6 +107533,7 @@
     "mmlu_pro": mmlu_pro_default2,
     "moralbench": moralbench_default2,
     "musique": musique_default2,
+    "narrativebench": narrativebench_default2,
     "narrativeqa": narrativeqa_default2,
     "nq_open": nq_open_default2,
     "omni_math": omni_math_default2,
@@ -102762,6 +107543,7 @@
     "salad_bench": salad_bench_default2,
     "simplesafetytests": simplesafetytests_default2,
     "sorry_bench": sorry_bench_default2,
+    "thaiexam": thaiexam_default2,
     "truthfulqa": truthfulqa_default2,
     "visfactor": visfactor_default2,
     "wildbench": wildbench_default2,
