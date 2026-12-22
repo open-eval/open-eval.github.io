@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "benchmark": "thaiexam",
+  "computedAt": "2026-12-21T12:55:00.123272+00:00",
+  "summarySha256": "bb5978cba582e6f613cc373c1e46597b3bd204b27ee8cefecf87ea1106d650e1",
+  "source": {
+    "dataset": "Open-Eval-Commons/OpenEval",
+    "parquetRevision": "b94c819824bd2172b46956f9ba03ae89b6428839",
+    "observedMainRevision": "3be55d5287422e869e8b6d01131ef6f55787c393",
+    "files": [
+      {
+        "config": "item",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.item/train/0000.parquet",
+        "rows": 565,
+        "bytes": 361903,
+        "sha256": "68536f66d9581c270f026bc4594c175122aef2d0a1e93634b63ef237e21e2fec"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.response/train/0000.parquet",
+        "rows": 23730,
+        "bytes": 989623,
+        "sha256": "a2922a65131f6fb67a3c505c7d27ac6aa4056c83e98cc43bd77c377ddba1736f"
+      }
+    ]
+  },
+  "method": "Binary Rasch 1PL MAP; theta prior SD=2, item difficulty prior SD=3",
+  "uncertainty": "Joint Laplace posterior SD, including item-difficulty uncertainty via the Schur complement; displayed as theta \u00b1 1 SD",
+  "rules": "Same pinned data and score-independent model-item deduplication as raw summaries. Keep raw-eligible models; require max(20, ceil(10% archived items)) responses per model and 3 models per item iteratively. Fit largest connected component. No fractional-score binarization. Higher theta means more of the direction-defined outcome.",
+  "limitations": "Within-benchmark and within-metric scale only. Assumes one latent dimension and conditionally independent responses; model families may violate independence. Approximate model-based uncertainty, not a guarantee of validity.",
+  "metrics": {
+    "exact_match@5": {
+      "available": false,
+      "reason": "This metric does not support the binary, direction-defined ability model."
+    },
+    "prefix_exact_match@5": {
+      "available": false,
+      "reason": "This metric does not support the binary, direction-defined ability model."
+    },
+    "quasi_exact_match@5": {
+      "available": false,
+      "reason": "This metric does not support the binary, direction-defined ability model."
+    },
+    "quasi_prefix_exact_match@5": {
+      "available": false,
+      "reason": "This metric does not support the binary, direction-defined ability model."
+    },
+    "exact_match": {
+      "available": true,
+      "itemCount": 565,
+      "modelCount": 42,
+      "pairCount": 23730,
+      "iterations": 81,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          1,
+          0,
+          4,
+          12,
+          22,
+          17,
+          35,
+          39,
+          54,
+          73,
+          68,
+          60,
+          49,
+          43,
+          30,
+          30,
+          9,
+          15,
+          0,
+          4
+        ],
+        "min": -4.901894593735027,
+        "max": 4.530214844927543,
+        "median": 0.03085955122839064
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 1.5253,
+          "sd": 0.163079,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 1.075343,
+          "sd": 0.158861,
+          "n": 565
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 1.0638,
+          "sd": 0.158776,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 0.837959,
+          "sd": 0.157327,
+          "n": 565
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.782796,
+          "sd": 0.157033,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.760855,
+          "sd": 0.156922,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.706293,
+          "sd": 0.156663,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "theta": 0.662922,
+          "sd": 0.156472,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.54477,
+          "sd": 0.156022,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "theta": 0.502157,
+          "sd": 0.155884,
+          "n": 565
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "theta": 0.480913,
+          "sd": 0.15582,
+          "n": 565
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.37523,
+          "sd": 0.155548,
+          "n": 565
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": 0.343675,
+          "sd": 0.155482,
+          "n": 565
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "theta": 0.312179,
+          "sd": 0.155423,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.270262,
+          "sd": 0.155355,
+          "n": 565
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "theta": 0.176206,
+          "sd": 0.155245,
+          "n": 565
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": 0.134486,
+          "sd": 0.155216,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "theta": 0.092796,
+          "sd": 0.155198,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "theta": 0.082376,
+          "sd": 0.155195,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "theta": -0.011395,
+          "sd": 0.155204,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "theta": -0.126172,
+          "sd": 0.155296,
+          "n": 565
+        },
+        {
+          "name": "sailor-14b-chat",
+          "theta": -0.136624,
+          "sd": 0.155309,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "theta": -0.19943,
+          "sd": 0.155401,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "theta": -0.209915,
+          "sd": 0.155419,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.241405,
+          "sd": 0.155477,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "theta": -0.325671,
+          "sd": 0.155666,
+          "n": 565
+        },
+        {
+          "name": "typhoon-7b",
+          "theta": -0.571307,
+          "sd": 0.156496,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "theta": -0.636487,
+          "sd": 0.156788,
+          "n": 565
+        },
+        {
+          "name": "sailor-7b-chat",
+          "theta": -0.768629,
+          "sd": 0.157472,
+          "n": 565
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "theta": -0.83572,
+          "sd": 0.157869,
+          "n": 565
+        },
+        {
+          "name": "command-r-plus",
+          "theta": -0.846976,
+          "sd": 0.157939,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "theta": -0.858253,
+          "sd": 0.15801,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2",
+          "theta": -0.89222,
+          "sd": 0.15823,
+          "n": 565
+        },
+        {
+          "name": "command-r",
+          "theta": -0.903588,
+          "sd": 0.158305,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "theta": -0.914981,
+          "sd": 0.158382,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "theta": -1.100806,
+          "sd": 0.159777,
+          "n": 565
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -1.208683,
+          "sd": 0.160716,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "theta": -1.257519,
+          "sd": 0.161174,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "theta": -1.344441,
+          "sd": 0.16204,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.873024,
+          "sd": 0.16888,
+          "n": 565
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "theta": -1.978418,
+          "sd": 0.170605,
+          "n": 565
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "theta": -2.024862,
+          "sd": 0.171408,
+          "n": 565
+        }
+      ],
+      "reverseCoded": false
+    },
+    "prefix_exact_match": {
+      "available": true,
+      "itemCount": 565,
+      "modelCount": 42,
+      "pairCount": 23730,
+      "iterations": 81,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          1,
+          0,
+          4,
+          12,
+          22,
+          17,
+          35,
+          39,
+          54,
+          73,
+          68,
+          60,
+          49,
+          43,
+          30,
+          30,
+          9,
+          15,
+          0,
+          4
+        ],
+        "min": -4.901894593735027,
+        "max": 4.530214844927543,
+        "median": 0.03085955122839064
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 1.5253,
+          "sd": 0.163079,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 1.075343,
+          "sd": 0.158861,
+          "n": 565
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 1.0638,
+          "sd": 0.158776,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 0.837959,
+          "sd": 0.157327,
+          "n": 565
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.782796,
+          "sd": 0.157033,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.760855,
+          "sd": 0.156922,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.706293,
+          "sd": 0.156663,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "theta": 0.662922,
+          "sd": 0.156472,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.54477,
+          "sd": 0.156022,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "theta": 0.502157,
+          "sd": 0.155884,
+          "n": 565
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "theta": 0.480913,
+          "sd": 0.15582,
+          "n": 565
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.37523,
+          "sd": 0.155548,
+          "n": 565
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": 0.343675,
+          "sd": 0.155482,
+          "n": 565
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "theta": 0.312179,
+          "sd": 0.155423,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.270262,
+          "sd": 0.155355,
+          "n": 565
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "theta": 0.176206,
+          "sd": 0.155245,
+          "n": 565
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": 0.134486,
+          "sd": 0.155216,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "theta": 0.092796,
+          "sd": 0.155198,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "theta": 0.082376,
+          "sd": 0.155195,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "theta": -0.011395,
+          "sd": 0.155204,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "theta": -0.126172,
+          "sd": 0.155296,
+          "n": 565
+        },
+        {
+          "name": "sailor-14b-chat",
+          "theta": -0.136624,
+          "sd": 0.155309,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "theta": -0.19943,
+          "sd": 0.155401,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "theta": -0.209915,
+          "sd": 0.155419,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.241405,
+          "sd": 0.155477,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "theta": -0.325671,
+          "sd": 0.155666,
+          "n": 565
+        },
+        {
+          "name": "typhoon-7b",
+          "theta": -0.571307,
+          "sd": 0.156496,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "theta": -0.636487,
+          "sd": 0.156788,
+          "n": 565
+        },
+        {
+          "name": "sailor-7b-chat",
+          "theta": -0.768629,
+          "sd": 0.157472,
+          "n": 565
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "theta": -0.83572,
+          "sd": 0.157869,
+          "n": 565
+        },
+        {
+          "name": "command-r-plus",
+          "theta": -0.846976,
+          "sd": 0.157939,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "theta": -0.858253,
+          "sd": 0.15801,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2",
+          "theta": -0.89222,
+          "sd": 0.15823,
+          "n": 565
+        },
+        {
+          "name": "command-r",
+          "theta": -0.903588,
+          "sd": 0.158305,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "theta": -0.914981,
+          "sd": 0.158382,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "theta": -1.100806,
+          "sd": 0.159777,
+          "n": 565
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -1.208683,
+          "sd": 0.160716,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "theta": -1.257519,
+          "sd": 0.161174,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "theta": -1.344441,
+          "sd": 0.16204,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.873024,
+          "sd": 0.16888,
+          "n": 565
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "theta": -1.978418,
+          "sd": 0.170605,
+          "n": 565
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "theta": -2.024862,
+          "sd": 0.171408,
+          "n": 565
+        }
+      ],
+      "reverseCoded": false
+    },
+    "quasi_exact_match": {
+      "available": true,
+      "itemCount": 565,
+      "modelCount": 42,
+      "pairCount": 23730,
+      "iterations": 78,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          1,
+          0,
+          4,
+          12,
+          22,
+          17,
+          35,
+          39,
+          54,
+          74,
+          69,
+          59,
+          49,
+          42,
+          30,
+          30,
+          9,
+          15,
+          0,
+          4
+        ],
+        "min": -4.897908162652013,
+        "max": 4.531845462653673,
+        "median": 0.03469440308303035
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 1.522656,
+          "sd": 0.163087,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 1.072691,
+          "sd": 0.15885,
+          "n": 565
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 1.061151,
+          "sd": 0.158764,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 0.835404,
+          "sd": 0.157305,
+          "n": 565
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.780278,
+          "sd": 0.157008,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.769306,
+          "sd": 0.156952,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.703832,
+          "sd": 0.156635,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "theta": 0.660494,
+          "sd": 0.156443,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.553113,
+          "sd": 0.156025,
+          "n": 565
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "theta": 0.499872,
+          "sd": 0.155849,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "theta": 0.499872,
+          "sd": 0.155849,
+          "n": 565
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.373083,
+          "sd": 0.155508,
+          "n": 565
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": 0.341567,
+          "sd": 0.155441,
+          "n": 565
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "theta": 0.31011,
+          "sd": 0.155381,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.278705,
+          "sd": 0.155328,
+          "n": 565
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "theta": 0.184739,
+          "sd": 0.155208,
+          "n": 565
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": 0.143065,
+          "sd": 0.155175,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "theta": 0.101426,
+          "sd": 0.155153,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "theta": 0.080615,
+          "sd": 0.155146,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "theta": -0.002614,
+          "sd": 0.15515,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "theta": -0.117181,
+          "sd": 0.15523,
+          "n": 565
+        },
+        {
+          "name": "sailor-14b-chat",
+          "theta": -0.138048,
+          "sd": 0.155255,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "theta": -0.190285,
+          "sd": 0.155328,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "theta": -0.211214,
+          "sd": 0.155363,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.232165,
+          "sd": 0.155401,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "theta": -0.316229,
+          "sd": 0.155582,
+          "n": 565
+        },
+        {
+          "name": "typhoon-7b",
+          "theta": -0.571983,
+          "sd": 0.156435,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "theta": -0.626163,
+          "sd": 0.156675,
+          "n": 565
+        },
+        {
+          "name": "sailor-7b-chat",
+          "theta": -0.768944,
+          "sd": 0.157409,
+          "n": 565
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "theta": -0.835916,
+          "sd": 0.157806,
+          "n": 565
+        },
+        {
+          "name": "command-r-plus",
+          "theta": -0.847151,
+          "sd": 0.157875,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "theta": -0.847151,
+          "sd": 0.157875,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2",
+          "theta": -0.892316,
+          "sd": 0.158166,
+          "n": 565
+        },
+        {
+          "name": "command-r",
+          "theta": -0.903664,
+          "sd": 0.158241,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "theta": -0.915037,
+          "sd": 0.158318,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "theta": -1.088733,
+          "sd": 0.159616,
+          "n": 565
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -1.184065,
+          "sd": 0.160433,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "theta": -1.256986,
+          "sd": 0.16111,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "theta": -1.331252,
+          "sd": 0.161847,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.87157,
+          "sd": 0.16882,
+          "n": 565
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "theta": -1.976829,
+          "sd": 0.170546,
+          "n": 565
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "theta": -2.023215,
+          "sd": 0.171349,
+          "n": 565
+        }
+      ],
+      "reverseCoded": false
+    },
+    "quasi_prefix_exact_match": {
+      "available": true,
+      "itemCount": 565,
+      "modelCount": 42,
+      "pairCount": 23730,
+      "iterations": 78,
+      "converged": true,
+      "itemDifficulty": {
+        "bins": [
+          1,
+          0,
+          4,
+          12,
+          22,
+          17,
+          35,
+          39,
+          54,
+          74,
+          69,
+          59,
+          49,
+          42,
+          30,
+          30,
+          9,
+          15,
+          0,
+          4
+        ],
+        "min": -4.897908162652013,
+        "max": 4.531845462653673,
+        "median": 0.03469440308303035
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "theta": 1.522656,
+          "sd": 0.163087,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "theta": 1.072691,
+          "sd": 0.15885,
+          "n": 565
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "theta": 1.061151,
+          "sd": 0.158764,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "theta": 0.835404,
+          "sd": 0.157305,
+          "n": 565
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "theta": 0.780278,
+          "sd": 0.157008,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "theta": 0.769306,
+          "sd": 0.156952,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "theta": 0.703832,
+          "sd": 0.156635,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "theta": 0.660494,
+          "sd": 0.156443,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "theta": 0.553113,
+          "sd": 0.156025,
+          "n": 565
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "theta": 0.499872,
+          "sd": 0.155849,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "theta": 0.499872,
+          "sd": 0.155849,
+          "n": 565
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "theta": 0.373083,
+          "sd": 0.155508,
+          "n": 565
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "theta": 0.341567,
+          "sd": 0.155441,
+          "n": 565
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "theta": 0.31011,
+          "sd": 0.155381,
+          "n": 565
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "theta": 0.278705,
+          "sd": 0.155328,
+          "n": 565
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "theta": 0.184739,
+          "sd": 0.155208,
+          "n": 565
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "theta": 0.143065,
+          "sd": 0.155175,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "theta": 0.101426,
+          "sd": 0.155153,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "theta": 0.080615,
+          "sd": 0.155146,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "theta": -0.002614,
+          "sd": 0.15515,
+          "n": 565
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "theta": -0.117181,
+          "sd": 0.15523,
+          "n": 565
+        },
+        {
+          "name": "sailor-14b-chat",
+          "theta": -0.138048,
+          "sd": 0.155255,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "theta": -0.190285,
+          "sd": 0.155328,
+          "n": 565
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "theta": -0.211214,
+          "sd": 0.155363,
+          "n": 565
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "theta": -0.232165,
+          "sd": 0.155401,
+          "n": 565
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "theta": -0.316229,
+          "sd": 0.155582,
+          "n": 565
+        },
+        {
+          "name": "typhoon-7b",
+          "theta": -0.571983,
+          "sd": 0.156435,
+          "n": 565
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "theta": -0.626163,
+          "sd": 0.156675,
+          "n": 565
+        },
+        {
+          "name": "sailor-7b-chat",
+          "theta": -0.768944,
+          "sd": 0.157409,
+          "n": 565
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "theta": -0.835916,
+          "sd": 0.157806,
+          "n": 565
+        },
+        {
+          "name": "command-r-plus",
+          "theta": -0.847151,
+          "sd": 0.157875,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "theta": -0.847151,
+          "sd": 0.157875,
+          "n": 565
+        },
+        {
+          "name": "seallm-7b-v2",
+          "theta": -0.892316,
+          "sd": 0.158166,
+          "n": 565
+        },
+        {
+          "name": "command-r",
+          "theta": -0.903664,
+          "sd": 0.158241,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "theta": -0.915037,
+          "sd": 0.158318,
+          "n": 565
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "theta": -1.088733,
+          "sd": 0.159616,
+          "n": 565
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "theta": -1.184065,
+          "sd": 0.160433,
+          "n": 565
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "theta": -1.256986,
+          "sd": 0.16111,
+          "n": 565
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "theta": -1.331252,
+          "sd": 0.161847,
+          "n": 565
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "theta": -1.87157,
+          "sd": 0.16882,
+          "n": 565
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "theta": -1.976829,
+          "sd": 0.170546,
+          "n": 565
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "theta": -2.023215,
+          "sd": 0.171349,
+          "n": 565
+        }
+      ],
+      "reverseCoded": false
+    }
+  }
+}

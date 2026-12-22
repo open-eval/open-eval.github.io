@@ -17,7 +17,7 @@
         "description": "Thanks to Vivek for contributing and formatting his evaluation results on SOPBench, marking our first release of agent evaluation data with execution trajectories!",
         "paper": "Grading the Grader: SOPBench",
         "paper_url": "https://cogniswitch.ai/research/sopbench",
-        "bibtex": "@misc{cogniswitch2026sopbench,\n\tauthor={{CogniSwitch}},\n\ttitle={Grading the Grader: {SOPBench}},\n\tyear={2026},\n\turl={https://cogniswitch.ai/research/sopbench},\n\tnote={Online research report}\n}"
+        "bibtex": "@misc{cogniswitch2026grading,\n\tauthor={{CogniSwitch}},\n\ttitle={Grading the Grader: {SOPBench}},\n\tyear={2026},\n\turl={https://cogniswitch.ai/research/sopbench},\n\tnote={Online research report}\n}"
     },
     {
         "section": "data",

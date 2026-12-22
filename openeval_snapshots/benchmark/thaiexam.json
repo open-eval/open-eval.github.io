@@ -1,0 +1,2334 @@
+{
+  "itemCount": 565,
+  "responseCount": 23730,
+  "distinctModelCount": 42,
+  "distinctModelItemPairs": 23730,
+  "duplicateResponsesRemoved": 0,
+  "conflictingDuplicateRows": 0,
+  "conflictingDuplicateExamples": [],
+  "measurements": [
+    {
+      "metrics": [
+        "exact_match"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4631268436578171,
+      "medianScore": 0.47168141592920354,
+      "standardError": 0.021303820214930276,
+      "discrimination": 0.13641100756813193,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6212389380530974
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5858407079646017
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5752212389380531
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5398230088495575
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5238938053097345
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5168141592920354
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5097345132743363
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4920353982300885
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4725663716814159
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46017699115044247
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45309734513274336
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4389380530973451
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.38761061946902653
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35221238938053095
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.31504424778761064
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2991150442477876
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.27964601769911507
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "exact_match@5"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4631268436578171,
+      "medianScore": 0.47168141592920354,
+      "standardError": 0.021303820214930276,
+      "discrimination": 0.13641100756813193,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6212389380530974
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5858407079646017
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5752212389380531
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5398230088495575
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5238938053097345
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5168141592920354
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5097345132743363
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4920353982300885
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4725663716814159
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46017699115044247
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45309734513274336
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4389380530973451
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.38761061946902653
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35221238938053095
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.31504424778761064
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2991150442477876
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.27964601769911507
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "prefix_exact_match"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4631268436578171,
+      "medianScore": 0.47168141592920354,
+      "standardError": 0.021303820214930276,
+      "discrimination": 0.13641100756813193,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6212389380530974
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5858407079646017
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5752212389380531
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5398230088495575
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5238938053097345
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5168141592920354
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5097345132743363
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4920353982300885
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4725663716814159
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46017699115044247
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45309734513274336
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4389380530973451
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.38761061946902653
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35221238938053095
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.31504424778761064
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2991150442477876
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.27964601769911507
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "prefix_exact_match@5"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4631268436578171,
+      "medianScore": 0.47168141592920354,
+      "standardError": 0.021303820214930276,
+      "discrimination": 0.13641100756813193,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6212389380530974
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5858407079646017
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5752212389380531
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5398230088495575
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5238938053097345
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5168141592920354
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5097345132743363
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4920353982300885
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4725663716814159
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46017699115044247
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45309734513274336
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4389380530973451
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.38761061946902653
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35221238938053095
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.31504424778761064
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2991150442477876
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.27964601769911507
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "quasi_exact_match"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4639275179098188,
+      "medianScore": 0.4725663716814159,
+      "standardError": 0.021299510579537675,
+      "discrimination": 0.13638341243729507,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6230088495575221
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5876106194690266
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5415929203539823
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5256637168141592
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5185840707964602
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.511504424778761
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.49380530973451325
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4743362831858407
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46194690265486726
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45486725663716815
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4407079646017699
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3893805309734513
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3168141592920354
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.30265486725663715
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2814159292035398
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "quasi_exact_match@5"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4639275179098188,
+      "medianScore": 0.4725663716814159,
+      "standardError": 0.021299510579537675,
+      "discrimination": 0.13638341243729507,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6230088495575221
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5876106194690266
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5415929203539823
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5256637168141592
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5185840707964602
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.511504424778761
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.49380530973451325
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4743362831858407
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46194690265486726
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45486725663716815
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4407079646017699
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3893805309734513
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3168141592920354
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.30265486725663715
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2814159292035398
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "quasi_prefix_exact_match"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4639275179098188,
+      "medianScore": 0.4725663716814159,
+      "standardError": 0.021299510579537675,
+      "discrimination": 0.13638341243729507,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6230088495575221
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5876106194690266
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5415929203539823
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5256637168141592
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5185840707964602
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.511504424778761
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.49380530973451325
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4743362831858407
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46194690265486726
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45486725663716815
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4407079646017699
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3893805309734513
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3168141592920354
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.30265486725663715
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2814159292035398
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    },
+    {
+      "metrics": [
+        "quasi_prefix_exact_match@5"
+      ],
+      "itemCount": 565,
+      "totalResponses": 23730,
+      "loadedResponses": 23730,
+      "minimumItems": 57,
+      "modelCount": 42,
+      "scoredResponses": 23730,
+      "excludedModelCount": 0,
+      "avgScore": 0.4639275179098188,
+      "medianScore": 0.4725663716814159,
+      "standardError": 0.021299510579537675,
+      "discrimination": 0.13638341243729507,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": true,
+      "best": {
+        "name": "claude-3-5-sonnet-20240620",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.736283185840708
+      },
+      "worst": {
+        "name": "sea-lion-7b-instruct",
+        "n": 565,
+        "coverage": 1.0,
+        "mean": 0.1929203539823009
+      },
+      "models": [
+        {
+          "name": "claude-3-5-sonnet-20240620",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.736283185840708
+        },
+        {
+          "name": "llama-3.1-405b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6707964601769911
+        },
+        {
+          "name": "claude-3-opus-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6690265486725664
+        },
+        {
+          "name": "gemini-1.5-pro-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6336283185840708
+        },
+        {
+          "name": "qwen2-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6247787610619469
+        },
+        {
+          "name": "gpt-4o-2024-05-13",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6230088495575221
+        },
+        {
+          "name": "llama-3.1-70b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6123893805309735
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-70b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.6053097345132743
+        },
+        {
+          "name": "gemini-1.5-flash-001",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5876106194690266
+        },
+        {
+          "name": "OpenThaiLLM-Prebuilt-7B",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "typhoon-v1.5-72b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5787610619469027
+        },
+        {
+          "name": "gpt-4-turbo-2024-04-09",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5575221238938053
+        },
+        {
+          "name": "claude-3-sonnet-20240229",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.552212389380531
+        },
+        {
+          "name": "llama-3-70b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5469026548672566
+        },
+        {
+          "name": "gpt-4o-mini-2024-07-18",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5415929203539823
+        },
+        {
+          "name": "Pathumma-llm-text-1.0.0",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5256637168141592
+        },
+        {
+          "name": "claude-3-haiku-20240307",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5185840707964602
+        },
+        {
+          "name": "qwen1.5-72b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.511504424778761
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2.1-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.5079646017699115
+        },
+        {
+          "name": "sambalingo-thai-chat-70b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.49380530973451325
+        },
+        {
+          "name": "llama-3-typhoon-v1.5x-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4743362831858407
+        },
+        {
+          "name": "sailor-14b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.47079646017699117
+        },
+        {
+          "name": "seallm-7b-v2.5",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.46194690265486726
+        },
+        {
+          "name": "typhoon-v1.5-8b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4584070796460177
+        },
+        {
+          "name": "gemini-1.0-pro-002",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.45486725663716815
+        },
+        {
+          "name": "llama3-8b-cpt-sea-lionv2-base",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.4407079646017699
+        },
+        {
+          "name": "typhoon-7b",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.39823008849557523
+        },
+        {
+          "name": "qwen1.5-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3893805309734513
+        },
+        {
+          "name": "sailor-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3663716814159292
+        },
+        {
+          "name": "gpt-3.5-turbo-0125",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35575221238938054
+        },
+        {
+          "name": "command-r-plus",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "openthaigpt-1.0.0-13b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.35398230088495575
+        },
+        {
+          "name": "seallm-7b-v2",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34690265486725663
+        },
+        {
+          "name": "command-r",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.34513274336283184
+        },
+        {
+          "name": "mixtral-8x22b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3433628318584071
+        },
+        {
+          "name": "sambalingo-thai-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.3168141592920354
+        },
+        {
+          "name": "mistral-7b-instruct-v0.3",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.30265486725663715
+        },
+        {
+          "name": "openthaigpt-1.0.0-7b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2920353982300885
+        },
+        {
+          "name": "mixtral-8x7b-instruct-v0.1",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.2814159292035398
+        },
+        {
+          "name": "llama-3.1-8b-instruct-turbo",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.21061946902654868
+        },
+        {
+          "name": "llama-3-8b-chat",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.19823008849557522
+        },
+        {
+          "name": "sea-lion-7b-instruct",
+          "n": 565,
+          "coverage": 1.0,
+          "mean": 0.1929203539823009
+        }
+      ],
+      "split": "thaiexam"
+    }
+  ],
+  "schemaVersion": 1,
+  "benchmark": "thaiexam",
+  "computedAt": "2026-12-21T12:53:32.625944+00:00",
+  "source": {
+    "dataset": "Open-Eval-Commons/OpenEval",
+    "parquetRevision": "b94c819824bd2172b46956f9ba03ae89b6428839",
+    "observedMainRevision": "3be55d5287422e869e8b6d01131ef6f55787c393",
+    "files": [
+      {
+        "config": "item",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.item/train/0000.parquet",
+        "rows": 565,
+        "bytes": 361903,
+        "sha256": "68536f66d9581c270f026bc4594c175122aef2d0a1e93634b63ef237e21e2fec"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/thaiexam.response/train/0000.parquet",
+        "rows": 23730,
+        "bytes": 989623,
+        "sha256": "a2922a65131f6fb67a3c505c7d27ac6aa4056c83e98cc43bd77c377ddba1736f"
+      }
+    ]
+  },
+  "rules": {
+    "coverageThreshold": 0.1,
+    "coverageDenominator": "Distinct benchmark item IDs",
+    "coverageNumerator": "Distinct items with a finite score for the metric after deduplication",
+    "deduplication": "One response per model.name \u00d7 item_id; lexicographically smallest response_id; identical IDs use the first row in sorted Parquet filename and row order",
+    "aggregation": "Each model mean uses its available items; average, median and SE are across equally weighted model means",
+    "standardError": "Sample standard deviation of model means / sqrt(number of retained models); null for fewer than two",
+    "metricHandling": "Separate statistics and coverage filtering per metric; exclude -1 for safety_llama_score and *_correctness before coverage and aggregation",
+    "itemSet": "All available items per retained model; no common-item intersection",
+    "limitations": "Models can cover different item sets; SE assumes independent model means. Converted Parquet revision pins the exact data; observed main revision is recorded separately."
+  }
+}

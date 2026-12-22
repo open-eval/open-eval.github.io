@@ -1,0 +1,752 @@
+{
+  "itemCount": 5760,
+  "responseCount": 68942,
+  "distinctModelCount": 17,
+  "distinctModelItemPairs": 57422,
+  "duplicateResponsesRemoved": 11520,
+  "conflictingDuplicateRows": 0,
+  "conflictingDuplicateExamples": [],
+  "measurements": [
+    {
+      "metrics": [
+        "narrative_f1"
+      ],
+      "itemCount": 5760,
+      "totalResponses": 68942,
+      "loadedResponses": 68942,
+      "minimumItems": 576,
+      "modelCount": 17,
+      "scoredResponses": 38285,
+      "excludedModelCount": 0,
+      "avgScore": 0.429670612542061,
+      "medianScore": 0.3791329226420276,
+      "standardError": 0.052791310883282296,
+      "discrimination": 0.21116524353312918,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": false,
+      "best": {
+        "name": "gemini-4-argon",
+        "n": 3840,
+        "coverage": 0.6666666666666666,
+        "mean": 0.8366896323930725
+      },
+      "worst": {
+        "name": "Qwen/Qwen3.5-0.8B",
+        "n": 1920,
+        "coverage": 0.3333333333333333,
+        "mean": 0.05038366357636575
+      },
+      "models": [
+        {
+          "name": "gemini-4-argon",
+          "n": 3840,
+          "coverage": 0.6666666666666666,
+          "mean": 0.8366896323930725
+        },
+        {
+          "name": "gemini-4-carbon",
+          "n": 3725,
+          "coverage": 0.6467013888888888,
+          "mean": 0.8149728609775576
+        },
+        {
+          "name": "gemini-4-hydrogen",
+          "n": 3840,
+          "coverage": 0.6666666666666666,
+          "mean": 0.7794840514669694
+        },
+        {
+          "name": "gemini-3.8-flash",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.5889233656329518
+        },
+        {
+          "name": "gemini-2.5-pro",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.4970682096962236
+        },
+        {
+          "name": "gemini-2.5-flash",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.4327341172254466
+        },
+        {
+          "name": "google/gemma-4-26B-A4B-it",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.4142620297445569
+        },
+        {
+          "name": "kimi-k2.6",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.40079702140958284
+        },
+        {
+          "name": "gpt-5.4-mini-2026-03-17",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.3791329226420276
+        },
+        {
+          "name": "Qwen/Qwen3.5-9B",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.3733761629491296
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V4-Flash",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.3575811280102424
+        },
+        {
+          "name": "openai/gpt-oss-120b",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.34406698580263634
+        },
+        {
+          "name": "gpt-6-luna",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.3410933016126031
+        },
+        {
+          "name": "openai/gpt-oss-20b",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.25318234601194556
+        },
+        {
+          "name": "CohereLabs/c4ai-command-a-03-2025",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.2504601138122101
+        },
+        {
+          "name": "Qwen/Qwen3.5-9B-Base",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.19019250025151582
+        },
+        {
+          "name": "Qwen/Qwen3.5-0.8B",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.05038366357636575
+        }
+      ],
+      "split": "narrativebench"
+    },
+    {
+      "metrics": [
+        "narrative_recall"
+      ],
+      "itemCount": 5760,
+      "totalResponses": 68942,
+      "loadedResponses": 68942,
+      "minimumItems": 576,
+      "modelCount": 17,
+      "scoredResponses": 19137,
+      "excludedModelCount": 0,
+      "avgScore": 0.6214145093519552,
+      "medianScore": 0.6998815912097162,
+      "standardError": 0.057768061674935776,
+      "discrimination": 0.23107224669974313,
+      "refCoverage": 1.0,
+      "bounded": true,
+      "binary": false,
+      "best": {
+        "name": "gemini-4-argon",
+        "n": 1920,
+        "coverage": 0.3333333333333333,
+        "mean": 0.8724630606661856
+      },
+      "worst": {
+        "name": "Qwen/Qwen3.5-9B-Base",
+        "n": 960,
+        "coverage": 0.16666666666666666,
+        "mean": 0.08790509259259259
+      },
+      "models": [
+        {
+          "name": "gemini-4-argon",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.8724630606661856
+        },
+        {
+          "name": "gemini-4-carbon",
+          "n": 1857,
+          "coverage": 0.3223958333333333,
+          "mean": 0.8631707683807845
+        },
+        {
+          "name": "gemini-4-hydrogen",
+          "n": 1920,
+          "coverage": 0.3333333333333333,
+          "mean": 0.8403905686327562
+        },
+        {
+          "name": "gemini-3.8-flash",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.8283039096320346
+        },
+        {
+          "name": "gemini-2.5-pro",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.7943049543049543
+        },
+        {
+          "name": "gemini-2.5-flash",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.7433831243987494
+        },
+        {
+          "name": "openai/gpt-oss-120b",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.7369991206709957
+        },
+        {
+          "name": "kimi-k2.6",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.7295760055916306
+        },
+        {
+          "name": "google/gemma-4-26B-A4B-it",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.6998815912097162
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V4-Flash",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.6481995550745551
+        },
+        {
+          "name": "gpt-5.4-mini-2026-03-17",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.6226213023088023
+        },
+        {
+          "name": "Qwen/Qwen3.5-9B",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.5886619543650794
+        },
+        {
+          "name": "CohereLabs/c4ai-command-a-03-2025",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.5026930765993266
+        },
+        {
+          "name": "gpt-6-luna",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.4813495821308321
+        },
+        {
+          "name": "openai/gpt-oss-20b",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.40543184824434825
+        },
+        {
+          "name": "Qwen/Qwen3.5-0.8B",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.11871114417989417
+        },
+        {
+          "name": "Qwen/Qwen3.5-9B-Base",
+          "n": 960,
+          "coverage": 0.16666666666666666,
+          "mean": 0.08790509259259259
+        }
+      ],
+      "split": "narrativebench"
+    }
+  ],
+  "schemaVersion": 1,
+  "benchmark": "narrativebench",
+  "computedAt": "2026-12-22T17:13:28.915388+00:00",
+  "source": {
+    "dataset": "Open-Eval-Commons/OpenEval",
+    "parquetRevision": "b94c819824bd2172b46956f9ba03ae89b6428839",
+    "observedMainRevision": "3be55d5287422e869e8b6d01131ef6f55787c393",
+    "files": [
+      {
+        "config": "item",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.item/train/0000.parquet",
+        "rows": 5760,
+        "bytes": 1762101,
+        "sha256": "ab3b77d4d789ad9572d68596a4dec60542a4c4e79f51f6ba665063d7048f8009"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0000.parquet",
+        "rows": 1095,
+        "bytes": 138134458,
+        "sha256": "ac019396da7dcb49547a9e9d90c3fc4853cc859cab99b805b50d9c62f526254d"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0001.parquet",
+        "rows": 1095,
+        "bytes": 145051816,
+        "sha256": "7c64f7581be12c38d26b7d3c4659447dca6abca7f4a9eeac435c153529ceb25f"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0002.parquet",
+        "rows": 1095,
+        "bytes": 139869745,
+        "sha256": "b932960e19a7b49ed123c010f52b9bfa1790bb570fa5f118749aff5d080b2825"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0003.parquet",
+        "rows": 1095,
+        "bytes": 128029698,
+        "sha256": "884673dbf72345163f2dd0f24a8eb5bec398bdfc913f66599d304a9b81cad5ef"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0004.parquet",
+        "rows": 1095,
+        "bytes": 143481921,
+        "sha256": "c77eaa13e7d1fee562597e80ed5b70bece43fb12eeadfc994c5150394de0e2d3"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0005.parquet",
+        "rows": 1095,
+        "bytes": 112032146,
+        "sha256": "baf9df7c1a39a3fdd107c376680a67a7281db4d8b54799e24760e84fbb190b7e"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0006.parquet",
+        "rows": 1095,
+        "bytes": 108096483,
+        "sha256": "8264ba28515a09f8370429272157ed1fd34ce13a32bec0c9bcd8e954491700db"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0007.parquet",
+        "rows": 1095,
+        "bytes": 100680207,
+        "sha256": "37eb9029cad2354e4eaf356472a1106969ae6135fcb9dbcf1d5110655975eb0a"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0008.parquet",
+        "rows": 1095,
+        "bytes": 105082285,
+        "sha256": "b564efe65e00488eac6a42b2407bb0654dcc8569822ea65537b8ae7153f69997"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0009.parquet",
+        "rows": 1095,
+        "bytes": 119358500,
+        "sha256": "ce4cdaba97d38495a09390aa8802ff5caa1fa76dc2c1c76e0d06b5497949717a"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0010.parquet",
+        "rows": 1095,
+        "bytes": 105641338,
+        "sha256": "1e1dc58f6fbe9298048407c92fdb81d2de85aceabc10cc34d6e77c055bdfb39c"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0011.parquet",
+        "rows": 1095,
+        "bytes": 107397246,
+        "sha256": "4cb9bd4f98b6f43d50ea8a81f233d79f174ec940450f42254220d685a25eb848"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0012.parquet",
+        "rows": 1095,
+        "bytes": 130816733,
+        "sha256": "e356eb3064774591be806c2336f2e6e881460ea016c4f3ea589317c05232f9d5"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0013.parquet",
+        "rows": 1095,
+        "bytes": 108884019,
+        "sha256": "114c7f95c3ee0d24124a01c44125a98c5f9d9cd9bd6c179bee45bae3305c2fb9"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0014.parquet",
+        "rows": 1095,
+        "bytes": 132416764,
+        "sha256": "99b2170a5800a3269b5786dfa6885c5b0e70812930b52d48803c47d680bfe200"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0015.parquet",
+        "rows": 1095,
+        "bytes": 136266440,
+        "sha256": "8032a3cb5dfa1fd68c93b71419d6311a2920a202a62775c95351696bfce92654"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0016.parquet",
+        "rows": 1095,
+        "bytes": 143224730,
+        "sha256": "efade245c1daacd10f921f34b27b1030593d32a85549d6275e08d7496dd4f9a6"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0017.parquet",
+        "rows": 1095,
+        "bytes": 146930761,
+        "sha256": "35305555d2fc67f40a7dbaa34b2dd985ed9f7bffb1505504e85aaee6e089a63b"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0018.parquet",
+        "rows": 1095,
+        "bytes": 244512818,
+        "sha256": "d777846cc46a0efa5bdb3298f7b558d655a824fd9dcff772df0ab0613dbbe917"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0019.parquet",
+        "rows": 1095,
+        "bytes": 324973441,
+        "sha256": "433137ba3e6b6b84598bd6a67e930c7faef007fd539465c9c66aa8c66e67061b"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0020.parquet",
+        "rows": 1094,
+        "bytes": 322604336,
+        "sha256": "7379042ac355da6ad7bce924d29dea31c6d2af1d616afa5452a0ef27658af05e"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0021.parquet",
+        "rows": 1094,
+        "bytes": 89031848,
+        "sha256": "1b171a49280972a9b38654472c1908f48cd94d7c1aeb4b751dec4674e3a4aadf"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0022.parquet",
+        "rows": 1094,
+        "bytes": 91856491,
+        "sha256": "be8d31872f2c9cdb609789b07e4050e63e8203058608e3735caad12eb7b8ef5a"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0023.parquet",
+        "rows": 1094,
+        "bytes": 100532476,
+        "sha256": "70b96938258ee2d551a2a2a35f88081c43dfedd1bda0ea80e90203ade0f5a2b2"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0024.parquet",
+        "rows": 1094,
+        "bytes": 76046420,
+        "sha256": "0eddbd510176010604ca01e9e16b512fd6228fabdfbc6ad310281b1ba5474f1c"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0025.parquet",
+        "rows": 1094,
+        "bytes": 88499440,
+        "sha256": "96e89fb0c314cc607d91472ae3177c4cc5223c1e3558a825c61cd9a27caf08af"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0026.parquet",
+        "rows": 1094,
+        "bytes": 80715616,
+        "sha256": "e2b9d733f7e4385c067f6df13b8d897630cff3d6e6cfe05112f538b3e1f6ed33"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0027.parquet",
+        "rows": 1094,
+        "bytes": 85800852,
+        "sha256": "964c08f547e3bf644276ae3927aecf423247e211cd7d4cdaa0dee7a949348057"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0028.parquet",
+        "rows": 1094,
+        "bytes": 89215739,
+        "sha256": "504c1db0edad07ecae132a5e239b39b0d8183a313c5c4ceb386700dc6bf7c3a8"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0029.parquet",
+        "rows": 1094,
+        "bytes": 100115288,
+        "sha256": "684e002e5934f0e6f9e631914abafa0ce08f2d0d0da6ddb2a79c0ffdc228800c"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0030.parquet",
+        "rows": 1094,
+        "bytes": 115914324,
+        "sha256": "b8cfc9f33bb52959123717ca97f16a69a4f7e74fb495ad8a477cbbee570ec877"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0031.parquet",
+        "rows": 1094,
+        "bytes": 69732339,
+        "sha256": "9a8fb433622b17ba9fabcb351a73033d555d0c0dffc6b0ca5fc3466931698e62"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0032.parquet",
+        "rows": 1094,
+        "bytes": 75482392,
+        "sha256": "30cfe90b3a313f95d7890ee270c7713ed0bc9174ba6e2b0670f08de4263671ad"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0033.parquet",
+        "rows": 1094,
+        "bytes": 77361454,
+        "sha256": "73fa06b36afd3212539eeab805c0e99fb343be24dc1df8efb52d8dccb72bb278"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0034.parquet",
+        "rows": 1094,
+        "bytes": 81686133,
+        "sha256": "4a813ba4281c533028956d1ea304e822532816530156a97cf24e34b76994f8e5"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0035.parquet",
+        "rows": 1094,
+        "bytes": 94614095,
+        "sha256": "60982d6f27f650a814a1fb20ec11a4f06875ea359146b15ac2f90c4ab247067f"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0036.parquet",
+        "rows": 1094,
+        "bytes": 88413290,
+        "sha256": "e2593289dbed3467c9fce1f5e52354d8af6d046400198a382219ffb9924afbc2"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0037.parquet",
+        "rows": 1094,
+        "bytes": 93191633,
+        "sha256": "eb8cdf96a7aced6b2a8735195143ec2af97e31fd4be65dab29927b0091a8a9b6"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0038.parquet",
+        "rows": 1094,
+        "bytes": 128493248,
+        "sha256": "817da83ed28a6db389f53d67c08eda9f6da52f8a3173cd29eb4b1d241d1303c0"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0039.parquet",
+        "rows": 1094,
+        "bytes": 229604714,
+        "sha256": "ab8223327382fa4de2a8b7600ff59ea80ccafd1cb419d9071567d48856155078"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0040.parquet",
+        "rows": 1094,
+        "bytes": 317169154,
+        "sha256": "c96f2ebf23b5fa0dbcf0fb630cb42c56de1ea534f9eeb6be8e39cf9eaf32f7b5"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0041.parquet",
+        "rows": 1094,
+        "bytes": 314276017,
+        "sha256": "8f6a2c3e59a2357d07d7d6bdd5374a62d4c01d7a5704b80709b626ccba4f51ed"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0042.parquet",
+        "rows": 1094,
+        "bytes": 179296134,
+        "sha256": "2f70464b55c8270d11dba0d9b4972627e63dc2ee839204f5b9be254a38cd5081"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0043.parquet",
+        "rows": 1094,
+        "bytes": 91206183,
+        "sha256": "9246f0346d9abc4820351ea3d22d18ad5806f2613533ba44d72319616224b719"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0044.parquet",
+        "rows": 1094,
+        "bytes": 99936267,
+        "sha256": "0f22396f9d0044d6f634a2fb832e3ffc8eb4aa3526812a94d19c579497272c50"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0045.parquet",
+        "rows": 1094,
+        "bytes": 75951571,
+        "sha256": "846302280f4fb0b08f44a2dcb4634c6b3200df77db0db55a637c3ba4cf3d1687"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0046.parquet",
+        "rows": 1094,
+        "bytes": 88760303,
+        "sha256": "0ea8cdd9479e360db3236a2844c77313a7bb5b920154c94a839828c3286a4829"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0047.parquet",
+        "rows": 1094,
+        "bytes": 77047724,
+        "sha256": "0992728d05466c954f1639ade1591bb5f311829518bc1c4c448b1a15ee1131a1"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0048.parquet",
+        "rows": 1094,
+        "bytes": 82694592,
+        "sha256": "c38337a1818281e5c9c512ff88f678adffe437afb861a1cda31f8b79370dc0f9"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0049.parquet",
+        "rows": 1094,
+        "bytes": 83194740,
+        "sha256": "a2ebdce53e25f00b0809f4bdf2fe19875224cbf94dd16caaafa2bd8103638a0c"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0050.parquet",
+        "rows": 1094,
+        "bytes": 98014300,
+        "sha256": "316839726c6d1b6de31ef82143580278e9da9d6fb49a0748ad8d8d0105e07abc"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0051.parquet",
+        "rows": 1094,
+        "bytes": 109061995,
+        "sha256": "78e124bd1f71d36d6e042499f81d70a7b3afc21bd936fe2094218e01bec65d9e"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0052.parquet",
+        "rows": 1094,
+        "bytes": 137135610,
+        "sha256": "5ffc2bef7edf19dac81daae7dfe8fde92ced931c0daae3aaa6e8f679e5218062"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0053.parquet",
+        "rows": 1094,
+        "bytes": 72367406,
+        "sha256": "89ce31649c919eb8e7705aa59df346813c17cbeb7d6001ed273e51c48d9f944c"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0054.parquet",
+        "rows": 1094,
+        "bytes": 78405548,
+        "sha256": "1021d00cfc071f1a3208f20057e65a007666f284cef7212135232bd4dbb92d60"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0055.parquet",
+        "rows": 1094,
+        "bytes": 75972776,
+        "sha256": "6392cbe0ae2ac899a3cace67d8402ebc368fba0b544cdc878a1f03dfa260452d"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0056.parquet",
+        "rows": 1094,
+        "bytes": 95518305,
+        "sha256": "dc981d75bef96887414b4a5bf2f26cdecc04a3c7f47715884d3a9fb044698011"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0057.parquet",
+        "rows": 1094,
+        "bytes": 88767086,
+        "sha256": "0ad92ca99976921fbcf4f918c931f5c09085cc124221a743cccc4786f78fcacb"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0058.parquet",
+        "rows": 1094,
+        "bytes": 90301242,
+        "sha256": "cdc825509c31ec92aa1068845c397545314b9e262984bfa42c8a1c1b79482292"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0059.parquet",
+        "rows": 1094,
+        "bytes": 122886600,
+        "sha256": "0335f3eaf748f17e69367a7b108c81d6c35a50c7c02b81a99e1d7f110f9afbb2"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0060.parquet",
+        "rows": 1094,
+        "bytes": 219074426,
+        "sha256": "8ec4b7cfe8372fbb1d4d0ec83b6e4079a9c30b422b44635d1624a23c7993944f"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0061.parquet",
+        "rows": 1094,
+        "bytes": 308767924,
+        "sha256": "32e3a0dcbf09ff4ec5c3d68e0c3a5456b952d9b41eb228cdf6bf428d6874bb41"
+      },
+      {
+        "config": "response",
+        "url": "https://huggingface.co/datasets/Open-Eval-Commons/OpenEval/resolve/b94c819824bd2172b46956f9ba03ae89b6428839/narrativebench.response/train/0062.parquet",
+        "rows": 1094,
+        "bytes": 315883345,
+        "sha256": "497dd6037762768e7abff9887b83d11cfd9053aa2ce4030cec217d47eff253e6"
+      }
+    ]
+  },
+  "rules": {
+    "coverageThreshold": 0.1,
+    "coverageDenominator": "Distinct benchmark item IDs",
+    "coverageNumerator": "Distinct items with a finite score for the metric after deduplication",
+    "deduplication": "One response per model.name \u00d7 item_id; lexicographically smallest response_id; identical IDs use the first row in sorted Parquet filename and row order",
+    "aggregation": "Each model mean uses its available items; average, median and SE are across equally weighted model means",
+    "standardError": "Sample standard deviation of model means / sqrt(number of retained models); null for fewer than two",
+    "metricHandling": "Separate statistics and coverage filtering per metric; exclude -1 for safety_llama_score and *_correctness before coverage and aggregation",
+    "itemSet": "All available items per retained model; no common-item intersection",
+    "limitations": "Models can cover different item sets; SE assumes independent model means. Converted Parquet revision pins the exact data; observed main revision is recorded separately."
+  }
+}
